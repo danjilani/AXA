@@ -172,8 +172,8 @@ def get_fps() -> list[Path]:
         
 
     fps = []
-    fps.append(doc_dir / 'PEPTIC/paper/paper.txt')
-    for fp in (doc_dir / 'PEPTIC/supplementary').glob('*.pdf'):
+    fps.append(doc_dir / 'paper/paper.txt')
+    for fp in (doc_dir / 'supplementary').glob('*.pdf'):
         fps.append(fp)
 
     return fps
