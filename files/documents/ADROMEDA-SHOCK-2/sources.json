@@ -1,0 +1,125 @@
+{
+  "study": "andromeda_shock_2",
+  "doi": "10.1001/jama.2025.20402",
+  "pmc": "PMC12573117",
+  "retrieved_at_utc": "2026-10-30T03:50:54.462914+00:00",
+  "thread": {
+    "author": "Ross Prager",
+    "handle": "ross_prager",
+    "author_relationship": "Trial-author status not verified",
+    "archive_url": "https://threadreaderapp.com/thread/1983545114828882413.html",
+    "posts": 10,
+    "image_count": 6
+  },
+  "paper_formats": [
+    "html",
+    "txt"
+  ],
+  "supplements_expected": 4,
+  "supplements_downloaded": 4,
+  "missing": [],
+  "files": [
+    {
+      "file": "paper/paper.html",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12573117/?pdf=1",
+      "bytes": 292379,
+      "sha256": "d8e5d65cdd6286f8cec4139b457fb11e43a8d58407f6b929eb3f23fba25e6e89"
+    },
+    {
+      "file": "paper/paper.txt",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12573117/?pdf=1",
+      "bytes": 90045,
+      "sha256": "00352b0e740a17eae669880120041d4d38a2f50cc0e7ee927fe0e21fb42ff687"
+    },
+    {
+      "file": "README.md",
+      "source_url": null,
+      "bytes": 630,
+      "sha256": "c14ea01cc1c8440ca9db3e6460c905ed2f10ca734de56b1acc041b57bc076c78"
+    },
+    {
+      "file": "supplementary/joi250089supp1_prod_1764782044.60562.pdf",
+      "source_url": "https://cdn.jamanetwork.com/ama/content_public/journal/jama/939749/joi250089supp1_prod_1764782044.60562.pdf?Expires=1796239054&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA&Signature=cQ9jdg-Pltl~493LlzPGBFmzxaKRV5pGFeMeVNuVogUym5KW2-tdAlZns67Ja4uVb11vcWiGuegmquHzN2e-V7hZUcFPu18Hjugmy8OMmpLjghH-q~I7os9dUvCnnKAuECChL4riQWZ1oSJQ5frNm6ReCmZccqaodBE6-QV~eZgHtnaA6iJNYPloLiix~hMT0o1EW6jCzXCEi23A92CnmTIgP5fmvF5Cfub0CLyC9Mvr3gtR8YynTM8is~q3TH10rk4nDRCdVwxqvFha~qbBpCW0jhAOkR4pdkTYYrWTZaH0Px9WCpXxz0l~6n8NPnYn5ziT651HRWFBmWPmRi37HQ__",
+      "bytes": 3975720,
+      "sha256": "4ecb273f42f6c1c2233ef5e9c6bc40a8c8086b677909f6d4d6f5f0f1a58e7528"
+    },
+    {
+      "file": "supplementary/joi250089supp2_prod_1764782044.62162.pdf",
+      "source_url": "https://cdn.jamanetwork.com/ama/content_public/journal/jama/939749/joi250089supp2_prod_1764782044.62162.pdf?Expires=1796239054&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA&Signature=oc8kWoEB6ZYmvg~Yvg~UMNWv99voB74dCW7bOMbvSwYuae09lW1VOLMGmLQaaoSqxYfyhYCo9XlJMCmAsKRVieo-FQ6dWoFf-wRYCMBSMc89vCOlVVSTmVkpaTY8zbpPqhGt5N3EmqDit9XcnYaD3TP3tNp3W~LuxkuXGoiihZsrlDqV~gsUEgZBiOJ9vPMgBH3Y10oyHcqkqwb-Bq9sianGY80o3dDKXRf~zuPmFSK2qmtaUnlRvl3PG8lRd5EbRIQHy35Qn-DkN4QMwNJb7nUcFRXFjnA7Dt806B03RwvmV7vwjDhiqnUVfntTWqoKiHjRhZSWf5AfY7L3-FKgcA__",
+      "bytes": 1450398,
+      "sha256": "c4b9c5196063d0b6bcaa98a574904dfb6fd7acb31d248d523f5c74dd3d38556d"
+    },
+    {
+      "file": "supplementary/joi250089supp3_prod_1764782044.62562.pdf",
+      "source_url": "https://cdn.jamanetwork.com/ama/content_public/journal/jama/939749/joi250089supp3_prod_1764782044.62562.pdf?Expires=1796239054&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA&Signature=fQ-1HP0iohJ1DVsiBXyJ-Hdaq5wVxRrSujqaDIIkc1VAbq5YMIBbaAWWmxHDqiCXO~MFdhLwDPceP7TLDNDmsWxMxXOF9yj~cg49jmvgedy51xHhGP9IcIP4~23MsEzQQSmkVpiq1QweQlIlOp7feo5icjufySjRu4SovkBIDBkodpe5VL-f5L~nm8wWXMIndnesraEFkeZ0fSlFkdxwrAtpky2geJ9-CACuX0JzRWtvbkSp6OcDTO-tc9O2glo~j6sP5S-LaYG79HNDAzP31hWywCdZbtqqvxVcFsz7BxlE6Sn1deczRECYet6uK~XNyK~9JvErbGmcaPuKOARruw__",
+      "bytes": 401408,
+      "sha256": "b6706411805824637c9182f21a82f93d76b76967d21cb50d6b69110c39a1e8d6"
+    },
+    {
+      "file": "supplementary/joi250089supp4_prod_1764782044.62862.pdf",
+      "source_url": "https://cdn.jamanetwork.com/ama/content_public/journal/jama/939749/joi250089supp4_prod_1764782044.62862.pdf?Expires=1796239054&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA&Signature=XquswneNW2YnM9LHdW-ltTfMtF3J24ryPIt9IoVqA7LVT3yHP2KcBwGVDglL8K5k3fZtvlaDjIhl3ha65tn0XEUiGLoE5fypWWiCMumd9HCIsyoGTEAXTKd6OBOdalEgjv-7ipQgWZDAMqVFSTlLDX8gCMZ6IaQDiuadAKTMmHF2fA5qxgpFygTswC1IcLxey3TblpiQf47Xie1d7vIwDQhIFDPofYXF0a-dQV58kaL7zRGm6gVtZVKLe7~l5ruijKsGcWbGkOrX3JlHmzoJmySfrwC1yW2cVeLs~s0oc1MRpkQYUOw2FI9AVgqZI4OKZT8tkkgcjM8yybzM3tXwQA__",
+      "bytes": 16420,
+      "sha256": "661c38027415502557ab665cc99f2bf9be485c02a37fea74191bd8b3cbbc35ff"
+    },
+    {
+      "file": "supplementary/README.md",
+      "source_url": null,
+      "bytes": 2770,
+      "sha256": "3347610b34c1f672a759b18d24271b1b8876002b33c8bae9b669a1294a6b7cfc"
+    },
+    {
+      "file": "tweets/media/G4b2qZVXIAEWBns.jpg",
+      "source_url": "https://pbs.twimg.com/media/G4b2qZVXIAEWBns.jpg",
+      "bytes": 112943,
+      "sha256": "3263e12a7999fb7e2cb72a080b4a0c5f4a8d50a5362103b2da217058ca75b16e"
+    },
+    {
+      "file": "tweets/media/G4b36UcXYAAKq34.png",
+      "source_url": "https://pbs.twimg.com/media/G4b36UcXYAAKq34.png",
+      "bytes": 119425,
+      "sha256": "f8d9273d8c66b5d3fddcec21ec878de4d3f87f560c7bb4e5670dc50edb1db713"
+    },
+    {
+      "file": "tweets/media/G4b3Q9-WUAAVq7e.jpg",
+      "source_url": "https://pbs.twimg.com/media/G4b3Q9-WUAAVq7e.jpg",
+      "bytes": 52031,
+      "sha256": "6c93453d67216043ad4d6c86f9e193d17f6aac03981d358d6d561f3d29583f7b"
+    },
+    {
+      "file": "tweets/media/G4b3WTZWMAAt5K5.jpg",
+      "source_url": "https://pbs.twimg.com/media/G4b3WTZWMAAt5K5.jpg",
+      "bytes": 54093,
+      "sha256": "f0e3a4cd6ce3339372bb6acdced65c4ab7115b0b81bd2cdf20e3c7366c789406"
+    },
+    {
+      "file": "tweets/media/G4b3wZ8XcAAREaO.jpg",
+      "source_url": "https://pbs.twimg.com/media/G4b3wZ8XcAAREaO.jpg",
+      "bytes": 81035,
+      "sha256": "965dcf58de9893a1795fc2e76c8d7a34ccf970513e26d9155aa64646b11f4e85"
+    },
+    {
+      "file": "tweets/media/G4b4TUGWcAA5sBl.jpg",
+      "source_url": "https://pbs.twimg.com/media/G4b4TUGWcAA5sBl.jpg",
+      "bytes": 89764,
+      "sha256": "77a0e2f25e42589b3aba1c417d5bf218296e919cf0e88d4f51e0bb7958b515f5"
+    },
+    {
+      "file": "tweets/thread.html",
+      "source_url": "https://threadreaderapp.com/thread/1983545114828882413.html",
+      "bytes": 61570,
+      "sha256": "2a126833ca5678961e47795bf00a803aa58b104fbc88481d2d248d59dfe9a0d8"
+    },
+    {
+      "file": "tweets/thread.md",
+      "source_url": "https://threadreaderapp.com/thread/1983545114828882413.html",
+      "bytes": 5981,
+      "sha256": "44e7cb31268c5dc2c86fb625205837eddf737f0cdba85bece42c4bf6d4321171"
+    },
+    {
+      "file": "tweets/tweets.json",
+      "source_url": "https://threadreaderapp.com/thread/1983545114828882413.html",
+      "bytes": 8100,
+      "sha256": "16361e159a22296919876fdf8306e966dd88f61b2de5eed04ed87c94fa89bc19"
+    }
+  ]
+}

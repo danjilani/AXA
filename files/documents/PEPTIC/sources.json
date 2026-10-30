@@ -1,0 +1,88 @@
+{
+  "study": "peptic",
+  "doi": "10.1001/jama.2019.22190",
+  "pmc": "PMC7029750",
+  "retrieved_at_utc": "2026-10-30T03:50:54.462096+00:00",
+  "thread": {
+    "author": "Paul Young",
+    "handle": "DogICUma",
+    "author_relationship": "Corresponding author",
+    "archive_url": "https://threadreaderapp.com/thread/1218106466118389760.html",
+    "posts": 28,
+    "image_count": 0
+  },
+  "paper_formats": [
+    "html",
+    "txt",
+    "pdf"
+  ],
+  "supplements_expected": 3,
+  "supplements_downloaded": 0,
+  "missing": [
+    {
+      "label": "Supplement 1.Trial protocol and statistical analysis plan",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/7029750/bin/jama-323-616-s001.pdf",
+      "reason": "Source download challenge/access restriction"
+    },
+    {
+      "label": "Supplement 2.eMethods\neResults\neDiscussion\neReferences",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/7029750/bin/jama-323-616-s002.pdf",
+      "reason": "Source download challenge/access restriction"
+    },
+    {
+      "label": "Supplement 3.Data sharing statement",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/7029750/bin/jama-323-616-s003.pdf",
+      "reason": "Source download challenge/access restriction"
+    }
+  ],
+  "files": [
+    {
+      "file": "paper/paper.html",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7029750/?pdf=1",
+      "bytes": 229051,
+      "sha256": "c7905fdf0bdec25fe5b61548a4eaf045059451d6bbb164603b728257f3ba53b8"
+    },
+    {
+      "file": "paper/paper.pdf",
+      "source_url": "https://sites.duke.edu/gijournalclub/files/2020/06/jama_young_2020_oi_190152.pdf",
+      "bytes": 511257,
+      "sha256": "8decf772c8011e15f3cc8b2aa5961f321b309256ab473fec308e7a581771334a"
+    },
+    {
+      "file": "paper/paper.txt",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7029750/?pdf=1",
+      "bytes": 69939,
+      "sha256": "6dbfaa216635059fb6d7d158968d28b7d7a17425a244dda895c6f11d7df99937"
+    },
+    {
+      "file": "README.md",
+      "source_url": null,
+      "bytes": 602,
+      "sha256": "8567111f839de5e85f365d4c50d8eca402e3c57e546a6a98586b7afc2e96c20b"
+    },
+    {
+      "file": "supplementary/README.md",
+      "source_url": null,
+      "bytes": 665,
+      "sha256": "60cd29b5b5f08b2d82ff86bed23de48a80a3f57df2bdbdc025c613dfc1a3cf83"
+    },
+    {
+      "file": "tweets/thread.html",
+      "source_url": "https://threadreaderapp.com/thread/1218106466118389760.html",
+      "bytes": 114995,
+      "sha256": "e2e923ad89b2b38e99f7fe6d7883fd3e6eddf0ae86abbaec9cd330ef08623d63"
+    },
+    {
+      "file": "tweets/thread.md",
+      "source_url": "https://threadreaderapp.com/thread/1218106466118389760.html",
+      "bytes": 7260,
+      "sha256": "e08d8bd079c9f3b918c4548dd78d277be768c5a9a4c72b9cca1ad31e0a463966"
+    },
+    {
+      "file": "tweets/tweets.json",
+      "source_url": "https://threadreaderapp.com/thread/1218106466118389760.html",
+      "bytes": 11783,
+      "sha256": "7765d5c4df9cd04d0c25a704d605eaf69bdfe378cb3f536ba40421c8ebb551eb"
+    }
+  ]
+}

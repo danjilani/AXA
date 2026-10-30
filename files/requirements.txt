@@ -1,0 +1,38 @@
+# Basic agentic RAG on Python 3.13.5.
+# Assumes an OpenAI-compatible chat/embedding API and a small local corpus.
+# Install: python -m pip install -r agentic_project_V1/files/requirements.txt
+# Compatible release ranges; this is not a fully pinned environment lockfile.
+
+# Agent graph, messages, tools, and model/embedding integration.
+langgraph>=1.0,<2.0
+langchain>=1.0,<2.0
+langchain-core>=1.2.22,<2.0
+langchain-openai>=1.0,<2.0
+
+# Split documents and search with langchain_core.vectorstores.InMemoryVectorStore.
+# NumPy is required by the in-memory vector store; no database server is needed.
+langchain-text-splitters>=1.0,<2.0
+numpy>=2.1,<3.0
+
+# Read PDF/Word files and fetch/parse HTML with requests + BeautifulSoup.
+pypdf>=6.0,<7.0
+# Parse embedded CFF/Type1 font encodings used by the PEPTIC paper PDF.
+fonttools>=4.60,<5.0
+python-docx>=1.2,<2.0
+requests>=2.32,<3.0
+beautifulsoup4>=4.13,<5.0
+
+# Course requirements: MCP tools and durable graph state/resume.
+# mcp includes mcp.server.fastmcp for writing a small local tool server.
+langchain-mcp-adapters>=0.2,<1.0
+mcp>=1.12,<2.0
+langgraph-checkpoint-sqlite>=3.0.1,<4.0
+
+# Configuration, tool-argument validation, and optional hosted tracing/evaluation.
+# LangSmith tracing requires configuration; local JSONL traces can use stdlib.
+python-dotenv>=1.0,<2.0
+pydantic>=2.10,<3.0
+langsmith>=0.4,<1.0
+
+# Offline tests for tools, routing, error handling, and evaluation helpers.
+pytest>=8.3,<10.0

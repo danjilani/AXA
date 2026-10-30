@@ -1,0 +1,137 @@
+{
+  "source": "https://threadreaderapp.com/thread/1983545114828882413.html",
+  "author": "Ross Prager",
+  "relationship": "Trial-author status not verified",
+  "posts": [
+    {
+      "order": 1,
+      "id": "1983545114828882413",
+      "url": "https://x.com/ross_prager/status/1983545114828882413",
+      "text": "(1/x) Andromeda-Shock 2 was just published in JAMA and is the most important septic shock trial in the past DECADE.\nThey found that phenotyped resuscitation improves the composite outcome of mortality, vital support, and hospital LOS.\nHere's how you can apply this protocol to your practice 👇",
+      "links": [
+        "https://pbs.twimg.com/media/G4b2qZVXIAEWBns.jpg"
+      ],
+      "images": [
+        "https://pbs.twimg.com/media/G4b2qZVXIAEWBns.jpg"
+      ],
+      "local_images": [
+        "media/G4b2qZVXIAEWBns.jpg"
+      ]
+    },
+    {
+      "order": 2,
+      "id": "1983545117370675303",
+      "url": "https://x.com/ross_prager/status/1983545117370675303",
+      "text": "(2/x) At the core of AS2 is the concept of ‘microcirculation’ or that hemodynamic interventions we perform should improve tissue level perfusion.\nTo assess this, we can use the validated surrogate capillary refill time that helps approximate what is happening in the microcirculation.\nFull article is here: jamanetwork.com/journals/jama/…",
+      "links": [
+        "https://jamanetwork.com/journals/jama/fullarticle/2840823"
+      ],
+      "images": [],
+      "local_images": []
+    },
+    {
+      "order": 3,
+      "id": "1983545119681781792",
+      "url": "https://x.com/ross_prager/status/1983545119681781792",
+      "text": "(3/x) Andromeda-Shock 2 RCT used a tiered approach to guide resuscitation, all centered around cap refill time.\nTier 1:\nCheck Cap Refill - if normal, periodic monitoring (you can't be better than normal!!)\nIf abnormal, first check pulse pressure (PP), a surrogate for stroke volume.\nIf narrow PP, check for fluid responsive.\nIf wide PP, check diastolic blood pressure and if <50mmHg, augment with norepinephrine.\nRepeat cap refill serially.",
+      "links": [
+        "https://pbs.twimg.com/media/G4b3Q9-WUAAVq7e.jpg"
+      ],
+      "images": [
+        "https://pbs.twimg.com/media/G4b3Q9-WUAAVq7e.jpg"
+      ],
+      "local_images": [
+        "media/G4b3Q9-WUAAVq7e.jpg"
+      ]
+    },
+    {
+      "order": 4,
+      "id": "1983545121757954411",
+      "url": "https://x.com/ross_prager/status/1983545121757954411",
+      "text": "(4/x) If after Tier 1 the Cap Refill Time is still abnormal move on to Tier 2 which is echo driven:\n1.  Cardiac dysfunction on echo? Inotropes.\n2.  Fluid responsive? Consider fluid bolus.\n3.  Still hypoperfused despite this? Consider MAP augmentation challenge.\nThe key here is that interventions are performed and then their impact on microcirculation assessed through cap refill time.\nNO empiric 30ml/kg boluses.",
+      "links": [
+        "https://pbs.twimg.com/media/G4b3WTZWMAAt5K5.jpg"
+      ],
+      "images": [
+        "https://pbs.twimg.com/media/G4b3WTZWMAAt5K5.jpg"
+      ],
+      "local_images": [
+        "media/G4b3WTZWMAAt5K5.jpg"
+      ]
+    },
+    {
+      "order": 5,
+      "id": "1983545123771146428",
+      "url": "https://x.com/ross_prager/status/1983545123771146428",
+      "text": "(5/x) So what did the primary outcome show?\nA reduction in composite of mortality, vital support, and hospital LOS (driven primarily by  vital support)\nDirectly from the abstract: “There were 131 131 wins (48.9%) in the CRT-PHR group vs 112 787 (42.1%) in the usual care group for the hierarchical composite primary outcome, with a win ratio of 1.16 (95%CI, 1.02-1.33; P = .04).”",
+      "links": [
+        "https://pbs.twimg.com/media/G4b3wZ8XcAAREaO.jpg"
+      ],
+      "images": [
+        "https://pbs.twimg.com/media/G4b3wZ8XcAAREaO.jpg"
+      ],
+      "local_images": [
+        "media/G4b3wZ8XcAAREaO.jpg"
+      ]
+    },
+    {
+      "order": 6,
+      "id": "1983545278134112616",
+      "url": "https://x.com/ross_prager/status/1983545278134112616",
+      "text": "(6/x) What about secondary outcomes and other key takehomes?\nCRT guided resus patients received less fluid (595 mL vs 847 mL;)\nCRT guided resus patients received more dobutamine (84/684 [12.3%] vs 37/694 [5.3%])\nCRT guided patients had lower CVP and lactate\nCRT guided patients had less FR assessments and received less resuscitative IV fluids\nCRT guided patients had greater improvement in SOFA score over 7 days\nAcross subgroups with greater acuity (high SOFA & lactate) seems to be more of an effect",
+      "links": [
+        "https://pbs.twimg.com/media/G4b36UcXYAAKq34.png"
+      ],
+      "images": [
+        "https://pbs.twimg.com/media/G4b36UcXYAAKq34.png"
+      ],
+      "local_images": [
+        "media/G4b36UcXYAAKq34.png"
+      ]
+    },
+    {
+      "order": 7,
+      "id": "1983545411408134586",
+      "url": "https://x.com/ross_prager/status/1983545411408134586",
+      "text": "(7/x) What does this mean for both the management and research of septic shock?\nDespite decades of negative trials, we don’t have to be nihilistic. We CAN improve outcomes, but the key is in phenotyping our interventions to the patient in front of us.\nWe need to STOP performing ‘one-size-fits-all’ trials for a syndrome like sepsis that is so heterogenous.",
+      "links": [],
+      "images": [],
+      "local_images": []
+    },
+    {
+      "order": 8,
+      "id": "1983545705370178034",
+      "url": "https://x.com/ross_prager/status/1983545705370178034",
+      "text": "(8/x) How do the results of AS-2 change my practice?\n1.  Assess cap refill time  - if normal, monitor periodically.\n2.  If abnormal, think about SV (e.g. narrow pulse pressure is a low SV surrogate) and if low, consider fluids if fluids responsive. If high pulse pressure and a low diastolic, augment the MAP.\nREPEAT THE CRT SERIALLY.\n3.  If this isn’t working and still abnormal CRT, we need to echo the patient as cardiac dysfunction (and congestion) prevalent. This is a echo (+ VeXUS - our Andromeda-VEXUS paper will help color this in a bit more) and then treat the underlying cardiac dysfunction.\nEmpiric fluid loading (30ml/kg), one-size fits all resuscitation is not the answer in 2025.",
+      "links": [
+        "https://pbs.twimg.com/media/G4b4TUGWcAA5sBl.jpg"
+      ],
+      "images": [
+        "https://pbs.twimg.com/media/G4b4TUGWcAA5sBl.jpg"
+      ],
+      "local_images": [
+        "media/G4b4TUGWcAA5sBl.jpg"
+      ]
+    },
+    {
+      "order": 9,
+      "id": "1983546685096652812",
+      "url": "https://x.com/ross_prager/status/1983546685096652812",
+      "text": "(9/x) A huge shoutout is needed for all the AS2 investigators, particularly @AndromedaShock @edu_kattan Jan Bakker, Nico Orozco but so many more.\nThey started this study without funding, and with sheer passion managed to get hundreds of centers worldwide to recruit 1500 patients with phenotyped resuscitation. With this passion, funding, support, and collaborators came to support this vision.\nFor my friends and colleagues here on X, please read this study and share broadly as I think it has the potential to change how we resuscitate septic shock!!\nFull article: (the supplement has a ton of incredible stuff too!) jamanetwork.com/journals/jama/…\nSuper excited to start analyzing our Andromeda-VEXUS data not that the embargo is lifted, stay tuned!\n@NephroP @ArgaizR @ThinkingCC @katiewiskar @KiranRikhraj @nickmmark @TheSGEM @emcrit @PulmCrit @john_basmaji @MaratSlessarev @HoosierPocus @Bram_Rochwerg",
+      "links": [
+        "https://jamanetwork.com/journals/jama/fullarticle/2840823"
+      ],
+      "images": [],
+      "local_images": []
+    },
+    {
+      "order": 10,
+      "id": "1983547156717019145",
+      "url": "https://x.com/ross_prager/status/1983547156717019145",
+      "text": "@AndromedaShock @edu_kattan Pinging a few more to join in the discussion here!!\n@icmteaching @DrAkhilX @cardiacACCP @cliffreid @CharlesLutzMD @FH_Verbrugge @jeffgadsden @CriticalCareNow",
+      "links": [],
+      "images": [],
+      "local_images": []
+    }
+  ]
+}
