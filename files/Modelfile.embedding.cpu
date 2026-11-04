@@ -1,0 +1,2 @@
+FROM embeddinggemma
+PARAMETER num_gpu 0

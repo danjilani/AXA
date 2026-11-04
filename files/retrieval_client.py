@@ -13,6 +13,7 @@ from langgraph.graph import START, END, StateGraph
 from dotenv import load_dotenv
 
 from utils.query_utils import DEFAULT_THREAD_TASK, create_query_model, make_query_node
+from utils.mcp_utils import model_server_environment
 
 BASE = Path(__file__).resolve().parent
 
@@ -45,7 +46,8 @@ async def retrieve(search_text=None, *, chunks_path=BASE / 'chunks.json', k=5,
     if keyword_only:
         args.append('--keyword-only')
     client = MultiServerMCPClient({
-        'papers': {'command': sys.executable, 'args': args, 'transport': 'stdio'}
+        'papers': {'command': sys.executable, 'args': args, 'transport': 'stdio',
+                   'env': model_server_environment()}
     })
     # Keep one server/index alive throughout the graph invocation.
     async with client.session('papers') as session:

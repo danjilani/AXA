@@ -1,0 +1,19 @@
+{
+  "model": "axa-local",
+  "embedding_model": "axa-embed-cpu",
+  "endpoint": "http://localhost:11434/v1",
+  "retrieval": "hybrid",
+  "k": 20,
+  "max_iterations": 10,
+  "temperature": 0,
+  "input_files": [
+    "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\PEPTIC\\paper\\paper.txt",
+    "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\PEPTIC\\supplementary\\peptic_data_sharing.pdf",
+    "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\PEPTIC\\supplementary\\peptic_emethods.pdf"
+  ],
+  "status": "finished",
+  "complete": true,
+  "stop_reason": "complete",
+  "iterations": 2,
+  "elapsed_seconds": 399.43289170000935
+}

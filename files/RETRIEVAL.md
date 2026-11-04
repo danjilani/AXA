@@ -2,6 +2,62 @@
 
 Run these commands from `agentic_project_V1/files` with the project's virtual environment active.
 
+## Fully local Ollama hybrid search
+
+With Ollama running, download both a chat model and an embedding model:
+
+```powershell
+ollama pull qwen2.5:7b
+ollama pull embeddinggemma
+ollama create axa-local -f Modelfile.ollama
+```
+
+Use the values in `.env.ollama.example` in your `.env` for ordinary graph commands. `OPENAI_BASE_URL` directs compatible API requests to Ollama; the key is a placeholder. `OPENAI_EMBEDDING_MODEL` selects a separate embedding model (default is `text-embedding-3-small` for hosted OpenAI). Embedding inputs are sent as strings, supporting local compatible servers. The chat request timeout defaults to 60 seconds and can be raised using `LLM_TIMEOUT_SECONDS`.
+
+To save a trial with hybrid retrieval, full final state, thread text, model-call traces, token counts when returned by Ollama, and elapsed time:
+
+```powershell
+python run_local_trial.py --output results/peptic_ollama_trial_1
+```
+
+The trial runner explicitly points both chat and embeddings to localhost and does not require modifying `.env`. It uses temperature 0, no chat-client retries, up to three drafting rounds, and five hybrid results per search. Pick a new output folder per run to keep traces separate. A failure still records `run.json` and model outputs received so far. Generating valid JSON/citation IDs is separate from factual correctness: inspect the supplied passages and generated claims before evaluating the result.
+
+On the tested GTX 1050 Ti setup, GPU inference failed with an unsupported CUDA PTX toolchain. The trial was completed on CPU using these aliases (no driver changes were made):
+
+```powershell
+ollama create axa-local -f Modelfile.ollama.cpu
+ollama create axa-embed-cpu -f Modelfile.embedding.cpu
+python run_local_trial.py --embedding-model axa-embed-cpu --output results/peptic_ollama_cpu_trial
+```
+
+The MCP client explicitly forwards model endpoint/key/embedding settings to the server subprocess, including settings supplied only in the parent's environment.
+
+## Generate a thread with the AXA graph
+
+`AXA.py` now implements the four generation nodes after loading and chunking:
+
+```text
+Get Documents -> Chunk Documents -> init_llm -> gen_query -> retrieve_chunks -> gen_thread
+                                                   ^                              |
+                                                   +---- incomplete, under limit -+
+```
+
+`init_llm` creates the shared chat model and initializes draft state. `gen_query` uses the task, current draft, previous searches, and collected evidence to plan the next query. `retrieve_chunks` invokes MCP search and accumulates unique source chunks. `gen_thread` revises the entire draft with the available evidence, returning posts, supporting chunk IDs, a short explanation, and a completion flag.
+
+Set `OPENAI_API_KEY` and `OPENAI_CHAT_MODEL` in `.env`, then run:
+
+```powershell
+python AXA.py --article peptic --generate --keyword-only --max-iterations 3
+```
+
+This makes LLM calls for planning/drafting, with BM25 retrieval. Omit `--keyword-only` to use hybrid retrieval and embedding API calls. Optional `--thread-file current_thread.txt` resumes work from draft text; `--task-file task.txt` supplies writing instructions. `--model` overrides the model environment variable; `--k` controls retrieval results. Without `--generate`, `AXA.py` retains the original ingestion/export behavior and makes no model calls.
+
+Edit `prompts/query_planner.txt` and `prompts/thread_generator.txt` to change the node instructions. Draft posts and evidence references are returned separately in `thread_posts`; `current_thread` contains the readable draft. Each generated post is limited to 280 Python characters, including any numbering; this is not X's weighted character-count algorithm. Output is local and nothing is published.
+
+The loop stops when the model marks the draft complete, when no evidence is returned, or at `max_iterations` (default 3, maximum 20). At the limit, an incomplete draft stays `complete=false` with `stop_reason=iteration_limit`. Completion is the model's assessment, not an independent factual evaluation. Missing/invalid model output, unknown source IDs, and MCP errors stop the run. Citation validation confirms IDs exist in retrieved evidence; it does not establish that every claim is supported.
+
+Programmatic usage is `await AXA.run_axa(initial_state, ...)`. The graph has async nodes, so use this wrapper instead of `axa.invoke()`. The wrapper manages one MCP server/session across the loop and closes it afterward. Model clients, tools, and sessions live in `AXAContext`, outside graph state; state contains the draft, evidence, counters, and completion status. Optional injected `llm` and `search_tool` dependencies support offline tests. Each run builds a fresh in-memory index, and embeddings are not cached. This is a bounded drafting workflow; persistent recovery, trace/cost reporting, and evaluation remain separate project work.
+
 1. Install dependencies:
 
    ```powershell

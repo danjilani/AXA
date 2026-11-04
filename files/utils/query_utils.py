@@ -29,7 +29,10 @@ def create_query_model(model_name=None):
     model_name = model_name or os.getenv('OPENAI_CHAT_MODEL')
     if not model_name or not model_name.strip():
         raise ValueError('Set OPENAI_CHAT_MODEL in .env or pass --model for query planning.')
-    return ChatOpenAI(model=model_name.strip(), timeout=60, max_retries=1)
+    timeout = float(os.getenv('LLM_TIMEOUT_SECONDS', '60'))
+    if timeout <= 0:
+        raise ValueError('LLM_TIMEOUT_SECONDS must be positive.')
+    return ChatOpenAI(model=model_name.strip(), timeout=timeout, max_retries=1)
 
 
 def make_query_node(model):
@@ -46,7 +49,13 @@ def make_query_node(model):
         messages = [
             SystemMessage(content=(BASE / 'prompts' / 'query_planner.txt').read_text(encoding='utf-8')),
             HumanMessage(content=json.dumps(
-                {'task': task, 'current_draft_thread': draft}, ensure_ascii=False
+                {'task': task, 'current_draft_thread': draft,
+                 'previous_queries': state.get('query_history', []),
+                 'retrieved_evidence': [
+                     {'chunk_id': chunk['chunk_id'], 'chunk_text': chunk['chunk_text']}
+                     for chunk in state.get('evidence', [])
+                 ],
+                 'remaining_evidence_gap': state.get('draft_reason', '')}, ensure_ascii=False
             )),
         ]
         response = NextQuery.model_validate(await planner.ainvoke(messages))

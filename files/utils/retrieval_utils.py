@@ -4,6 +4,7 @@ from langchain_core.documents import Document
 from langchain_community.retrievers import BM25Retriever
 from langchain_classic.retrievers import EnsembleRetriever
 from langchain_core.embeddings import Embeddings
+import os
 
 def metachunk_to_document(metachunk):
     """Convert a metachunk dictionary to a Document object."""
@@ -62,7 +63,13 @@ class MCPVectorDB:
         if self.enable_semantic:
             embeddings = self.embeddings
             if embeddings is None:
-                embeddings = OpenAIEmbeddings()
+                # Local OpenAI-compatible embedding servers expect strings, not
+                # OpenAI tokenizer IDs. Keep chat and embedding model names separate.
+                embeddings = OpenAIEmbeddings(
+                    model=os.getenv('OPENAI_EMBEDDING_MODEL', 'text-embedding-3-small'),
+                    check_embedding_ctx_length=False,
+                    chunk_size=16,
+                )
             vector_store = InMemoryVectorStore(embeddings)
             vector_store.add_documents(all_documents, ids=list(merged))
             self.embeddings = embeddings

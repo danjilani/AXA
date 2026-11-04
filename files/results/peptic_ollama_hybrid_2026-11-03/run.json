@@ -1,0 +1,17 @@
+{
+  "model": "axa-local",
+  "embedding_model": "embeddinggemma",
+  "endpoint": "http://localhost:11434/v1",
+  "retrieval": "hybrid",
+  "k": 5,
+  "max_iterations": 3,
+  "temperature": 0,
+  "input_files": [
+    "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\PEPTIC\\paper\\paper.txt",
+    "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\PEPTIC\\supplementary\\peptic_data_sharing.pdf",
+    "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\PEPTIC\\supplementary\\peptic_emethods.pdf"
+  ],
+  "status": "error",
+  "error": "Error code: 500 - llama-server process has terminated: exit status 0xc0000409: The system detected an overrun of a stack-based buffer in this application. This overrun could potentially allow a malicious user to gain control of this application.: CUDA error: the provided PTX was compiled with an unsupported toolchain.",
+  "elapsed_seconds": 10.1916699000285
+}
