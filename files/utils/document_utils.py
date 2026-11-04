@@ -148,7 +148,7 @@ def prepend_source_relevance(chunks: list[str], source_relevance: str, startidx:
 
     return [f"[{stype}{i}]: {chunk}" for i, chunk in enumerate(chunks, start=startidx)]
 
-def get_fps() -> list[Path]:
+def get_fps(article_name: str | None = None) -> list[Path]:
     """
     Get the file paths of all documents in the 'docs' directory.
 
@@ -156,7 +156,9 @@ def get_fps() -> list[Path]:
         list[Path]: A list of file paths for all documents in the 'docs' directory.
     """
 
-    article_name: str = input("Enter the article name (e.g., 'peptic', 'vitamins', 'adromeda'): ").strip().lower()
+    if article_name is None:
+        article_name = input("Enter the article name (e.g., 'peptic', 'vitamins', 'andromeda'): ")
+    article_name = article_name.strip().lower()
 
     # Get Documents File Path 
     doc_dir = Path(__file__).parent.parent / "documents"
@@ -165,7 +167,7 @@ def get_fps() -> list[Path]:
         doc_dir = doc_dir / 'PEPTIC'
     elif 'vitamins' in article_name:
         doc_dir = doc_dir / 'VITAMINS'
-    elif 'adromeda' in article_name:
+    elif 'adromeda' in article_name or 'andromeda' in article_name:
         doc_dir = doc_dir / 'ADROMEDA-SHOCK-2'
     else:
         raise ValueError(f"Unknown article name: {article_name}")
@@ -173,7 +175,7 @@ def get_fps() -> list[Path]:
 
     fps = []
     fps.append(doc_dir / 'paper/paper.txt')
-    for fp in (doc_dir / 'supplementary').glob('*.pdf'):
+    for fp in sorted((doc_dir / 'supplementary').glob('*.pdf')):
         fps.append(fp)
 
     return fps

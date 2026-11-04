@@ -1,8 +1,10 @@
 from langgraph.graph import START, END, StateGraph
 from utils.document_utils import load_document, chunk_document, get_fps
-from typing import Callable, TypedDict, Annotated
+from typing import TypedDict, Annotated
 from operator import add
 from pathlib import Path
+import argparse
+import json
 
 class source_cnt(TypedDict):
     main_idx : int
@@ -24,29 +26,32 @@ class retrieval(TypedDict):
     overlap: int
     startidx: source_cnt
 
+# Lang Graph Functions
 def get_fps_lg(state: retrieval):
-    return {'fps': get_fps()}
+    # Explicit paths allow noninteractive runs and avoid appending paths twice.
+    return {} if state.get('fps') else {'fps': get_fps()}
 
 def chunk_documents_lg(state : retrieval):
     fps = state['fps']
     chunk_size = state['chunk_size']
     overlap = state['overlap']
     wrapped_chunks = []
+    counter = state['startidx'].copy()
     for fp in fps:
 
         # Load the Document Content
         document_content = load_document(fp)
 
         # Determine the Source Relevance & Indexing
-        if "paper" in str(fp):
+        if "paper" in Path(fp).parts:
             source_relevance = "Main"
-            startidx = state['startidx']['main_idx']
-        elif "supplementary" in str(fp):
+            startidx = counter['main_idx']
+        elif "supplementary" in Path(fp).parts:
             source_relevance = "Supplementary"
-            startidx = state['startidx']['supp_idx']
+            startidx = counter['supp_idx']
         else:
             source_relevance = "Miscellaneous"
-            startidx = state['startidx']['misc_idx']
+            startidx = counter['misc_idx']
 
         # Chunk the Document
         chunks = chunk_document(document_content, chunk_size, overlap, source_relevance, startidx)
@@ -60,19 +65,31 @@ def chunk_documents_lg(state : retrieval):
                 "chunk_id": chunk.split(":", 1)[0].strip("[]"),
                 "chunk_text": chunk.split(":", 1)[1].strip()
             }
-            for i, chunk in enumerate(chunks)
+            for chunk in chunks
         ])
 
         # Update the start index for the next document
         if source_relevance == "Main":
-            state['startidx']['main_idx'] += len(chunks)
+            counter['main_idx'] += len(chunks)
         elif source_relevance == "Supplementary":
-            state['startidx']['supp_idx'] += len(chunks)
+            counter['supp_idx'] += len(chunks)
         else:
-            state['startidx']['misc_idx'] += len(chunks)
+            counter['misc_idx'] += len(chunks)
 
-    return {'chunks': wrapped_chunks, 'startidx': state['startidx']}
+    return {'chunks': wrapped_chunks, 'startidx': counter}
 
+def export_chunks(chunks, output_path):
+    """Write the selected paper's chunk snapshot for the MCP server."""
+    if not chunks:
+        raise ValueError('No chunks to export.')
+    if len({chunk['chunk_id'] for chunk in chunks}) != len(chunks):
+        raise ValueError('Chunk IDs must be unique before export.')
+    records = [{**chunk, 'fp': str(chunk['fp'])} for chunk in chunks]
+    output_path = Path(output_path)
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    output_path.write_text(json.dumps(records, ensure_ascii=False, indent=2), encoding='utf-8')
+
+# Graph Construction
 axa_graph = StateGraph(retrieval)
 axa_graph.add_node("Get Documents", get_fps_lg)
 axa_graph.add_edge(START, "Get Documents")
@@ -82,15 +99,20 @@ axa_graph.add_edge("Chunk Documents", END)
 axa = axa_graph.compile()
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description='Load and chunk one paper for MCP retrieval.')
+    parser.add_argument('--article', help='peptic, vitamins, or andromeda (prompts if omitted)')
+    parser.add_argument('--output', type=Path, default=Path(__file__).parent / 'chunks.json')
+    args = parser.parse_args()
 
     initial_state = {
-        "fps": [],
+        "fps": get_fps(args.article) if args.article else [],
         "chunks": [],
         "retrieved_chunks": [],
-        "chunk_size": 100,
-        "overlap": 20,
+        "chunk_size": 1000,
+        "overlap": 200,
         "startidx": {"main_idx": 0, "supp_idx": 0, "misc_idx": 0}
     }
 
     final_state = axa.invoke(initial_state)
-    print("Final State:", final_state)
+    export_chunks(final_state['chunks'], args.output)
+    print(f"Exported {len(final_state['chunks'])} chunks to {args.output}")
