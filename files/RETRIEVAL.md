@@ -54,6 +54,49 @@ This makes LLM calls for planning/drafting, with BM25 retrieval. Omit `--keyword
 
 Edit `prompts/query_planner.txt` and `prompts/thread_generator.txt` to change the node instructions. Draft posts and evidence references are returned separately in `thread_posts`; `current_thread` contains the readable draft. Each generated post is limited to 280 Python characters, including any numbering; this is not X's weighted character-count algorithm. Output is local and nothing is published.
 
+### Human review and revision tool
+
+Add `--review` to enable terminal review after the automatic retrieval/drafting loop:
+
+```powershell
+python AXA.py --article peptic --generate --review --max-revisions 3
+```
+
+For the local CPU models and saved model/tool traces:
+
+```powershell
+python run_local_trial.py --model axa-local --embedding-model axa-embed-cpu --review --max-revisions 3 --output results/peptic_review_1
+```
+
+Review displays the draft, its completion status, per-post citation IDs, and retrieved
+passages. Enter Y to accept, N to supply feedback, or C to stop without accepting.
+Feedback invokes the local LangChain `revise_thread` tool, then displays the revised
+draft for review again. This is an explicit tool invocation by the graph, rather than
+model-selected tool calling. It uses the existing retrieved evidence and does not run
+another search. Requests requiring missing facts may therefore remain incomplete.
+
+The tool validates the revised posts and citation IDs before replacing the draft.
+On a revision-tool error, the graph retries up to three times (one initial call plus
+three retries). Each attempt is traced separately. If all four calls fail, the
+previous draft is preserved and the run ends with `stop_reason=revision_error` and
+the last error in `revision_error`. `revision_tool_attempts` records the number of
+calls for the latest requested revision. Retries count as one requested revision.
+Validation failures now supply `revision_correction` on the next attempt: specific
+field errors or invalid citation IDs, the failed output when available, allowed
+source IDs, and the required output schema. The model is instructed to correct
+those issues while preserving reviewer feedback and evidence constraints. Timeouts
+and other operational errors do not add model correction instructions; they retry
+the current request. The original accepted draft is replaced only after validation.
+Human-requested revisions
+have their own limit (default 3, maximum 20); reaching it and requesting another
+revision ends with `revision_limit`. `human_approved` records user acceptance separately
+from the model's `complete` assessment. Acceptance never publishes anything.
+
+Without `--review`, generation remains unattended. Programmatically use
+`run_axa(..., review=True, callbacks=[...])`. The trial runner's `model_calls.jsonl`
+now also contains tool arguments, results, errors, and durations; revision model calls
+inherit the same trace callback. `AXA.py` alone does not save a trace file.
+
 The loop stops when the model marks the draft complete, when no evidence is returned, or at `max_iterations` (default 3, maximum 20). At the limit, an incomplete draft stays `complete=false` with `stop_reason=iteration_limit`. Completion is the model's assessment, not an independent factual evaluation. Missing/invalid model output, unknown source IDs, and MCP errors stop the run. Citation validation confirms IDs exist in retrieved evidence; it does not establish that every claim is supported.
 
 Programmatic usage is `await AXA.run_axa(initial_state, ...)`. The graph has async nodes, so use this wrapper instead of `axa.invoke()`. The wrapper manages one MCP server/session across the loop and closes it afterward. Model clients, tools, and sessions live in `AXAContext`, outside graph state; state contains the draft, evidence, counters, and completion status. Optional injected `llm` and `search_tool` dependencies support offline tests. Each run builds a fresh in-memory index, and embeddings are not cached. This is a bounded drafting workflow; persistent recovery, trace/cost reporting, and evaluation remain separate project work.
@@ -125,6 +168,22 @@ Query planning uses an LLM even when retrieval is `--keyword-only`. For a fully 
 `MCPVectorDB` remains an ordinary retrieval backend; `retrieval_server.create_server()` wraps it with FastMCP. The server owns the in-memory indexes, independently of the ingestion process. Search methods on the backend return IDs, and the server resolves these into readable evidence. No model chooses tools in this demonstration yet: it is a retrieval integration to build on, not the complete agentic paper-to-thread application.
 
 ## Offline checks
+
+`AXA_test.py` contains ten ordered evaluation cases: loading/cleaning, loading
+errors, chunking, thread schema, ingestion/source isolation, retrieval modes, real
+MCP tool calls, graph limits/missing evidence, revision correction/retry exhaustion,
+and human feedback. Each test docstring defines its input, starting state, and
+binary PASS rule. Model responses and embeddings are simulated; this suite does
+not replace actual-model quality evaluation.
+
+```powershell
+python -m pytest AXA_test.py -q -p no:cacheprovider
+python -m pytest AXA_test.py tests -q -p no:cacheprovider --junitxml=evaluation_results/AXA_offline_results.xml
+```
+
+The saved JUnit XML records per-case results and elapsed times for the combined
+suite. Assistant-written single-post baseline examples and their measurement
+limitations are in `documents/codex_tweets/BASELINE_METRICS.md`.
 
 ```powershell
 python -m pytest tests -q -p no:cacheprovider

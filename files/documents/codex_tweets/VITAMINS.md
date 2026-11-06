@@ -1,0 +1,1 @@
+VITAMINS: In 216 adults randomized with septic shock, IV vitamin C + thiamine + hydrocortisone vs hydrocortisone alone did not significantly improve time alive and vasopressor-free by day 7: median 122.1 vs 124.6 hours (P=.83). Open-label trial.

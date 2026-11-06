@@ -1,6 +1,52 @@
+# Local credentials and environments (keep configuration templates).
 .env
+.env.*
+!.env.example
+!.env.*.example
 .venv/
+venv/
+
+# Python caches and test/coverage output.
 __pycache__/
+*.py[cod]
 .pytest_cache/
-files/chunks.json
-files/.axa-run-*/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Downloaded papers, supplements, reference tweets, media, and baseline posts.
+/files/documents/
+
+# Generated trials, evaluation reports, traces, and exported chunks.
+results/
+evaluation_results/
+artifacts/
+logs/
+*.log
+*.jsonl
+/files/chunks.json
+/files/.axa-run-*/
+/files/.axa-evaluation-*/
+
+# Local checkpoints, vector indexes, and database files.
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+*.db
+*.db-wal
+*.db-shm
+
+# Operating-system files.
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Keep source prompts, requirements.txt, Modelfiles, and project documentation.
+# Do not blanket-ignore *.txt, *.json, or *.md: these can be required source files.
+# Already tracked files remain tracked until explicitly removed from Git's index.

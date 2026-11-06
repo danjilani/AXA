@@ -1,0 +1,1 @@
+PEPTIC: In ventilated ICU adults, PPI vs H2-blocker strategies gave hospital mortality of 18.3% vs 17.5% (P=.054; not statistically significant). Clinically important GI bleeding was 1.3% vs 1.8%. Medication crossover limits interpretation.

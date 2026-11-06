@@ -43,6 +43,20 @@ class TrialTrace(BaseCallbackHandler):
     def on_llm_error(self, error, *, run_id, **kwargs):
         self.write({'event': 'model_error', 'run_id': str(run_id), 'error': str(error)})
 
+    def on_tool_start(self, serialized, input_str, *, run_id, inputs=None, **kwargs):
+        self.started[run_id] = time.perf_counter()
+        self.write({'event': 'tool_start', 'run_id': str(run_id),
+                    'name': (serialized or {}).get('name'),
+                    'arguments': inputs if inputs is not None else input_str})
+
+    def on_tool_end(self, output, *, run_id, **kwargs):
+        self.write({'event': 'tool_end', 'run_id': str(run_id), 'result': output,
+                    'elapsed_seconds': time.perf_counter() - self.started.pop(run_id, time.perf_counter())})
+
+    def on_tool_error(self, error, *, run_id, **kwargs):
+        self.write({'event': 'tool_error', 'run_id': str(run_id), 'error': str(error),
+                    'elapsed_seconds': time.perf_counter() - self.started.pop(run_id, time.perf_counter())})
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -52,6 +66,8 @@ def main():
     parser.add_argument('--iterations', type=int, default=3)
     parser.add_argument('--k', type=int, default=5)
     parser.add_argument('--timeout', type=float, default=300)
+    parser.add_argument('--review', action='store_true', help='Review and revise the draft interactively.')
+    parser.add_argument('--max-revisions', type=int, default=3)
     parser.add_argument('--output', type=Path, required=True)
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=True)
@@ -63,25 +79,29 @@ def main():
     os.environ['OPENAI_API_BASE'] = args.endpoint
     os.environ['OPENAI_API_KEY'] = 'ollama'
     os.environ['OPENAI_EMBEDDING_MODEL'] = args.embedding_model
+    trace = TrialTrace(trace_path)
     model = ChatOpenAI(model=args.model, base_url=args.endpoint, api_key='ollama',
-                       temperature=0, timeout=args.timeout, max_retries=0,
-                       callbacks=[TrialTrace(trace_path)])
+                       temperature=0, timeout=args.timeout, max_retries=0)
     state = dict(fps=get_fps('peptic'), chunks=[], retrieved_chunks=[],
                  chunk_size=1000, overlap=200,
                  startidx={'main_idx': 0, 'supp_idx': 0, 'misc_idx': 0},
-                 task_prompt=DEFAULT_THREAD_TASK, current_thread='', max_iterations=args.iterations)
+                 task_prompt=DEFAULT_THREAD_TASK, current_thread='', max_iterations=args.iterations,
+                 max_revisions=args.max_revisions)
     metadata = {'model': args.model, 'embedding_model': args.embedding_model,
                 'endpoint': args.endpoint, 'retrieval': 'hybrid', 'k': args.k,
                 'max_iterations': args.iterations, 'temperature': 0,
+                'review': args.review, 'max_revisions': args.max_revisions,
                 'input_files': [str(p) for p in state['fps']]}
     started = time.perf_counter()
     try:
-        result = asyncio.run(run_axa(state, llm=model, mode='hybrid', k=args.k))
+        result = asyncio.run(run_axa(state, llm=model, mode='hybrid', k=args.k,
+                                    review=args.review, callbacks=[trace]))
         (args.output / 'state.json').write_text(
             json.dumps(result, ensure_ascii=False, indent=2, default=str), encoding='utf-8')
         (args.output / 'thread.md').write_text(result['current_thread'] + '\n', encoding='utf-8')
         metadata.update(status='finished', complete=result['complete'],
-                        stop_reason=result['stop_reason'], iterations=result['iteration'])
+                        stop_reason=result['stop_reason'], iterations=result['iteration'],
+                        revision_count=result['revision_count'], human_approved=result['human_approved'])
         print(result['current_thread'], flush=True)
     except Exception as error:
         metadata.update(status='error', error=str(error))

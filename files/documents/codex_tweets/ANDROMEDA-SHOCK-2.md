@@ -1,0 +1,1 @@
+ANDROMEDA-SHOCK-2: In early septic shock, capillary-refill-guided personalized resuscitation beat usual care on a 28-day composite of death, vital-support duration and hospital stay (win ratio 1.16, 95% CI 1.02-1.33), driven mainly by shorter vital support.
