@@ -1,5 +1,9 @@
 # EE 599: Agentic Application Project
 
+## AXA version one submission
+
+Project materials: [first-version report](REPORT_V1.md), [setup and evaluation guide](README_RUN.md), and [architecture flowchart](files/JilaniDaniel_EE599-F26_AgenticFlowchart.png). The first-version Git tag is `v1`. The original course specification follows below.
+
 **Fall 2026 · Individual project; no teams**
 
 Build an AI-agent application for a specific user and task. The agent must use tools, choose actions based on what it finds, and produce a result the user can check. Measure how well it works, make one change based on the results, and measure it again.

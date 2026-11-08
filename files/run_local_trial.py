@@ -1,4 +1,4 @@
-"""Save an actual PEPTIC/Ollama hybrid-search trial and its model-call trace."""
+"""Save an actual paper/Ollama hybrid-search trial and its model-call trace."""
 
 import argparse
 import asyncio
@@ -60,6 +60,7 @@ class TrialTrace(BaseCallbackHandler):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--article', choices=['peptic', 'vitamins', 'andromeda'], default='peptic')
     parser.add_argument('--model', default='axa-local')
     parser.add_argument('--embedding-model', default='embeddinggemma')
     parser.add_argument('--endpoint', default='http://localhost:11434/v1')
@@ -82,12 +83,12 @@ def main():
     trace = TrialTrace(trace_path)
     model = ChatOpenAI(model=args.model, base_url=args.endpoint, api_key='ollama',
                        temperature=0, timeout=args.timeout, max_retries=0)
-    state = dict(fps=get_fps('peptic'), chunks=[], retrieved_chunks=[],
+    state = dict(fps=get_fps(args.article), chunks=[], retrieved_chunks=[],
                  chunk_size=1000, overlap=200,
                  startidx={'main_idx': 0, 'supp_idx': 0, 'misc_idx': 0},
                  task_prompt=DEFAULT_THREAD_TASK, current_thread='', max_iterations=args.iterations,
                  max_revisions=args.max_revisions)
-    metadata = {'model': args.model, 'embedding_model': args.embedding_model,
+    metadata = {'article': args.article, 'model': args.model, 'embedding_model': args.embedding_model,
                 'endpoint': args.endpoint, 'retrieval': 'hybrid', 'k': args.k,
                 'max_iterations': args.iterations, 'temperature': 0,
                 'review': args.review, 'max_revisions': args.max_revisions,

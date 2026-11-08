@@ -167,7 +167,69 @@ Query planning uses an LLM even when retrieval is `--keyword-only`. For a fully 
 
 `MCPVectorDB` remains an ordinary retrieval backend; `retrieval_server.create_server()` wraps it with FastMCP. The server owns the in-memory indexes, independently of the ingestion process. Search methods on the backend return IDs, and the server resolves these into readable evidence. No model chooses tools in this demonstration yet: it is a retrieval integration to build on, not the complete agentic paper-to-thread application.
 
-## Offline checks
+## Semantic similarity evaluation
+
+With Ollama running and the CPU aliases installed, generate **three independent
+runs for each of the three papers** (nine runs total), with no human review or
+revision, then score them:
+
+```powershell
+python AXA_eval.py --mode generate --threshold 0.80 --output evaluation_results/semantic_trial_1
+```
+
+This can take considerable time on CPU: each trial loads/indexes the selected
+paper and supplements again. The per-trial wall-clock cap defaults to 1800 seconds
+(`--trial-timeout`), and individual model requests default to 300 seconds
+(`--timeout`). `--iterations`, `--k`, `--model`, `--embedding-model`, and `--endpoint`
+are configurable. Defaults are local `axa-local` and `axa-embed-cpu`; no hosted
+endpoint is used by default. The current generator uses temperature 0; repeated
+runs can produce identical outputs. Scoring uses the same embedding model for
+both texts and cosine similarity, not an LLM grader.
+
+Before launching trials or scoring saved runs, the evaluator checks the server's
+model inventory. If Ollama is stopped or a required model is missing, it exits
+with a setup message instead of creating nine failed trials. Start the Ollama app,
+or keep `ollama serve` running in another terminal. Existing failed evaluation
+reports are retained; use a new output directory after correcting setup errors.
+
+Alternatively, prompt for three saved results folders per paper:
+
+```powershell
+python AXA_eval.py --mode existing --threshold 0.80 --post-index 1 --output evaluation_results/saved_trial_1
+```
+
+`--post-index` selects a 1-based post from each result's `state.json/thread_posts`
+(default: first post). If structured state is unavailable, blank-line-separated
+paragraphs in `thread.md` are treated as posts. Selection is fixed before scoring;
+the script does not pick whichever post gets the highest score. Blank folder input
+means a missing/failed attempt. Existing folders with recorded revisions or a
+different paper identity are rejected. Legacy folders without provenance metadata
+can be evaluated but are explicitly marked unverified in the JSON report.
+
+To avoid interactive prompts, supply `--results-json selections.json`. It must map
+`peptic`, `vitamins`, and `andromeda` to exactly three folder strings, null slots,
+or objects such as `{"folder": "results/run_1", "post_index": 2}`. Relative paths
+in that manifest are resolved relative to the manifest file's directory.
+
+References default to `documents/codex_tweets/{PEPTIC,VITAMINS,ANDROMEDA-SHOCK-2}.md`.
+Use `--reference-dir` for a directory with alternate plain-text reference posts
+using those filenames. Codex examples are comparison references, not verified
+author ground truth. For a valid comparison, select your references, post-selection
+rule, and threshold before examining scores. The default 0.80 is uncalibrated;
+calibrate on separate examples. Similarity does not establish factual correctness,
+numerical accuracy, or full coverage of the paper.
+
+The output contains `evaluation.json`, `evaluation.md`, and (in generate mode)
+`runs/<paper>/attempt_<n>/` with the usual model/tool traces and generation outputs.
+Score >= threshold passes. Each paper's observed `pass@3` is 1 if any of its three
+runs passes; `pass^3` is 1 if all three pass. Macro metrics average those outcomes
+across the three papers. Missing runs, duplicates, timeouts, generation errors,
+revised runs, and scoring errors count as failures rather than being omitted.
+JSON includes the exact selected posts, reference hashes, provenance, configuration,
+errors, and elapsed times. Scoring token usage is unavailable through the embedding
+adapter. Use a new output directory for each evaluation.
+
+## Offline test commands
 
 `AXA_test.py` contains ten ordered evaluation cases: loading/cleaning, loading
 errors, chunking, thread schema, ingestion/source isolation, retrieval modes, real
