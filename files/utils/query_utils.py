@@ -35,6 +35,22 @@ def create_query_model(model_name=None):
     return ChatOpenAI(model=model_name.strip(), timeout=timeout, max_retries=1)
 
 
+def critic_client(writer, timeout=1200):
+    """Give an OpenAI-compatible critic its own transport timeout and client.
+
+    Injected non-OpenAI models keep their own transport configuration.
+    Reconstructing from public configuration avoids mutating the writer's client.
+    """
+    if timeout <= 0:
+        raise ValueError('Critic timeout must be positive.')
+    if not isinstance(writer, ChatOpenAI):
+        return writer
+    return ChatOpenAI(**{**writer.model_dump(), 'request_timeout': timeout,
+                         'callbacks': writer.callbacks, 'tags': writer.tags,
+                         'metadata': writer.metadata, 'http_client': writer.http_client,
+                         'http_async_client': writer.http_async_client})
+
+
 def make_query_node(model):
     """Create a LangGraph node. Inject a model to test without hosted API calls."""
     planner = model.with_structured_output(NextQuery, method='json_schema')
@@ -55,7 +71,9 @@ def make_query_node(model):
                      {'chunk_id': chunk['chunk_id'], 'chunk_text': chunk['chunk_text']}
                      for chunk in state.get('evidence', [])
                  ],
-                 'remaining_evidence_gap': state.get('draft_reason', '')}, ensure_ascii=False
+                 'remaining_evidence_gap': state.get('draft_reason', ''),
+                 'critic_feedback': state.get('critic_feedback'),
+                 'thread_length': state.get('thread_length')}, ensure_ascii=False
             )),
         ]
         response = NextQuery.model_validate(await planner.ainvoke(messages))

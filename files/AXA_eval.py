@@ -1,6 +1,6 @@
 """Score three independent AXA attempts per paper using embedding cosine similarity.
 
-Run with --mode generate for 9 real, unrevised local-model trials, or --mode existing
+Run with --mode generate for 9 local-model trials without human revisions, or --mode existing
 to select 3 result folders per paper. Defaults to the assistant-written codex_tweets
 reference posts, which are comparison references, not verified author ground truth.
 """
@@ -17,6 +17,7 @@ import time
 from urllib.request import Request, urlopen
 
 from langchain_openai import OpenAIEmbeddings
+from utils.thread_display import post_body
 
 BASE = Path(__file__).resolve().parent
 PAPERS = {'peptic': ('PEPTIC', 'PEPTIC.md'),
@@ -97,7 +98,10 @@ def load_selected_post(folder, paper, post_index=1):
         posts = [post.strip() for post in thread_path.read_text(encoding='utf-8').split('\n\n') if post.strip()]
     if post_index > len(posts) or not isinstance(posts[post_index - 1], str) or not posts[post_index - 1].strip():
         raise ValueError(f'Post {post_index} is missing or empty (found {len(posts)} posts).')
-    return posts[post_index - 1].strip(), {
+    selected = post_body(posts[post_index - 1])
+    if not selected:
+        raise ValueError(f'Post {post_index} has no body text.')
+    return selected, {
         'folder': str(folder), 'post_index': post_index,
         'paper_identity_verified': bool(metadata.get('article') or input_files),
         'revision_state_available': state_path.exists(),
@@ -189,8 +193,13 @@ def generate_trials(args, output):
                        '--article', paper, '--model', args.model,
                        '--embedding-model', args.embedding_model, '--endpoint', args.endpoint,
                        '--iterations', str(args.iterations), '--k', str(args.k),
-                       '--timeout', str(args.timeout), '--output', str(folder)]
-            print(f'Generating {paper}, attempt {attempt}/3 (no human review or revision)...', flush=True)
+                       '--timeout', str(args.timeout), '--output', str(folder), '--no-memory']
+            command += ['--critic-iterations', str(getattr(args, 'critic_iterations', 5)),
+                        '--critic-target', str(getattr(args, 'critic_target', 9.0)),
+                        '--min-posts', str(getattr(args, 'min_posts', 5)),
+                        '--target-posts', str(getattr(args, 'target_posts', 8)),
+                        '--max-posts', str(getattr(args, 'max_posts', 10))]
+            print(f'Generating {paper}, attempt {attempt}/3 (no human review or human revision)...', flush=True)
             try:
                 with (folder / 'console.log').open('w', encoding='utf-8') as log:
                     result = subprocess.run(command, cwd=BASE, stdout=log, stderr=subprocess.STDOUT,
@@ -257,6 +266,11 @@ def main():
     parser.add_argument('--model', default='axa-local')
     parser.add_argument('--iterations', type=int, default=3)
     parser.add_argument('--k', type=int, default=5)
+    parser.add_argument('--critic-iterations', type=int, default=5)
+    parser.add_argument('--critic-target', type=float, default=9.0)
+    parser.add_argument('--min-posts', type=int, default=5)
+    parser.add_argument('--target-posts', type=int, default=8)
+    parser.add_argument('--max-posts', type=int, default=10)
     parser.add_argument('--timeout', type=float, default=300)
     parser.add_argument('--trial-timeout', type=float, default=1800, help='Wall-clock cap per generated trial in seconds.')
     parser.add_argument('--output', type=Path, default=BASE / 'evaluation_results' / datetime.now().strftime('semantic_%Y%m%d_%H%M%S'))
@@ -265,6 +279,10 @@ def main():
         parser.error('--threshold must be between -1 and 1.')
     if args.post_index < 1 or not 1 <= args.iterations <= 20 or not 1 <= args.k <= 20:
         parser.error('Require post-index >= 1, iterations 1..20, and k 1..20.')
+    if not 0 <= args.critic_iterations <= 20 or not math.isfinite(args.critic_target) or not 1 <= args.critic_target <= 10:
+        parser.error('Require critic-iterations 0..20 and a finite critic-target between 1 and 10.')
+    if not 1 <= args.min_posts <= args.target_posts <= args.max_posts <= 10:
+        parser.error('Require 1 <= min-posts <= target-posts <= max-posts <= 10.')
     if any(not math.isfinite(value) or value <= 0 for value in (args.timeout, args.trial_timeout)):
         parser.error('Timeouts must be finite and positive.')
     mode = args.mode or ('existing' if args.results_json else None)
@@ -306,6 +324,10 @@ def main():
                                       'timeout_seconds': args.timeout, 'trial_timeout_seconds': args.trial_timeout,
                                       'temperature': 0, 'review': False} if mode == 'generate' else None,
               'papers': []}
+    if mode == 'generate':
+        report['generation_settings'].update(
+            max_critic_iterations=args.critic_iterations, critic_target_score=args.critic_target,
+            thread_length={'minimum': args.min_posts, 'target': args.target_posts, 'maximum': args.max_posts})
     for paper in PAPERS:
         print(f'Scoring {paper}...', flush=True)
         scored = evaluate_paper(paper, references[paper], selections[paper], embeddings, args.threshold)

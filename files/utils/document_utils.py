@@ -157,7 +157,7 @@ def get_fps(article_name: str | None = None) -> list[Path]:
     """
 
     if article_name is None:
-        article_name = input("Enter the article name (e.g., 'peptic', 'vitamins', 'andromeda'): ")
+        article_name = input("Enter article (peptic, vitamins, andromeda, preoxi, prevent, challenge): ")
     article_name = article_name.strip().lower()
 
     # Get Documents File Path 
@@ -169,6 +169,14 @@ def get_fps(article_name: str | None = None) -> list[Path]:
         doc_dir = doc_dir / 'VITAMINS'
     elif 'adromeda' in article_name or 'andromeda' in article_name:
         doc_dir = doc_dir / 'ADROMEDA-SHOCK-2'
+    elif article_name in ('preoxi', 'prevent', 'challenge'):
+        doc_dir = doc_dir / article_name.upper()
+    elif article_name in ('hydroclimate', 'hydroclimate-volatility'):
+        doc_dir = doc_dir / 'HYDROCLIMATE-VOLATILITY'
+    elif article_name in ('flash2', 'flashattention2', 'flash-attention-2'):
+        doc_dir = doc_dir / 'FLASH-ATTENTION-2'
+    elif article_name in ('mapgeometry', 'google-maps-geometry'):
+        doc_dir = doc_dir / 'GOOGLE-MAPS-GEOMETRY'
     else:
         raise ValueError(f"Unknown article name: {article_name}")
         

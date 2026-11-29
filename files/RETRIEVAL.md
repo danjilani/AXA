@@ -1,5 +1,17 @@
 # Run retrieval through MCP
 
+The current graph includes critic-driven correction before human review. Defaults
+are five automatic correction rounds while the average critic score is below 9,
+with an eight-post target and a 5–10 substantive-post range. A critic-requested
+evidence gap triggers a new query/retrieval before revision. The separate initial
+retrieval budget still defaults to three rounds; automatic corrections can add at
+most one search each. See `../README_RUN.md` for current controls and loop statuses.
+Use `--critic-iterations 0` for scoring without automatic correction.
+Within that same budget, scores below 5 or an explicit catastrophic factual-error
+flag trigger fresh outline planning and a `regenerate_thread` tool call. The old
+draft is omitted from those prompts, retained in critic history, and only replaced
+after a validated generation succeeds. Missing evidence is retrieved first.
+
 Run these commands from `agentic_project_V1/files` with the project's virtual environment active.
 
 ## Fully local Ollama hybrid search
@@ -78,7 +90,7 @@ another search. Requests requiring missing facts may therefore remain incomplete
 The tool validates the revised posts and citation IDs before replacing the draft.
 On a revision-tool error, the graph retries up to three times (one initial call plus
 three retries). Each attempt is traced separately. If all four calls fail, the
-previous draft is preserved and the run ends with `stop_reason=revision_error` and
+previous draft is preserved and returns to human review with `stop_reason=revision_error` and
 the last error in `revision_error`. `revision_tool_attempts` records the number of
 calls for the latest requested revision. Retries count as one requested revision.
 Validation failures now supply `revision_correction` on the next attempt: specific
@@ -86,7 +98,12 @@ field errors or invalid citation IDs, the failed output when available, allowed
 source IDs, and the required output schema. The model is instructed to correct
 those issues while preserving reviewer feedback and evidence constraints. Timeouts
 and other operational errors do not add model correction instructions; they retry
-the current request. The original accepted draft is replaced only after validation.
+the current request. Human revisions now also require a fixed feedback checklist
+and independent verification of requested edits and cited evidence. Unchanged
+requested edits, unsupported claims, and failed verification trigger correction;
+all attempts share the same four-call writer budget. Failure returns the previous
+draft and unresolved items to review. See `README_RUN.md` for current details.
+The original accepted draft is replaced only after validation and verification.
 Human-requested revisions
 have their own limit (default 3, maximum 20); reaching it and requesting another
 revision ends with `revision_limit`. `human_approved` records user acceptance separately

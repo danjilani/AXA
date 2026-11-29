@@ -1,0 +1,8 @@
+[
+  {"id": "peptic", "directory": "PEPTIC", "reference_relationship": "Paul Young, corresponding author", "evaluation_role": "development", "evaluation_note": "Used during development/tuning; not an untouched held-out case"},
+  {"id": "vitamins", "directory": "VITAMINS", "reference_relationship": "Independent commentator, not a paper author"},
+  {"id": "andromeda", "directory": "ADROMEDA-SHOCK-2", "reference_relationship": "Trial-author status not verified"},
+  {"id": "preoxi", "directory": "PREOXI", "reference_relationship": "Independent clinical commentator; paper-author identity not verified"},
+  {"id": "prevent", "directory": "PREVENT", "reference_relationship": "Independent clinical commentator; paper-author identity not verified"},
+  {"id": "challenge", "directory": "CHALLENGE", "reference_relationship": "Independent clinical commentator, not a paper author"}
+]

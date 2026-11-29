@@ -7,11 +7,13 @@ import sys
 from tempfile import TemporaryDirectory
 
 import pytest
+pytestmark = pytest.mark.usefixtures('scripted_critic_audit')
 from langchain_core.runnables import RunnableLambda
 
 BASE = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(BASE))
 from AXA import run_axa
+from revision_test_helpers import revision_response
 
 
 class ScriptedLLM:
@@ -24,6 +26,17 @@ class ScriptedLLM:
     def with_structured_output(self, schema, *, method):
         async def answer(messages):
             data = json.loads(messages[1].content)
+            extra = revision_response(schema, data)
+            if extra is not None:
+                return extra
+            if schema.__name__ == 'ThreadCritique':
+                return {**{name: {'score': 7, 'reason': 'Offline test assessment.', 'chunk_ids': []}
+                           for name in ('results_relevance', 'paper_methodology', 'thread_organization', 'clarity', 'engagement')},
+                        'opening_effective': True, 'opening_feedback': 'Clear test opening.',
+                        'closing_effective': True, 'closing_feedback': 'Clear test takeaway.',
+                        'voice_effective': True, 'voice_feedback': 'Conversational test voice.',
+                        'suggested_revisions': [], 'critical_issues': [],
+                        'evidence_limitations': 'Synthetic evidence only.'}
             if schema.__name__ == 'NextQuery':
                 self.query_calls.append(data)
                 return {'query_text': 'mortality' if len(self.query_calls) == 1 else 'limitations',
@@ -37,8 +50,9 @@ class ScriptedLLM:
 
 
 @pytest.fixture
-def initial_state():
+def initial_state(monkeypatch):
     with TemporaryDirectory(prefix='.axa-tests-', dir=Path(__file__).parent) as folder:
+        monkeypatch.setattr('AXA.DEFAULT_CHECKPOINT_PATH', Path(folder) / 'checkpoints.db')
         paper = Path(folder) / 'paper'
         paper.mkdir()
         paths = []
@@ -49,7 +63,8 @@ def initial_state():
             paths.append(path)
         yield dict(fps=paths, chunks=[], retrieved_chunks=[], chunk_size=1000, overlap=200,
                    startidx={'main_idx': 0, 'supp_idx': 0, 'misc_idx': 0},
-                   task_prompt='Explain the study and limitations.', current_thread='', max_iterations=3)
+                   task_prompt='Explain the study and limitations.', current_thread='', max_iterations=3,
+                   min_posts=1, target_posts=1, max_critic_iterations=0)
 
 
 def search_tool():
@@ -138,14 +153,27 @@ def test_feedback_invokes_revision_tool_and_returns_to_review(initial_state, mon
     model = RevisionLLM()
     tool, calls = search_tool()
     result = asyncio.run(run_axa(initial_state, llm=model, search_tool=tool, review=True,
-                                 callbacks=[TrialTrace(trace_path)]))
+                                 callbacks=[TrialTrace(trace_path)], thread_id='verified-human-revision'))
     assert result['human_approved'] is True
     assert result['stop_reason'] == 'human_approved'
     assert result['revision_count'] == 1 and len(calls) == 1
+    assert result['human_revision_status'] == 'verified'
+    assert result['human_revision_plan']['requirements']
+    assert result['human_revision_verification']['passed']
+    assert len(result['human_revision_history']) == 1
+    async def saved_verification():
+        import AXA
+        from langgraph.checkpoint.sqlite.aio import AsyncSqliteSaver
+        async with AsyncSqliteSaver.from_conn_string(str(AXA.DEFAULT_CHECKPOINT_PATH)) as saver:
+            saved = await saver.aget_tuple({'configurable': {'thread_id': 'verified-human-revision'}})
+            return saved.checkpoint['channel_values']
+    saved = asyncio.run(saved_verification())
+    assert saved['human_revision_plan'] == result['human_revision_plan']
+    assert saved['human_revision_history'] == result['human_revision_history']
     assert result['current_thread'] == 'Mortality was an outcome assessed by the study.'
     assert model.draft_calls[1]['human_feedback'] == 'Use simpler wording.'
     assert model.draft_calls[1]['current_draft_thread'] == 'The study measured mortality.'
-    events = [json.loads(line) for line in trace_path.read_text().splitlines()]
+    events = [json.loads(line) for line in trace_path.read_text(encoding='utf-8').splitlines()]
     starts = [event for event in events if event['event'] == 'tool_start']
     assert len(starts) == 1 and starts[0]['name'] == 'revise_thread'
     assert starts[0]['arguments'] == {'feedback': 'Use simpler wording.'}
@@ -174,17 +202,19 @@ def test_revision_limit_stops_repeated_requests(initial_state, monkeypatch):
 def test_invalid_revision_preserves_original_and_traces_error(initial_state, monkeypatch):
     from run_local_trial import TrialTrace
 
-    replies = iter(['n', 'Simplify.'])
+    replies = iter(['n', 'Simplify.', 'c'])
     monkeypatch.setattr('builtins.input', lambda _: next(replies))
     trace_path = initial_state['fps'][0].parent / 'trace.jsonl'
     tool, _ = search_tool()
     result = asyncio.run(run_axa(initial_state, llm=RevisionLLM(invalid_revision=True),
                                  search_tool=tool, review=True, callbacks=[TrialTrace(trace_path)]))
-    assert result['stop_reason'] == 'revision_error'
+    assert result['stop_reason'] == 'human_cancelled'
+    assert result['human_revision_status'] == 'failed'
+    assert len(result['human_revision_history']) == 4
     assert 'not retrieved' in result['revision_error']
     assert result['current_thread'] == 'The study measured mortality.'
     assert result['human_approved'] is False
-    events = [json.loads(line) for line in trace_path.read_text().splitlines()]
+    events = [json.loads(line) for line in trace_path.read_text(encoding='utf-8').splitlines()]
     assert sum(e['event'] == 'tool_error' for e in events) == 4
     assert sum(e['event'] == 'tool_start' for e in events) == 4
     assert result['revision_tool_attempts'] == 4
@@ -228,7 +258,7 @@ def test_revision_tool_recovers_within_retry_budget(initial_state, monkeypatch, 
     assert result['current_thread'] == 'Mortality was an outcome assessed by the study.'
     assert len(calls) == 1
     assert all(data['revision_correction'] is None for data in model.retry_inputs)
-    events = [json.loads(line) for line in trace_path.read_text().splitlines()]
+    events = [json.loads(line) for line in trace_path.read_text(encoding='utf-8').splitlines()]
     assert sum(e['event'] == 'tool_error' for e in events) == failures
     assert sum(e['event'] == 'tool_end' for e in events) == 1
 
@@ -292,7 +322,7 @@ def test_revision_corrects_output_using_error_feedback(initial_state, monkeypatc
         assert issue['field'] == 'posts' and issue['type'] == 'missing'
     else:
         assert correction['previous_output'] == '{bad json'
-    events = [json.loads(line) for line in trace_path.read_text().splitlines()]
+    events = [json.loads(line) for line in trace_path.read_text(encoding='utf-8').splitlines()]
     starts = [event for event in events if event['event'] == 'tool_start']
     assert starts[1]['arguments']['correction'] == correction
 

@@ -18,6 +18,7 @@ import sys
 from tempfile import TemporaryDirectory
 
 import pytest
+pytestmark = pytest.mark.usefixtures('scripted_critic_audit')
 from langchain_core.embeddings import Embeddings
 from langchain_core.runnables import RunnableLambda
 from langchain_mcp_adapters.client import MultiServerMCPClient
@@ -40,7 +41,8 @@ def workspace():
 
 
 @pytest.fixture
-def initial_state(workspace):
+def initial_state(workspace, monkeypatch):
+    monkeypatch.setattr('AXA.DEFAULT_CHECKPOINT_PATH', workspace / 'checkpoints.db')
     paper = workspace / 'paper'
     paper.mkdir()
     paths = []
@@ -52,7 +54,7 @@ def initial_state(workspace):
     return dict(fps=paths, chunks=[], retrieved_chunks=[], chunk_size=1000,
                 overlap=200, startidx={'main_idx': 0, 'supp_idx': 0, 'misc_idx': 0},
                 task_prompt='Explain the study and limitations.', current_thread='',
-                max_iterations=2, max_revisions=1)
+                max_iterations=2, max_revisions=1, min_posts=1, target_posts=1, max_critic_iterations=0)
 
 
 class SyntheticEmbeddings(Embeddings):
@@ -79,6 +81,19 @@ class ScriptedModel:
 
         async def respond(messages):
             data = json.loads(messages[1].content)
+            sys.path.insert(0, str(Path(__file__).resolve().parent / 'tests'))
+            from revision_test_helpers import revision_response
+            extra = revision_response(schema, data)
+            if extra is not None:
+                return extra
+            if schema.__name__ == 'ThreadCritique':
+                return {**{name: {'score': 7, 'reason': 'Offline test assessment.', 'chunk_ids': []}
+                           for name in ('results_relevance', 'paper_methodology', 'thread_organization', 'clarity', 'engagement')},
+                        'opening_effective': True, 'opening_feedback': 'Clear test opening.',
+                        'closing_effective': True, 'closing_feedback': 'Clear test takeaway.',
+                        'voice_effective': True, 'voice_feedback': 'Conversational test voice.',
+                        'suggested_revisions': [], 'critical_issues': [],
+                        'evidence_limitations': 'Synthetic evidence only.'}
             if schema.__name__ == 'NextQuery':
                 self.queries.append(data)
                 return {'query_text': 'mortality' if len(self.queries) == 1 else 'limitations',
@@ -161,7 +176,7 @@ def test_04_thread_schema():
         draft = deepcopy(valid)
         draft['posts'][0][field] = value
         invalid.append(draft)
-    invalid.extend([{**valid, 'posts': []}, {**valid, 'posts': valid['posts'] * 9},
+    invalid.extend([{**valid, 'posts': []}, {**valid, 'posts': valid['posts'] * 11},
                     {**valid, 'unexpected': 'field'}])
     for draft in invalid:
         with pytest.raises(ValidationError):
@@ -241,7 +256,7 @@ def test_08_bounded_graph_and_missing_evidence(initial_state):
 def test_09_revision_error_correction_and_retry_limit(initial_state, workspace, monkeypatch):
     """Input: invalid revision citations; state: one revision allowed. PASS: error feedback repairs, or stops after 4 failures preserving draft."""
     for defects in (1, 99):
-        replies = iter(['n', 'Explain the limitation.', 'y'])
+        replies = iter(['n', 'Explain the limitation.', 'y' if defects == 1 else 'c'])
         monkeypatch.setattr('builtins.input', lambda _: next(replies))
         model = ScriptedModel(defects=defects)
         tool, _ = fake_search()
@@ -257,7 +272,8 @@ def test_09_revision_error_correction_and_retry_limit(initial_state, workspace, 
             assert result['human_approved'] is True and result['revision_tool_attempts'] == 2
             assert sum(event['event'] == 'tool_error' for event in events) == 1
         else:
-            assert result['stop_reason'] == 'revision_error' and not result['human_approved']
+            assert result['stop_reason'] == 'human_cancelled' and not result['human_approved']
+            assert result['human_revision_status'] == 'failed'
             assert result['revision_tool_attempts'] == 4 and len(model.revisions) == 4
             assert result['current_thread'] == 'The study measured mortality.'
             assert sum(event['event'] == 'tool_error' for event in events) == 4
