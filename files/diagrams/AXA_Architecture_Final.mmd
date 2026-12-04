@@ -1,0 +1,67 @@
+flowchart TB
+    User["User / terminal UI<br/>Task, selected files, run settings"]
+    Paper["Selected paper + supplements<br/>UNTRUSTED content"]
+    Prep["Document utilities<br/>Load, clean, normalize, chunk; canonical IDs"]
+    MCP["Local FastMCP server / stdio<br/>search_paper + get_chunk<br/>BM25 + in-memory vector index"]
+    Embed["Embedding model service<br/>Ollama / configured endpoint"]
+    Chat["Chat model service<br/>Ollama / configured API"]
+
+    subgraph Agent["LangGraph orchestrator — logical application boundary"]
+        State["Explicit state and bounded routing<br/>Evidence, draft, feedback, counters, retries"]
+        Plan["Query planner"]
+        Draft["Thread generator + structural validation<br/>Bounded search/draft loop"]
+        Critic["Critic + revision tools<br/>Manual: score once<br/>Automatic: bounded revise/regenerate"]
+        State --> Plan
+        Draft --> Critic
+        Draft -->|"More evidence, within budget"| Plan
+        Critic -.->|"Automatic correction mode only"| Plan
+        Critic -.->|"Revise/regenerate; automatic mode only"| Draft
+    end
+
+    User --> State
+    Paper --> Prep
+    Prep -->|"Chunk snapshot"| MCP
+    Plan -->|"Query / tool arguments"| MCP
+    MCP -->|"Canonical passages + IDs"| Draft
+    MCP <-->|"Embedding requests / vectors"| Embed
+    Agent <-->|"Model calls and responses"| Chat
+    Audit["Optional factual verifier<br/>Source sentences + typed result table + claim checks<br/>Deferred in manual-review mode"]
+    Critic -.->|"Verify evidence, automatic mode"| Audit
+    Audit -.->|"Findings / evidence gaps"| Critic
+
+    Review["Optional human review<br/>Accept, reject, request changes<br/>Or leave pending for manual revision"]
+    Critic -.->|"--review / later manual review"| Review
+    Review -.->|"Requested revision + verification"| Critic
+    Output["Saved draft + score + unresolved issues<br/>Numbered 5–10 posts; final limit 280 characters<br/>Saved does not mean factually approved"]
+    Critic --> Output
+    Checkpoint[("SQLite checkpoints<br/>Save state / resume pending work")]
+    State <-->|"Save / restore"| Checkpoint
+    Memory[("SQLite preference memory<br/>Inspect / edit / delete")]
+    Review -.->|"Verified feedback + accepted thread;<br/>separate explicit save approval"| Memory
+    Memory -.->|"Approved writing preferences"| State
+    Logs["Traces + artifacts<br/>Model/tool calls, results, errors, tokens, elapsed time"]
+    Agent -->|"All stages emit traces"| Logs
+
+    subgraph Evaluation["Separate offline comparison — not the generation workflow"]
+        Inputs["Saved system threads + main paper<br/>Human reference threads: evaluator only"]
+        Judge["Independent five-criterion judge<br/>Same rubric/evidence; system identity withheld"]
+        Metrics["Mean scores; pass@k / pass^k<br/>Failures, token usage, elapsed time"]
+        Inputs --> Judge --> Metrics
+    end
+
+    classDef data fill:#fff4de,stroke:#a86b10,color:#152d44
+    classDef app fill:#eaf2fc,stroke:#37699b,color:#152d44
+    classDef tool fill:#e6f5f1,stroke:#2c7b6b,color:#152d44
+    classDef model fill:#f0ebf8,stroke:#8064aa,color:#152d44
+    classDef optional fill:#f2f4f6,stroke:#82909c,color:#152d44,stroke-dasharray:5 3
+    class Paper,Inputs,Review data
+    class User,State,Plan,Draft,Critic,Output app
+    class MCP,Prep,Checkpoint,Memory,Logs,Metrics tool
+    class Chat,Embed,Judge model
+    class Audit optional
+
+%% Evaluation mode used in the final comparison: --manual-review.
+%% No automatic critic corrections; independent factual verification is deferred.
+%% Scientific criteria are capped at 5. Drafts/scores remain provisional.
+%% Evaluation disables interactive human review and preference memory.
+%% These are logical components, not OS-level sandboxes.

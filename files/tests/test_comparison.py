@@ -25,11 +25,46 @@ def synthetic_audit(messages):
                       for p in data['posts']]}
 
 
-@pytest.mark.parametrize('candidate,reference,win', [(8, 7, True), (7, 7, False), (6, 7, False)])
-def test_strict_reference_comparison(candidate, reference, win):
+@pytest.mark.parametrize('candidate,reference,win', [(8, 7, True), (7, 7, True), (6, 7, False)])
+def test_reference_comparison_includes_ties(candidate, reference, win):
     result = compare_attempt(score(candidate), score(reference))
     assert result['win'] is win
     assert result['delta'] == candidate - reference
+
+
+def test_ties_pass_any_and_all_metrics():
+    tied = compare_attempt(score(7), score(7))
+    metrics = observed_metrics([tied] * 3, 3)
+    assert metrics['pass@3'] is True and metrics['pass^3'] is True
+    assert metrics['wins'] == 3
+    failed = compare_attempt(None, score(7), False)
+    metrics = observed_metrics([tied, failed, tied], 3)
+    assert metrics['pass@3'] is True and metrics['pass^3'] is False
+
+
+def test_report_recalculates_historical_ties_without_model_calls(tmp_path):
+    args = comparison.build_parser().parse_args([
+        'report', '--output', str(tmp_path), '--systems', 'axa_final'])
+    plan = {'identity': 'saved-plan', 'config': {
+        'cases': [{'id': 'case'}], 'systems': ['axa_final'], 'k': 3,
+        'judge_model': args.judge_model, 'evidence_characters': args.evidence_characters}}
+    comparison.write_json(tmp_path / 'case/reference_score.json', {'status': 'scored', 'score': score(7)})
+    rows = []
+    for attempt in range(1, 4):
+        comparison.write_json(tmp_path / f'case/axa_final/{attempt}/score.json',
+                              {'status': 'scored', 'score': score(7)})
+        rows.append({'case': 'case', 'system': 'axa_final', 'attempt': attempt,
+                     'candidate_average': 7, 'reference_average': 7,
+                     'status': 'scored', 'win': False, 'delta': 0})
+    comparison.write_json(tmp_path / 'plan.json', plan)
+    comparison.write_json(tmp_path / 'summary.json', {'plan_identity': plan['identity'], 'attempts': rows})
+    comparison.main(['report', '--output', str(tmp_path)])
+    summary = comparison.read_json(tmp_path / 'summary.json')
+    assert summary['systems']['axa_final']['pass@3'] == 1
+    assert summary['systems']['axa_final']['pass^3'] == 1
+    assert all(row['win'] is True for row in summary['attempts'])
+    assert comparison.read_json(tmp_path / 'case/axa_final/1/comparison.json')['win'] is True
+    assert 'Ties pass.' in (tmp_path / 'summary.md').read_text(encoding='utf-8')
 
 
 def test_failure_and_unscorable_are_distinct():

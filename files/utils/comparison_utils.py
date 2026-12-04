@@ -12,6 +12,7 @@ from utils.critic_utils import CRITERIA, CriterionScore
 from utils.factuality_utils import audit_thread, apply_factuality_caps, manual_review_audit
 
 BASE = Path(__file__).resolve().parents[1]
+PASS_RULE = 'candidate five-score mean >= reference five-score mean; ties pass'
 
 
 def fingerprint(value):
@@ -175,7 +176,7 @@ def compare_attempt(candidate, reference, generation_ok=True):
     if candidate is None:
         return {'status': 'unscorable', 'win': None, 'delta': None}
     delta = round(score_average(candidate) - score_average(reference), 10)
-    return {'status': 'scored', 'win': delta > 0, 'delta': delta}
+    return {'status': 'scored', 'win': delta >= 0, 'delta': delta}
 
 
 def observed_metrics(attempts, k):

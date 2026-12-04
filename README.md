@@ -2,6 +2,12 @@
 
 ## AXA version one submission
 
+Updated final architecture: [PNG](files/diagrams/AXA_Architecture_Final.png),
+[SVG](files/diagrams/AXA_Architecture_Final.svg), [PDF](files/diagrams/AXA_Architecture_Final.pdf),
+and [editable sources / diagram notes](files/diagrams/README.md). The figure
+distinguishes the evaluated manual-review configuration from optional automatic
+verification, correction and interactive approval paths.
+
 Project materials: [first-version report](REPORT_V1.md), [setup and evaluation guide](README_RUN.md), and [architecture flowchart](files/JilaniDaniel_EE599-F26_AgenticFlowchart.png). The first-version Git tag is `v1`. The original course specification follows below.
 
 **Fall 2026 · Individual project; no teams**

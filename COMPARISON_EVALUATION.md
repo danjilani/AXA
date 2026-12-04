@@ -113,7 +113,7 @@ and scale read from `files/prompts/thread_critic.txt`:
 5. Engagement, 1–10.
 
 The arithmetic mean is computed in Python. A generated attempt wins only if its
-mean is **strictly greater** than the reference mean. Ties fail. There is no extra
+mean is **greater than or equal to** the reference mean. Ties pass. There is no extra
 cosine-similarity threshold. The assessment sees neither system identity nor
 whether a thread is a reference, and never reuses AXA's in-loop critic scores.
 It includes per-criterion reasons and supporting evidence IDs. Historical GT

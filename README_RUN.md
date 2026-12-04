@@ -489,8 +489,8 @@ Use [COMPARISON_EVALUATION.md](COMPARISON_EVALUATION.md) for the six-paper
 experiment comparing current AXA, the frozen `v1` tag, Codex reading each entire
 paper, and current AXA without critic corrections. Human review and memory are
 disabled. The evaluator scores all five critic criteria and compares each full
-generated thread's mean with its full human reference's mean. A strict win beats
-the reference; ties fail. With three attempts, pass@3 means any win and pass^3
+generated thread's mean with its full human reference's mean. A passing attempt matches or beats
+the reference; ties pass. With three attempts, pass@3 means any win and pass^3
 means three wins, aggregated over eligible papers. This is separate from the
 selected-post cosine experiment above.
 

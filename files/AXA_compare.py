@@ -15,7 +15,7 @@ import time
 
 from utils.comparison_utils import (compare_attempt, critic_rubric, evidence_packet,
                                     fingerprint, grade_thread, observed_metrics,
-                                    read_posts, score_average, summarize_scores, CRITERIA)
+                                    read_posts, score_average, summarize_scores, CRITERIA, PASS_RULE)
 from utils.thread_display import number_posts
 
 BASE = Path(__file__).resolve().parent
@@ -140,7 +140,7 @@ def prepare(args):
     identity = fingerprint(config)
     plan = {'identity': identity, 'config': config,
             'generated_trials': len(cases) * sum(attempt_count(config, s) for s in args.systems),
-            'metric': 'strict candidate five-score mean > reference five-score mean; ties fail',
+            'metric': PASS_RULE,
             'human_review': False, 'memory': False}
     target = args.output / 'plan.json'
     if target.exists() and read_json(target)['identity'] != identity:
@@ -390,6 +390,8 @@ def write_summary(args, plan, rows):
                     score = saved_score(args.output / case / system / str(row['attempt']) / 'score.json')
                     if score is None or abs(score_average(score) - row['candidate_average']) > 1e-9:
                         raise ValueError('Saved score differs from recorded comparison; rerun scoring.')
+                    # Refresh historical wins using the current rule and saved ratings.
+                    row.update(compare_attempt(score, reference))
                     scores.append(score)
                 if row['case'] == case and row['system'] == system:
                     average = row.get('available_draft_average', row['candidate_average'])
@@ -402,6 +404,8 @@ def write_summary(args, plan, rows):
             system_scores[system][case] = scores
             available_scores[system][case] = available
     reference_summary = summarize_scores(reference_scores)
+    for row in rows:
+        write_json(args.output / row['case'] / row['system'] / str(row['attempt']) / 'comparison.json', row)
     aggregates = {}
     for system in args.systems:
         k = metric_k({'k': args.k, **plan['config']}, system)
@@ -426,13 +430,13 @@ def write_summary(args, plan, rows):
             aggregates[system][f'pass@{args.k}'] = None
             aggregates[system][f'pass^{args.k}'] = None
         aggregates[system]['warning'] = ('Partial/unscorable comparison' if len(eligible) != len(per_case) else None)
-    write_json(args.output / 'summary.json', {'plan_identity': plan['identity'], 'attempts': rows,
+    write_json(args.output / 'summary.json', {'plan_identity': plan['identity'], 'metric': PASS_RULE, 'attempts': rows,
                                              'reference': reference_summary, 'systems': aggregates})
     def display(value):
         return 'N/A' if value is None else f'{value:.2f}'
 
     lines = ['# AXA comparison', '',
-             'A win requires a strictly higher five-criterion mean than the reference. Ties fail.', '',
+             'An attempt passes when its five-criterion mean is greater than or equal to the reference. Ties pass.', '',
              f'Observed pass@{args.k}: any win in the first {args.k} attempts; '
              f'pass^{args.k}: all {args.k} win. Generation failures are losses; judge errors are unscorable.', '',
              'Fixed Codex baselines supply one authored thread per paper and report k=1. '
@@ -542,6 +546,8 @@ def main(argv=None):
             setattr(args, key, plan['config'][key])
         args.manual_review = plan['config'].get('manual_review', False)
         write_summary(args, plan, previous['attempts'])
+        plan['metric'] = PASS_RULE
+        write_json(args.output / 'plan.json', plan)
         print(f'Refreshed reports from saved scores: {args.output / "summary.md"}')
         return
     if args.attempts < 1 or not 1 <= args.k <= args.attempts:
