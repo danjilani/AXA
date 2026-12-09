@@ -1,0 +1,12 @@
+{
+  "scope": "Offline tests run from a clean export of the submission file set using the existing Python environment.",
+  "date": "2026-12-09",
+  "tests": 544,
+  "failures": 0,
+  "errors": 0,
+  "elapsed_seconds": 48.07,
+  "saved_metrics_refresh": "passed without model calls",
+  "evidence_checksums": "verified",
+  "credentials_and_personal_databases": "excluded",
+  "new_live_model_generation": false
+}

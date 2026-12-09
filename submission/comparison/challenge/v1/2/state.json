@@ -1,0 +1,640 @@
+{
+  "fps": [
+    "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt"
+  ],
+  "chunks": [
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M0",
+      "chunk_text": "n engl j med 393;1 nejm.org July 3, 2025 13\nestablished in 1812 July 3, 2025 vol. 393 no. 1\nThe new england\njournal of medicine\nAuthor affiliations are listed at the end of\nthe article. Dr. Courneya can be contact -\ned at kerry . courneya@ ualberta . ca or at\nthe Faculty of Kinesiology, Sport, and\nRecreation, College of Health Sciences,\nUniversity of Alberta, Edmonton, AB,\nCanada T6G 2H9. Dr. Booth can be con -\ntacted at booth@ queensu . ca or at the\nDepartment of Oncology, Queen’s Uni -\nversity, Kingston, ON, Canada K7L 3N6.\n*A complete list of the CHALLENGE in -\nvestigators is provided in the Supplemen-\ntary Appendix, available at NEJM.org.\nThis article was published on June 1, 2025,\nat NEJM.org.\nN Engl J Med 2025;393:13-25.\nDOI: 10.1056/NEJMoa2502760\nCopyright © 2025 Massachusetts Medical Society.\nBACKGROUND\nPreclinical and observational studies suggest that exercise may improve cancer out-\ncomes. However, definitive level 1 evidence is lacking.\nMETHODS"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M1",
+      "chunk_text": "BACKGROUND\nPreclinical and observational studies suggest that exercise may improve cancer out-\ncomes. However, definitive level 1 evidence is lacking.\nMETHODS\nIn this phase 3, randomized trial conducted at 55 centers, we assigned patients with\nresected colon cancer who had completed adjuvant chemotherapy to participate in a\nstructured exercise program (exercise group) or to receive health-education materials\nalone (health-education group) over a 3-year period. The primary end point was\ndisease-free survival.\nRESULTS\nFrom 2009 through 2024, a total of 889 patients underwent randomization to the\nexercise group (445 patients) or the health-education group (444 patients). At a\nmedian follow-up of 7.9 years, disease-free survival was significantly longer in the\nexercise group than in the health-education group (hazard ratio for disease recur-\nrence, new primary cancer, or death, 0.72; 95% confidence interval [CI], 0.55 to"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M2",
+      "chunk_text": "exercise group than in the health-education group (hazard ratio for disease recur-\nrence, new primary cancer, or death, 0.72; 95% confidence interval [CI], 0.55 to\n0.94; P = 0.02). The 5-year disease-free survival was 80.3% in the exercise group and\n73.9% in the health-education group (difference, 6.4 percentage points; 95% CI,\n0.6 to 12.2). Results support longer overall survival in the exercise group than in\nthe health-education group (hazard ratio for death, 0.63; 95% CI, 0.43 to 0.94). The\n8-year overall survival was 90.3% in the exercise group and 83.2% in the health-\neducation group (difference, 7.1 percentage points; 95% CI, 1.8 to 12.3). Musculo-\nskeletal adverse events occurred more often in the exercise group than in the\nhealth-education group (in 18.5% vs. 11.5% of patients).\nCONCLUSIONS\nA 3-year structured exercise program initiated soon after adjuvant chemotherapy\nfor colon cancer resulted in significantly longer disease-free survival and findings"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M3",
+      "chunk_text": "CONCLUSIONS\nA 3-year structured exercise program initiated soon after adjuvant chemotherapy\nfor colon cancer resulted in significantly longer disease-free survival and findings\nconsistent with longer overall survival. (Funded by the Canadian Cancer Society\nand others; CHALLENGE ClinicalTrials.gov number, NCT00819208.)\nabstract\nStructured Exercise after Adjuvant Chemotherapy\nfor Colon Cancer\nKerry S. Courneya, Ph.D.,1 Janette L. Vardy, M.D., Ph.D.,2,3 Christopher J. O’Callaghan, D.V.M., Ph.D.,4\nSharlene Gill, M.D., 5 Christine M. Friedenreich, Ph.D., 6,7 Rebecca K.S. Wong, M.B., Ch.B., 8\nHaryana M. Dhillon, Ph.D.,9 Victoria Coyle, M.B., B.Ch., Ph.D.,10 Neil S. Chua, M.D.,11 Derek J. Jonker, M.D.,12\nPhilip J. Beale, Ph.D.,13 Kamal Haider, M.D.,14 Patricia A. Tang, M.D.,15 Tony Bonaventura, M.D.,16\nRalph Wong, M.D.,17 Howard J. Lim, M.D., Ph.D.,5,18 Matthew E. Burge, M.B., B.S.,19,20 Stacey Hubay, M.D.,21"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M4",
+      "chunk_text": "Ralph Wong, M.D.,17 Howard J. Lim, M.D., Ph.D.,5,18 Matthew E. Burge, M.B., B.S.,19,20 Stacey Hubay, M.D.,21\nMichael Sanatani, M.D.,22 Kristin L. Campbell, Ph.D.,18,23 Fernanda Z. Arthuso, Ph.D.,1 Jane Turner, M.Phil.,3\nRalph M. Meyer, M.D.,24 Michael Brundage, M.D., 25 Patti O’Brien, M.Sc., 4 Dongsheng Tu, Ph.D, 4\nand Christopher M. Booth, M.D.,25 for the CHALLENGE Investigators*\nCME\nThe New England Journal of Medicine is produced by NEJM Group, a division of the Massachusetts Medical Society.\nDownloaded from nejm.org at Zucker Sch of Medicine at Hofstra/Northwell Health on December 2, 2025.\nCopyright © 2025 Massachusetts Medical Society. All rights reserved, including those for text and data mining, AI training, and similar technologies."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M5",
+      "chunk_text": "n engl j med 393;1 nejm.org July 3, 202514\nThe new england journal of medicine\nC\nolorectal cancer is the third\nmost common cancer and second leading\ncause of cancer-related death worldwide.1\nStandard management of stage III or high-risk\nstage II colon cancer includes surgery followed\nby 3 to 6 months of FOLFOX (5-fluorouracil and\noxaliplatin), CAPOX (capecitabine and oxaliplatin),\nor monotherapy fluoropyrimidine. Despite these\ntreatments, recurrent disease develops in 20 to\n40% of the patients.2 Moreover, surgery and ad-\njuvant chemotherapy for colon cancer cause side\neffects that undermine quality of life and reduce\nphysical functioning.3,4 Interventions that improve\nboth survival and quality of life in this patient\npopulation are needed.\nPreclinical studies have shown that exercise\ncan reduce the growth of cancer,5 including colon\ncancer.6,7 In addition, observational studies have\nshown that patients with colorectal cancer who\nperform an increased amount of recreational"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M6",
+      "chunk_text": "can reduce the growth of cancer,5 including colon\ncancer.6,7 In addition, observational studies have\nshown that patients with colorectal cancer who\nperform an increased amount of recreational\nphysical activity after treatment have a lower risk\nof cancer recurrence and death,8 including those\nwith stage III colon cancer. 9,10 Possible mecha-\nnisms for these associations include the effects\nof exercise on metabolic growth factors, inflam-\nmation, and immune function.11 Although these\nfindings are suggestive of an exercise-related\nsurvival benefit, results are inconclusive, given\nthe methodologic limitations of observational\ndesigns.8\nTo address this research gap, the Canadian\nCancer Trials Group (CCTG) launched the CO.21\nColon Health and Lifelong Exercise Change\n(CHALLENGE) trial,12,13 a phase 3 randomized\ntrial comparing the effects of providing health-\neducation materials alone or such materials plus\na 3-year structured exercise program in patients"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M7",
+      "chunk_text": "(CHALLENGE) trial,12,13 a phase 3 randomized\ntrial comparing the effects of providing health-\neducation materials alone or such materials plus\na 3-year structured exercise program in patients\nwith colon cancer who had completed adjuvant\nchemotherapy. We previously reported the feasi-\nbility of a change in exercise behavior in the tri-\nal.14 Here, we report the final results regarding\ndisease-free survival (the primary end point) and\nthe key secondary end points of overall survival,\npatient-reported physical functioning, objective\nphysical functioning and fitness, and recreational\nmoderate-to-vigorous physical activity.\nMethods\nPatients\nPatients were eligible for the trial if they had com-\nplete resection of stage III or high-risk stage II\nadenocarcinoma of the colon (with the latter de-\nfined as a T4 tumor with resection of fewer than\n12 lymph nodes and poorly differentiated histo-\nlogic findings). All the patients also had com -\npleted adjuvant chemotherapy within the past 2"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M8",
+      "chunk_text": "fined as a T4 tumor with resection of fewer than\n12 lymph nodes and poorly differentiated histo-\nlogic findings). All the patients also had com -\npleted adjuvant chemotherapy within the past 2\nto 6 months, had an Eastern Cooperative Oncology\nGroup (ECOG) performance-status score of 0 or\n1 (on a 5-point scale, with higher numbers re -\nflecting greater disability), reported that they were\ncurrently exercising less than the equivalent of\n150 minutes per week of moderate-to-vigorous\nintensity,15 and were able to complete at least\ntwo stages of a submaximal treadmill test (walk-\ning at a casual pace for 6 minutes) or the 6-minute\nwalk test. Full eligibility criteria are described in\nthe trial protocol, available with the full text of\nthis article at NEJM.org.\nTrial Design and Treatments\nEligible patients were stratified according to trial\ncenter, disease stage, body-mass index (≤27.5 or\n>27.5, calculated as the weight in kilograms di-\nvided by the square of the height in meters), and"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M9",
+      "chunk_text": "center, disease stage, body-mass index (≤27.5 or\n>27.5, calculated as the weight in kilograms di-\nvided by the square of the height in meters), and\nECOG performance-status score (0 or 1) before\nbeing randomly assigned in a 1:1 ratio to partici-\npate in a structured exercise program (exercise\ngroup) or to receive health-education materials\nonly (health-education group) with the use of a\ndynamic minimization procedure.\nPatients in the health-education group received\ngeneral health-education materials promoting\nphysical activity and healthy nutrition in addition\nto standard surveillance. Those in the exercise\ngroup received the same materials plus an exer-\ncise guidebook developed for colon cancer survi-\nvors16 and support from a certified physical activ-\nity consultant for 3 years. This support program\nwas guided by the Theory of Planned Behavior17\nand consisted of 17 evidence-based techniques for\nbehavioral change14 delivered over three phases."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M10",
+      "chunk_text": "ity consultant for 3 years. This support program\nwas guided by the Theory of Planned Behavior17\nand consisted of 17 evidence-based techniques for\nbehavioral change14 delivered over three phases.\nIn the first 6 months of the program (phase 1),\npatients attended a total of 12 mandatory, in-\nperson behavioral-support sessions scheduled\nevery 2 weeks, combined with 12 mandatory\nsupervised exercise sessions plus 12 recommend-\ned supervised exercise sessions during alternate\nweeks. During the second 6 months (phase 2),\npatients attended 12 mandatory behavioral-sup-\nport sessions (either in person or remotely by\ntelephone or video) every 2 weeks combined with\na supervised exercise session if the patient attended\nin person. During the last 2 years (phase 3), pa-\nA Quick Take\nis available at\nNEJM.org\nThe New England Journal of Medicine is produced by NEJM Group, a division of the Massachusetts Medical Society."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M11",
+      "chunk_text": "in person. During the last 2 years (phase 3), pa-\nA Quick Take\nis available at\nNEJM.org\nThe New England Journal of Medicine is produced by NEJM Group, a division of the Massachusetts Medical Society.\nDownloaded from nejm.org at Zucker Sch of Medicine at Hofstra/Northwell Health on December 2, 2025.\nCopyright © 2025 Massachusetts Medical Society. All rights reserved, including those for text and data mining, AI training, and similar technologies."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M12",
+      "chunk_text": "n engl j med 393;1 nejm.org July 3, 2025 15\nExercise after Chemotherapy for Colon Cancer\ntients attended 24 mandatory monthly in-person\nor remote behavioral-support sessions combined\nwith a supervised exercise session if the patient\nattended in person.\nThe goal of the exercise program was to in -\ncrease recreational aerobic exercise from baseline\nby at least 10 metabolic equivalent task (MET)–\nhours per week during the first 6 months and\nthen to maintain or further increase the amount\nduring the final 2.5 years. The focus was on\npromoting aerobic exercise of at least moderate\nintensity, such as brisk walking, which has an\nintensity of approximately 4 METs. (MET values\nindicate the intensity of the activity, not time.\nBrisk walking for an hour has a value of 4 MET-\nhours.) However, patients could choose the type,\nfrequency, intensity, and duration of aerobic ex-\nercise. Additional details regarding the exercise\nprogram have been reported previously14 and are"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M13",
+      "chunk_text": "hours.) However, patients could choose the type,\nfrequency, intensity, and duration of aerobic ex-\nercise. Additional details regarding the exercise\nprogram have been reported previously14 and are\nprovided in the Supplementary Appendix, avail -\nable at NEJM.org.\nExercise Assessments\nWe assessed recreational physical activity over the\npast month at baseline and every 6 months dur-\ning the intervention using the Total Physical Ac-\ntivity Questionnaire.18 We calculated moderate-to-\nvigorous physical activity on the basis of activities\nwith MET values of 3 or more. Cardiorespiratory\nfitness, body weight and circumferences, and\nobjective physical functioning were assessed at\nbaseline, at 6 months, and at 1, 2, and 3 years.\nWe assessed cardiorespiratory fitness using a sub-\nmaximal, multistage, modified Balke treadmill\nprotocol19 with a validated formula to predict the\nmaximum volume of oxygen consumption.20 Waist\nand hip circumferences were determined with the"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M14",
+      "chunk_text": "maximal, multistage, modified Balke treadmill\nprotocol19 with a validated formula to predict the\nmaximum volume of oxygen consumption.20 Waist\nand hip circumferences were determined with the\nuse of an anthropometric measuring tape.21 Ob-\njective physical functioning was assessed with the\nSeniors’ Fitness Test, which includes a 6-minute\nwalk test.22 Physical activity and fitness assess -\nments were discontinued in patients who had a\ndisease event.\nEfficacy Assessments\nDisease-free survival (the primary end point) was\nassessed in the intention-to-treat population and\nwas defined as the time from randomization to\nthe first event that was either recurrent (local or\ndistant) colon cancer, a new primary colorectal\ncancer, a second primary cancer, or death from\nany cause.23 Overall survival was defined as the\ntime from randomization to death from any cause.\nThe prespecified quality-of-life outcome of interest\n— physical functioning, as reported by the patient"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M15",
+      "chunk_text": "time from randomization to death from any cause.\nThe prespecified quality-of-life outcome of interest\n— physical functioning, as reported by the patient\n— was assessed according to the physical-func-\ntioning subscale on the 36-Item Short Form (SF-36)\nsurvey24 every 6 months during the intervention\nand at years 4 and 5. Patients who had a disease\nevent were included in this assessment. Higher\nscores on the physical-functioning subscale indi-\ncate better functioning. Adverse events were moni-\ntored for 36 months after randomization with\nthe use of the Common Terminology Criteria for\nAdverse Events, version 3.0, with data reported\nfor the patients according to the intervention they\nactually received (as-treated population). Musculo-\nskeletal adverse events were of special interest in\nthis assessment.\nOversight\nThe trial was led by the CCTG and conducted in\naccordance with the provisions of the Declara -\ntion of Helsinki and the International Council"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M16",
+      "chunk_text": "this assessment.\nOversight\nThe trial was led by the CCTG and conducted in\naccordance with the provisions of the Declara -\ntion of Helsinki and the International Council\nfor Harmonisation guidelines for Good Clinical\nPractice. The trial was funded by the Canadian\nCancer Society, the Australian National Health\nand Medical Research Council, and Cancer Re -\nsearch UK. The protocol and subsequent amend-\nments were developed by the CCTG and approved\nby the research ethics board at each participating\ninstitution. The CCTG was responsible for the\ncollection, maintenance, and analysis of the data.\nInternational cooperative groups were responsi-\nble for regulatory submissions and for the con -\nduct and monitoring of the trial within their\nown jurisdictions. An independent data and safe-\nty monitoring committee confidentially reviewed\ndata biannually.\nAll the authors contributed to the writing of\nthe manuscript and the decision to submit the\nmanuscript for publication and vouch for the ac-"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M17",
+      "chunk_text": "data biannually.\nAll the authors contributed to the writing of\nthe manuscript and the decision to submit the\nmanuscript for publication and vouch for the ac-\ncuracy and completeness of the reported data and\nadherence to the protocol. There were no confi-\ndentiality agreements between the authors and\ntheir affiliated institutions or trial sponsors.\nStatistical Analysis\nThe trial was designed to detect a hazard ratio of\n0.75 for disease-free survival, corresponding to an\nincrease in 3-year disease-free survival from an\nexpected 75% in the health-education group to\n80.6% in the exercise group. A total of 380 events\nof disease recurrence, new primary cancer, or\nThe New England Journal of Medicine is produced by NEJM Group, a division of the Massachusetts Medical Society.\nDownloaded from nejm.org at Zucker Sch of Medicine at Hofstra/Northwell Health on December 2, 2025."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M18",
+      "chunk_text": "Downloaded from nejm.org at Zucker Sch of Medicine at Hofstra/Northwell Health on December 2, 2025.\nCopyright © 2025 Massachusetts Medical Society. All rights reserved, including those for text and data mining, AI training, and similar technologies."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M19",
+      "chunk_text": "n engl j med 393;1 nejm.org July 3, 202516\nThe new england journal of medicine\nTable 1. Characteristics of the Patients at Baseline.*\nCharacteristic\nExercise\nGroup\n(N = 445)\nHealth-Education\nGroup\n(N = 444)\nAll\nPatients\n(N = 889)\nAge\nMedian (range) — yr 61 (26–84) 61 (19–83) 61 (19–84)\n≥65 yr — no. (%) 150 (33.7) 155 (34.9) 305 (34.3)\nFemale sex — no. (%) 233 (52.4) 224 (50.5) 457 (51.4)\nGeographic region — no. (%)\nCanada 270 (60.7) 273 (61.5) 543 (61.1)\nAustralia 146 (32.8) 146 (32.9) 292 (32.8)\nOther† 29 (6.5) 25 (5.6) 54 (6.1)\nMedian weight (IQR) — kg 80.7 (69.1–95.6) 81.9 (70.0–96.7) 81.2 (69.5–96.2)\nMedian body-mass index (IQR)‡ 28.5 (25.4–32.6) 28.6 (25.3–32.4) 28.5 (25.4–32.5)\nObesity — no. (%) 169 (38.0) 167 (37.6) 336 (37.8)\nECOG performance-status score — no. (%)§\n0 323 (72.6) 324 (73.0) 647 (72.8)\n1 122 (27.4) 120 (27.0) 242 (27.2)\nSmoking status — no. (%)\nCurrent 26 (5.8) 16 (3.6) 42 (4.7)\nEver smoked 206 (46.3) 211 (47.5) 417 (46.9)"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M20",
+      "chunk_text": "0 323 (72.6) 324 (73.0) 647 (72.8)\n1 122 (27.4) 120 (27.0) 242 (27.2)\nSmoking status — no. (%)\nCurrent 26 (5.8) 16 (3.6) 42 (4.7)\nEver smoked 206 (46.3) 211 (47.5) 417 (46.9)\nMajor medical problem — no. (%) 263 (59.1) 258 (58.1) 521 (58.6)\nHypertension 103 (23.1) 114 (25.7) 217 (24.4)\nHigh cholesterol level¶ 57 (12.8) 74 (16.7) 131 (14.7)\nDiabetes or hyperglycemia 47 (10.6) 52 (11.7) 99 (11.1)\nCardiac history 36 (8.1) 42 (9.5) 78 (8.8)\nDepression or anxiety 36 (8.1) 37 (8.3) 73 (8.2)\nDisease stage — no. (%)\nHigh-risk stage II adenocarcinoma 43 (9.7) 44 (9.9) 87 (9.8)\nStage III adenocarcinoma 402 (90.3) 400 (90.1) 802 (90.2)\nClinical tumor stage — no. (%)\nT1 26 (5.8) 28 (6.3) 54 (6.1)\nT2 42 (9.4) 54 (12.2) 96 (10.8)\nT3 273 (61.3) 246 (55.4) 519 (58.4)\nT4 104 (23.4) 116 (26.1) 220 (24.7)\nChemotherapy regimen — no. (%)\nFOLFOX 267 (60.0) 275 (61.9) 542 (61.0)\nCAPOX 58 (13.0) 71 (16.0) 129 (14.5)\nCapecitabine 76 (17.1) 74 (16.7) 150 (16.9)\nOther 44 (9.9) 24 (5.4) 68 (7.6)\nTreatment history"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M21",
+      "chunk_text": "FOLFOX 267 (60.0) 275 (61.9) 542 (61.0)\nCAPOX 58 (13.0) 71 (16.0) 129 (14.5)\nCapecitabine 76 (17.1) 74 (16.7) 150 (16.9)\nOther 44 (9.9) 24 (5.4) 68 (7.6)\nTreatment history\nMedian interval from diagnosis to trial\nrandomization (IQR) — yr\n0.9 (0.8–1.1) 1.0 (0.9–1.1) 1.0 (0.8–1.1)\nMedian interval from chemotherapy to\ntrial randomization (IQR) — mo\n3.9 (3.1–5.3) 3.9 (3.1–5.2) 3.9 (3.1–5.3)\nThe New England Journal of Medicine is produced by NEJM Group, a division of the Massachusetts Medical Society.\nDownloaded from nejm.org at Zucker Sch of Medicine at Hofstra/Northwell Health on December 2, 2025.\nCopyright © 2025 Massachusetts Medical Society. All rights reserved, including those for text and data mining, AI training, and similar technologies."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M22",
+      "chunk_text": "n engl j med 393;1 nejm.org July 3, 2025 17\nExercise after Chemotherapy for Colon Cancer\ndeath would provide a power of 80% to determine\na two-sided alpha value of 0.05. It was anticipated\nthat 962 patients would undergo randomization\nduring a 3-year period and that the required num-\nber of events would be observed 4 to 5 years after\nthe last patient had been randomly assigned. Four\ninterim analyses were planned: one assessing the\nfeasibility of recruitment of patients to the trial,\none assessing the feasibility of a change in exer-\ncise behavior, and two assessing the efficacy of\nthe intervention after the occurrence of approxi-\nmately one third of the target number of events\n(in 125 patients) and the occurrence of approxi-\nmately two thirds of the target number (in 250\npatients).\nThe feasibility of change in exercise behavior\nwas confirmed in May 2015, and these results\nwere published with permission of the data and\nsafety monitoring committee.14 The first interim"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M23",
+      "chunk_text": "patients).\nThe feasibility of change in exercise behavior\nwas confirmed in May 2015, and these results\nwere published with permission of the data and\nsafety monitoring committee.14 The first interim\nefficacy analysis was completed in November 2019,\nwhen the committee recommended that the trial\ncontinue. However, because of slow recruitment\nand a lower-than-expected pooled-event rate (which\nsuggested that both the second interim and final\nefficacy analyses would be considerably delayed),\nthe committee approved a request from the trial\ncommittee to set an accrual deadline of Decem-\nber 31, 2023, and a target for declaring a clinical\ndata-cutoff date for the final statistical analysis\nby the end of 2024, conditional on the occurrence\nof at least 200 confirmed events. With at least\n200 events in the final analysis, the trial would\nhave a power of 80% to detect a hazard ratio of\n0.67 (corresponding to an increase in 3-year dis-\nease-free survival from 75% in the health-educa-"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M24",
+      "chunk_text": "200 events in the final analysis, the trial would\nhave a power of 80% to detect a hazard ratio of\n0.67 (corresponding to an increase in 3-year dis-\nease-free survival from 75% in the health-educa-\ntion group to 82.5% in the exercise group) at a\ntwo-sided 0.05 level. Registration of patients\nstopped on December 21, 2023, and the final pa-\ntient underwent randomization on January 24,\n2024. A clinical data-cutoff date was declared on\nAugust 29, 2024, with 224 events confirmed, and\na corresponding final analysis was performed\non a locked database on January 24, 2025.\nWe summarized time-to-event variables using\nKaplan–Meier plots and descriptive estimates at\n5 and 8 years, respectively, for disease-free sur -\nvival and overall survival. Survival was compared\nbetween intervention groups primarily by a two-\nsided log-rank test with adjustment for stratifi -\ncation factors assessed at the time of random -\nization except for the trial center. The annual"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M25",
+      "chunk_text": "between intervention groups primarily by a two-\nsided log-rank test with adjustment for stratifi -\ncation factors assessed at the time of random -\nization except for the trial center. The annual\nincidence of events was calculated by dividing the\nobserved number of events by person-years of\nfollow-up. Methods for the analysis of the repeated\nmeasurements of moderate-to-vigorous physical\nactivity, predicted maximum volume of oxygen\nCharacteristic\nExercise\nGroup\n(N = 445)\nHealth-Education\nGroup\n(N = 444)\nAll\nPatients\n(N = 889)\nHistory of recreational physical activity\nModerate-to-vigorous physical activity —\nMET-hr/wk‖\n12.8±18.4 10.2±15.0 11.5±16.8\nMedian predicted maximum volume of\noxygen consumption (IQR) — ml/\nkg/min\n31.0 (24.7–36.7) 30.7 (24.3–37.1) 30.7 (24.3–37.1)\nMedian 6-minute walk distance (IQR) — m 530 (465–584) 530 (466–591) 530 (466–591)\nMedian physical-function score on SF-36\n(IQR)**\n80.0 (65.0–94.4) 85.0 (65.0–95.0) 85.0 (65.0–95.0)"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M26",
+      "chunk_text": "Median 6-minute walk distance (IQR) — m 530 (465–584) 530 (466–591) 530 (466–591)\nMedian physical-function score on SF-36\n(IQR)**\n80.0 (65.0–94.4) 85.0 (65.0–95.0) 85.0 (65.0–95.0)\n* Plus–minus values are means ±SD. CAPOX denotes capecitabine and oxaliplatin, FOLFOX fluorouracil, leucovorin,\nand oxaliplatin, and IQR interquartile range.\n† Other sites were located in the United Kingdom (5 sites with 30 patients), France (1 site with 10 patients), the United\nStates (3 sites with 9 patients), and Israel (1 site with 5 patients).\n‡ The body-mass index is the weight in kilograms divided by the square of the height in meters.\n§ The Eastern Cooperative Oncology Group (ECOG) performance-status scale ranges from 0 (fully active) to 5 (death).\n¶ The cholesterol level was considered to be high according to local institutional criteria.\n‖ Moderate-to-vigorous physical activity was evaluated on the basis of activities with metabolic equivalent task (MET)\nvalues of 3 or more (e.g., brisk walking)."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M27",
+      "chunk_text": "‖ Moderate-to-vigorous physical activity was evaluated on the basis of activities with metabolic equivalent task (MET)\nvalues of 3 or more (e.g., brisk walking).\n** Scores on the 36-Item Short Form Survey (SF-36) range from 0 to 100, with higher scores indicating better functioning.\nTable 1. (Continued.)\nThe New England Journal of Medicine is produced by NEJM Group, a division of the Massachusetts Medical Society.\nDownloaded from nejm.org at Zucker Sch of Medicine at Hofstra/Northwell Health on December 2, 2025.\nCopyright © 2025 Massachusetts Medical Society. All rights reserved, including those for text and data mining, AI training, and similar technologies."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M28",
+      "chunk_text": "n engl j med 393;1 nejm.org July 3, 202518\nThe new england journal of medicine\nconsumption, 6-minute walk distance, and the\nSF-36 physical-functioning subscale are detailed\nin the Supplementary Appendix. All reported 95%\nconfidence intervals are two-sided. The widths of\nthe confidence intervals for secondary end points\nhave not been adjusted for multiplicity and thus\nmay not be used in place of hypothesis testing.\nResults\nPatients\nBetween 2009 and 2024, a total of 889 patients\nat 55 sites (mostly in Canada and Australia) were\nrandomly assigned to the exercise group (445 pa-\ntients) or to the health-education group (444 pa-\ntients) (Fig. S1 in the Supplementary Appendix).\nThe median age of the patients was 61 years\n(range, 19 to 84), 51% were women, 90% had\nstage III disease, and 61% had received FOLFOX\ntreatment (Table 1). At baseline, the patients re-\nported participating in 11.5 MET-hours per week\nof moderate-to-vigorous physical activity, had a"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M29",
+      "chunk_text": "stage III disease, and 61% had received FOLFOX\ntreatment (Table 1). At baseline, the patients re-\nported participating in 11.5 MET-hours per week\nof moderate-to-vigorous physical activity, had a\npredicted maximum volume of oxygen consump-\ntion of 30.7 ml per kilogram of body weight per\nminute, and walked 530 m in 6 minutes. The trial\ngroups were well balanced with respect to their\ncharacteristics at baseline.\nIntervention Adherence and Changes in\nPhysical Activity\nAdherence to the exercise program during phase\n1 was 83% for the 12 mandatory behavioral-sup-\nport sessions, 79% for the 12 mandatory super-\nvised exercise sessions, and 20% for the 12 recom-\nmended supervised exercise sessions (Table 2).\nDuring phase 2, adherence was 68% for the 12\nmandatory behavioral-support sessions and 54%\nfor the 12 recommended supervised exercise ses-\nsions. During phase 3, adherence was 63% for the\n24 mandatory behavioral-support sessions and\n44% for the 24 recommended supervised exercise\nsessions."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M30",
+      "chunk_text": "for the 12 recommended supervised exercise ses-\nsions. During phase 3, adherence was 63% for the\n24 mandatory behavioral-support sessions and\n44% for the 24 recommended supervised exercise\nsessions.\nCompletion rates for the measures of physical\nactivity and fitness were similar in the exercise\ngroup and the health-education group: 94 to 99%\nat baseline and 54 to 63% at 36 months (Table S1).\nLeast-square-mean estimates from a regression\nmodel for repeated measurements (including a\nterm of interaction between time and interven -\ntion) indicated that the patients in the exercise\ngroup achieved and maintained larger improve -\nments than those in the health-education group\nover the entire 3-year intervention with respect\nto moderate-to-vigorous physical activity (between-\ngroup differences ranging from 5.2 to 7.4 MET-\nTable 2. Adherence to the Structured Exercise Program.*\nComponent of Exercise Program Phase 1† Phase 2‡ Phase 3§\n1–6\nMonths\n7–12\nMonths\n13–18\nMonths\n19–24\nMonths\n25–30\nMonths"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M31",
+      "chunk_text": "Table 2. Adherence to the Structured Exercise Program.*\nComponent of Exercise Program Phase 1† Phase 2‡ Phase 3§\n1–6\nMonths\n7–12\nMonths\n13–18\nMonths\n19–24\nMonths\n25–30\nMonths\n31–36\nMonths\nPatient was eligible to receive intervention —\nno. (%)¶\n445 (100) 414 (93) 388 (87) 373 (84) 354 (80) 343 (77)\nAttendance at mandatory behavioral-support\nsessions — %\n83±28 68±37 71±41 64±43 59±44 59±45\nAttendance at mandatory supervised exercise\nsessions — %‖\n79±32 NA NA NA NA NA\nAttendance at recommended supervised exer-\ncise sessions — %\n20±32 54±41 52±45 46±45 40±45 38±45\n* Plus–minus values are means ±SD.\n† Phase 1 consisted of a total of 12 mandatory in-person behavioral-support sessions schedule every 2 weeks combined with 12 mandatory\nsupervised exercise sessions plus 12 recommended supervised exercise sessions during alternate weeks.\n‡ Phase 2 consisted of a total of 12 mandatory in-person or remote behavioral-support sessions scheduled every 2 weeks. If the behavioral-"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M32",
+      "chunk_text": "‡ Phase 2 consisted of a total of 12 mandatory in-person or remote behavioral-support sessions scheduled every 2 weeks. If the behavioral-\nsupport session was in person, a supervised exercise session was strongly recommended.\n§ Phase 3 consisted of a total of 24 mandatory monthly in-person or remote behavioral-support sessions (reported every 6 months). If the\nbehavioral-support session was in person, a supervised exercise session was strongly recommended. Additional behavioral-support or su -\npervised exercise sessions could be added at the discretion of the physical activity consultant and patient.\n¶ Patients were eligible to receive the intervention if they had not had a cancer recurrence or new primary cancer during that phase.\n‖ Data for phase 2 and phase 3 were not applicable (NA) because supervised exercise sessions were not mandatory after the first 6 months.\nThe New England Journal of Medicine is produced by NEJM Group, a division of the Massachusetts Medical Society."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M33",
+      "chunk_text": "The New England Journal of Medicine is produced by NEJM Group, a division of the Massachusetts Medical Society.\nDownloaded from nejm.org at Zucker Sch of Medicine at Hofstra/Northwell Health on December 2, 2025.\nCopyright © 2025 Massachusetts Medical Society. All rights reserved, including those for text and data mining, AI training, and similar technologies."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M34",
+      "chunk_text": "n engl j med 393;1 nejm.org July 3, 2025 19\nExercise after Chemotherapy for Colon Cancer\nhours per week), predicted maximum volume of\noxygen consumption (between-group difference,\n1.3 to 2.7 ml per kilogram per minute), and\n6-minute walk distance (between-group difference,\n13 to 30 m) (Fig. 1 and Table S3.1). Minimal\nbetween-group differences were observed for body\nweight and waist circumference (Fig. S2). The\nuse of aspirin was similar in the exercise group\nand the health-education group (13.7% vs.\n16.4%) during the intervention.\nEfficacy\nAt a median follow-up of 7.9 years, disease re -\ncurrence, new primary cancer, or death had oc -\ncurred in 224 patients (93 in the exercise group\nand 131 in the health-education group), and 107\nhad died from any cause (41 in the exercise\ngroup and 66 in the health-education group)\n(Table 3). Disease-free survival was significantly\nlonger in the exercise group than in the health-\neducation group (hazard ratio for disease recur-"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M35",
+      "chunk_text": "group and 66 in the health-education group)\n(Table 3). Disease-free survival was significantly\nlonger in the exercise group than in the health-\neducation group (hazard ratio for disease recur-\nrence, new primary cancer, or death, 0.72; 95%\nconfidence interval [CI], 0.55 to 0.94; P = 0.02)\n(Fig. 2A), with an annual incidence of recurrence,\nnew primary cancer, or death of 3.7% (95% CI,\n3.0 to 4.5) in the exercise group and 5.4% (95%\nCI, 4.5 to 6.4) in the health-education group. The\n5-year disease-free survival was 80.3% in the\nexercise group and 73.9% in the health-education\ngroup (difference, 6.4 percentage points; 95%\nCI, 0.6 to 12.2). In prespecified subgroup analy-\nses, the hazard ratios for disease-free survival\nvaried among the subgroups but were 0.87 or\nless in all subgroups and 0.76 or less in 20 of 22\nsubgroups (Fig. S3A).\nResults support longer overall survival in the\nexercise group than in the health-education\ngroup (hazard ratio for death, 0.63; 95% CI, 0.43"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M36",
+      "chunk_text": "subgroups (Fig. S3A).\nResults support longer overall survival in the\nexercise group than in the health-education\ngroup (hazard ratio for death, 0.63; 95% CI, 0.43\nto 0.94) (Fig. 2B), with an annual incidence of\ndeath of 1.4% (95% CI, 1.0 to 1.8) in the exer -\ncise group and 2.3% (95% CI, 1.7 to 2.8) in the\nhealth-education group. The 8-year overall sur-\nvival was 90.3% in the exercise group and 83.2%\nin the health-education group (difference, 7.1\npercentage points; 95% CI, 1.8 to 12.3). Pre -\nspecified subgroup analyses indicated that the\nhazard ratios for overall survival varied among\nthe subgroups but were 0.84 or less in all sub -\ngroups and 0.76 or less in 21 of 22 subgroups\n(Fig. S3B).\nPatient-Reported Physical Functioning\nCompletion rates for the SF-36 survey were simi-\nlar in the two trial groups and exceeded 96% at\nbaseline and 78% at 36 months (Table S2). Least-\nsquares estimates that were calculated from a\nregression model for repeated measurements (in-"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M37",
+      "chunk_text": "lar in the two trial groups and exceeded 96% at\nbaseline and 78% at 36 months (Table S2). Least-\nsquares estimates that were calculated from a\nregression model for repeated measurements (in-\ncluding a term of interaction between time and\nintervention) indicated that patients in the exer-\ncise group reported having larger improvements\nfrom baseline on the physical-functioning sub -\nscale than did those in the health-education\ngroup at 6 months (7.1 vs. 1.3), 1 year (6.8 vs.\n3.3), 18 months (7.2 vs. 2.4), 2 years (6.1 vs. 2.6),\nand 3 years (6.1 vs. 3.0) (Fig. 1D and Table S3.1).\nA reduced model without interaction showed\nan improvement associated with exercise over\nhealth education alone on the physical-function-\ning subscale over time, which was confirmed by\na sensitivity analysis based on multiple imputa -\ntion with the use of a pattern mixture model\n(Table S3.2).\nSafety\nThe as-treated safety analyses included 428 pa -\ntients who had been randomly assigned to the"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M38",
+      "chunk_text": "tion with the use of a pattern mixture model\n(Table S3.2).\nSafety\nThe as-treated safety analyses included 428 pa -\ntients who had been randomly assigned to the\nexercise group and had participated in at least\none exercise session and 461 patients who had\nbeen randomly assigned to the health-education\ngroup (444 patients) or to the exercise group but\nhad not participated in any exercise sessions (17\npatients) (Table S4). At least one adverse event of\nany grade occurred during the intervention in\n351 patients (82.0%) in the exercise group and\nin 352 patients (76.4%) in the health-education\ngroup. Musculoskeletal adverse events occurred\nin 79 patients (18.5%) in the exercise group and\nin 53 (11.5%) in the health-education group. Of the\n79 musculoskeletal adverse events in the exercise\ngroup, 8 (10%) were considered to be related to\nthe exercise intervention. A grade 3 or higher ad-\nverse event was reported by 66 patients (15.4%)\nin the exercise group and by 42 patients (9.1%) in"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M39",
+      "chunk_text": "group, 8 (10%) were considered to be related to\nthe exercise intervention. A grade 3 or higher ad-\nverse event was reported by 66 patients (15.4%)\nin the exercise group and by 42 patients (9.1%) in\nthe health-education group.\nDiscussion\nObservational studies report consistent associa-\ntions between self-reported postdiagnosis physi-\ncal activity and colorectal cancer outcomes. In a\nrecent systematic review and meta-analysis,8 the\nThe New England Journal of Medicine is produced by NEJM Group, a division of the Massachusetts Medical Society.\nDownloaded from nejm.org at Zucker Sch of Medicine at Hofstra/Northwell Health on December 2, 2025.\nCopyright © 2025 Massachusetts Medical Society. All rights reserved, including those for text and data mining, AI training, and similar technologies."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M40",
+      "chunk_text": "n engl j med 393;1 nejm.org July 3, 202520\nThe new england journal of medicine\nB Predicted Maximum Volume of Oxygen Consumption\nA Recreational Moderate-to-Vigorous Physical Activity\nD SF-36 Physical-Functioning Subscale\nC 6-Minute Walk Distance\nMetabolic Equivalent Task\n(hr/wk)\n30\n20\n15\n5\n25\n10\nExercise group\nHealth-education group\nExercise group\nExercise group\nExercise group\nExercise group\nHealth-education\ngroup\nHealth-education\ngroup\nHealth-education\ngroup\nHealth-education\ngroup\nNo. of Patients\nml/kg/min\n37\n35\n33\n34\n29\n30\n36\n32\n31\nExercise group\nHealth-education group\nNo. of Patients\nMeters\n610\n590\n550\n510\n570\n530\nExercise group\nHealth-education group\nNo. of Patients\nChange from Baseline\n10\n6\n2\n−2\n8\n4\n0\nExercise group\nHealth-education group\nNo. of Patients\nBaseline 126 18 24 30 36\nMonths\n420\n420\n380\n369\n353\n341\n310\n297\n296\n279\n258\n252\n250\n227\nBaseline 126 24 36\n386\n371\n321\n282\n282\n251\n215\n206\n186\n162\nMonths\n422\n425\n366\n331\n313\n299\n250\n236\n210\n186\nBaseline 126 24 36\nMonths\n383\n370"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M41",
+      "chunk_text": "420\n420\n380\n369\n353\n341\n310\n297\n296\n279\n258\n252\n250\n227\nBaseline 126 24 36\n386\n371\n321\n282\n282\n251\n215\n206\n186\n162\nMonths\n422\n425\n366\n331\n313\n299\n250\n236\n210\n186\nBaseline 126 24 36\nMonths\n383\n370\n366\n344\n333\n312\n317\n304\n286\n278\n278\n265\n250\n237\n224\n195\n18 24 30 366 12 48 60\nMonths\nThe New England Journal of Medicine is produced by NEJM Group, a division of the Massachusetts Medical Society.\nDownloaded from nejm.org at Zucker Sch of Medicine at Hofstra/Northwell Health on December 2, 2025.\nCopyright © 2025 Massachusetts Medical Society. All rights reserved, including those for text and data mining, AI training, and similar technologies."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M42",
+      "chunk_text": "n engl j med 393;1 nejm.org July 3, 2025 21\nExercise after Chemotherapy for Colon Cancer\nhighest levels of self-reported postdiagnosis rec-\nreational physical activity were associated with a\nlower risk of death from any cause than were the\nlowest activity levels in 12 studies (relative risk,\n0.67; 95% CI, 0.60 to 0.75), death from colorectal\ncancer in 6 studies (relative risk, 0.63; 95% CI,\n0.47 to 0.84), and cancer recurrence in 3 studies\n(relative risk, 0.80; 95% CI, 0.70 to 0.92). Despite\nthese consistent associations, the evidence for a\ncausal relationship between postdiagnosis recre-\national physical activity and recurrence of colorec-\ntal cancer or death was graded as “limited sug -\ngestive.”\nIn this phase 3 randomized trial, we examined\nthe effects of exercise on cancer-related survival\nin patients with colon cancer who had complet-\ned adjuvant chemotherapy. Exercise significantly\nreduced the relative risk of disease recurrence,"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M43",
+      "chunk_text": "the effects of exercise on cancer-related survival\nin patients with colon cancer who had complet-\ned adjuvant chemotherapy. Exercise significantly\nreduced the relative risk of disease recurrence,\nnew primary cancer, or death by 28%. The disease-\nfree survival curves began to separate at about\n1 year and continued to separate over the 10-year\nfollow-up, with an absolute between-group dif -\nference of 6.4 percentage points at 5 years. More-\nover, exercise reduced the relative risk of death by\n37%. The overall survival curves began to sepa -\nrate at about 4 years and continued to separate\nover the 10-year follow-up, with an absolute be-\ntween-group difference of 7.1 percentage points\nat 8 years. The magnitude of benefit from exer -\ncise delivered after surgery and adjuvant chemo-\ntherapy was similar to that of many currently ap-\nproved standard drug treatments.\nImprovement in disease-free survival from ex-\nercise was primarily driven by reductions in liver"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M44",
+      "chunk_text": "therapy was similar to that of many currently ap-\nproved standard drug treatments.\nImprovement in disease-free survival from ex-\nercise was primarily driven by reductions in liver\nrecurrence (3.6% vs. 6.5%) and new primary can-\ncers (5.2% vs. 9.7%), particularly breast (0.4% vs.\n2.7%), prostate (1.1% vs. 2.0%), and colorectal\n(0% vs. 1.1%) cancers. No significant differences\nin deaths without recurrence or without a second\nprimary cancer (1.3% versus 1.8%) were noted,\nwhich suggests that the benefit of exercise came\nfrom improved cancer outcomes. Exercise may be\nan effective treatment for colon cancer micro -\nmetastases and prevention of second primary\ncancers through various mechanisms, including\nincreased fluid shear stress, enhanced immune\nsurveillance, reduced inflammation, improved in-\nsulin sensitivity, and altered microenvironment\nof major sites of metastases.11,25,26 In particular,\nexercise may affect metabolic growth factors such"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M45",
+      "chunk_text": "surveillance, reduced inflammation, improved in-\nsulin sensitivity, and altered microenvironment\nof major sites of metastases.11,25,26 In particular,\nexercise may affect metabolic growth factors such\nas insulin and insulin-like growth factors that\npromote cancer-cell proliferation and progres -\nsion.27 Planned analyses of serial blood samples\nwill address questions related to possible mech-\nanisms.\nThe exercise intervention met its goal of in -\ncreasing moderate-to-vigorous physical activity\nfrom baseline by about 10 MET-hours per week\nthroughout the entire 3-year intervention. This\nincrease is the equivalent of adding about 45 to\n60 minutes of brisk walking 3 or 4 times per\nweek or 25 to 30 minutes of jogging 3 or 4 times\nper week. The exercise intervention also resulted\nin meaningful improvements in cardiorespiratory\nfitness and physical functioning over the 3-year\nintervention, measures that are established pre -\ndictors of an increased risk of death,28-31 including"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M46",
+      "chunk_text": "fitness and physical functioning over the 3-year\nintervention, measures that are established pre -\ndictors of an increased risk of death,28-31 including\nin patients with cancer. 32,33 Structured exercise\ndid not reduce body weight or waist circumfer -\nence, which suggests that weight loss is an un -\nlikely explanation for the observed effects of\nexercise on cancer outcomes.\nNot unexpectedly, patients in the health-edu-\ncation group also increased their moderate-to-\nvigorous physical activity, cardiorespiratory fitness,\nand physical functioning over the 3-year inter -\nvention, albeit to a much lesser extent than those\nin the exercise group. The difference between the\nexercise group and the health-education group in\nrecreational moderate-to-vigorous physical activ-\nity over the 3-year intervention ranged from 5.2 to\n7.4 MET-hours per week, which is equivalent to\nabout 1.5 to 2.25 hours per week more of walking\nat 3 mph (approximately 3.3 METs). The improve-"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M47",
+      "chunk_text": "ity over the 3-year intervention ranged from 5.2 to\n7.4 MET-hours per week, which is equivalent to\nabout 1.5 to 2.25 hours per week more of walking\nat 3 mph (approximately 3.3 METs). The improve-\nments among patients in the health-education\ngroup highlight the challenges faced in the evalu-\nation of lifestyle interventions and raise the pos-\nsibility of an even more powerful effect of exer-\ncise on cancer outcomes as compared with a\ncompletely sedentary control group.\nNo unexpected safety signals for the exercise\nintervention were observed. Musculoskeletal ad-\nFigure 1 (facing page). Measures of Physical Activity,\nFitness, and Functioning.\nShown are results in the group assigned to participate\nin a structured exercise program (exercise group) and\nthose assigned to receive health-education materials\n(health-education group) with respect to measures of\nrecreational moderate-to-vigorous physical activity\n(Panel A), the predicted maximum volume of oxygen"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M48",
+      "chunk_text": "(health-education group) with respect to measures of\nrecreational moderate-to-vigorous physical activity\n(Panel A), the predicted maximum volume of oxygen\nconsumption (Panel B), the 6-minute walk distance\n(Panel C), and the physical-functioning subscale on\nthe 36-Item Short Form Survey (SF-36) (Panel D).\nThe New England Journal of Medicine is produced by NEJM Group, a division of the Massachusetts Medical Society.\nDownloaded from nejm.org at Zucker Sch of Medicine at Hofstra/Northwell Health on December 2, 2025.\nCopyright © 2025 Massachusetts Medical Society. All rights reserved, including those for text and data mining, AI training, and similar technologies."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M49",
+      "chunk_text": "n engl j med 393;1 nejm.org July 3, 202522\nThe new england journal of medicine\nverse events occurred more often in the exercise\ngroup than in the health-education group (19%\nvs. 12%); however, such events are a well-docu-\nmented risk of exercise34 that can be managed by\nindividualized exercise prescription. Moreover, pa-\ntient-reported physical functioning improved in\nthe exercise group as compared with the health-\neducation group across most of the 3-year inter-\nvention. Numerous randomized trials have shown\nthe benefits of exercise on outcomes reported by\npatients with cancer.35 However, evidence in pa-\ntients with colon cancer has come primarily from\nTable 3. Disease Recurrence, New Primary Cancer, or Death.\nEvent\nExercise Group\n(N = 445)\nHealth-Education Group\n(N = 444)\nPatients\nwith Event\nAnnual\nEvent Rate\nPatients\nwith Event\nAnnual\nEvent Rate\nnumber % (95% CI) number % (95% CI)\nDisease recurrence, new primary cancer, or death\nAny event 93 3.7 (3.0–4.5) 131 5.4 (4.5–6.4)"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M50",
+      "chunk_text": "with Event\nAnnual\nEvent Rate\nPatients\nwith Event\nAnnual\nEvent Rate\nnumber % (95% CI) number % (95% CI)\nDisease recurrence, new primary cancer, or death\nAny event 93 3.7 (3.0–4.5) 131 5.4 (4.5–6.4)\nRecurrence* 65 2.5 (1.9–3.1) 81 3.1 (2.5–3.8)\nLocal colon 12 12\nDistant recurrence 58 75\nLiver 16 29\nLung 20 19\nPeritoneum 8 9\nLymph node 10 9\nOther 12 15\nNew primary cancer* 23 0.8 (0.5–1.2) 43 1.6 (1.1–2.1)\nBreast 2 12\nProstate 5 9\nColorectal 0 5\nOther 17 17\nDeath without recurrence or new primary cancer 6 0.2 (0.0–0.4) 8 0.3 (0.1–0.5)\nPatients with censored data regarding disease recurrence,\nnew primary cancer, or death\n352 13.7 (12.2–15.1) 313 12.8 (11.4–14.2)\nCancer at baseline 10 7\nConsent withdrawal 18 13\nLoss to follow-up 6 6\nAlive without recurrence or new primary cancer 318 287\nDeath\nFrom any cause 41 1.4 (1.0–1.9) 66 2.3 (1.7–2.9)\nColon cancer 31 48\nOther primary cancer 2 8\nOther condition or circumstance 8 10"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M51",
+      "chunk_text": "Alive without recurrence or new primary cancer 318 287\nDeath\nFrom any cause 41 1.4 (1.0–1.9) 66 2.3 (1.7–2.9)\nColon cancer 31 48\nOther primary cancer 2 8\nOther condition or circumstance 8 10\nPatients with censored data regarding death 404 13.9 (12.6–15.3) 378 13.1 (11.8–14.5)\nConsent withdrawal 22 16\nLoss to follow-up 8 6\nStill alive 374 356\n* Patients may have had more than one site of recurrence or new primary cancer.\nThe New England Journal of Medicine is produced by NEJM Group, a division of the Massachusetts Medical Society.\nDownloaded from nejm.org at Zucker Sch of Medicine at Hofstra/Northwell Health on December 2, 2025.\nCopyright © 2025 Massachusetts Medical Society. All rights reserved, including those for text and data mining, AI training, and similar technologies."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M52",
+      "chunk_text": "n engl j med 393;1 nejm.org July 3, 2025 23\nExercise after Chemotherapy for Colon Cancer\nsmall pilot studies with short follow-up.36 Planned\nanalyses of additional patient-reported outcomes\nwill provide more detailed evidence regarding\nquality-of-life effects.\nOur trial has some limitations. The recruitment\nof patients was slow and spanned a 15-year peri-\nod. However, during that time, the only change\nin standard treatment was from 6 months to 3\nmonths of FOLFOX or CAPOX therapy. A total of\n92.4% of our planned sample (889 of 962 patients)\nunderwent randomization, but we observed only\n58.9% of our targeted number of events (224 of\n380 events). The 3-year disease-free survival was\nhigher than expected, probably because of a se-\nlection bias toward higher-functioning patients\nbut also because of the timing of our intervention.\nWe enrolled patients 2 to 6 months after they had\nundergone chemotherapy, so we excluded patients\nwith recurrences during the first year after diag-"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M53",
+      "chunk_text": "We enrolled patients 2 to 6 months after they had\nundergone chemotherapy, so we excluded patients\nwith recurrences during the first year after diag-\nnosis who were likely to have had more biologi-\ncally aggressive disease. Whether initiating an\nexercise intervention earlier in the treatment tra-\nFigure 2. Disease-free and Overall Survival (Intention-to-Treat Population).\nShown is the probability of disease-free survival according to investigator assessment (Panel A) and overall survival (Panel B) in the ex -\nercise group and the health-education group.\nB Overall Survival\nA Disease-free Survival\nPercentage of Patients\n100\n0\n20\n40\n60\n80\nExercise group\nHealth-education group\nNo. of Patients\n48 600 12 24 36 72 84 96 108 120\nMonths\n445\n444\n378\n374\n336\n326\n301\n295\n278\n272\n254\n239\n229\n213\n190\n178\n159\n142\n119\n107\n58\n53\nPercentage of Patients\n100\n0\n20\n40\n60\n80\nExercise group\nHealth-education group\nNo. of Patients\n48 600 12 24 36 72 84 96 108 120\nMonths\n445\n444\n428\n431\n397\n394\n349\n359\n331\n335"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M54",
+      "chunk_text": "159\n142\n119\n107\n58\n53\nPercentage of Patients\n100\n0\n20\n40\n60\n80\nExercise group\nHealth-education group\nNo. of Patients\n48 600 12 24 36 72 84 96 108 120\nMonths\n445\n444\n428\n431\n397\n394\n349\n359\n331\n335\n298\n294\n267\n260\n225\n218\n188\n176\n141\n134\n71\n59\nExercise Group\nHealth-Education\nGroup\nHazard ratio, 0.72 (95% CI, 0.55–0.94)\n2-sided P=0.02\n93\n131\n445\n444\nPatients\nwith Disease\nRecurrence,\nNew Primary\nCancer, or Death\nTotal\nPatients\nExercise Group\nHealth-Education\nGroup\n445\n444\nTotal\nPatients\nHazard ratio, 0.63 (95% CI, 0.43–0.94)\n41\n66\nPatients\nWho Died\n80.3\n73.9\n90.3\n83.2\nDifference,\n7.1 percentage points\n(1.8–12.3)\nExercise group\nHealth-education\ngroup\nExercise group\nHealth-education\ngroup\nno.\nno.\nDifference,\n6.4 percentage points\n(0.6–12.2)\nThe New England Journal of Medicine is produced by NEJM Group, a division of the Massachusetts Medical Society.\nDownloaded from nejm.org at Zucker Sch of Medicine at Hofstra/Northwell Health on December 2, 2025."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M55",
+      "chunk_text": "Downloaded from nejm.org at Zucker Sch of Medicine at Hofstra/Northwell Health on December 2, 2025.\nCopyright © 2025 Massachusetts Medical Society. All rights reserved, including those for text and data mining, AI training, and similar technologies."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M56",
+      "chunk_text": "n engl j med 393;1 nejm.org July 3, 202524\nThe new england journal of medicine\njectory (e.g., before surgery or during chemother-\napy) would further improve cancer outcomes re-\nmains to be determined.\nThe patients in the exercise group also re -\nceived more social contacts with physical activity\nconsultants than those in the health-education\ngroup, so we cannot completely rule out benefits\nrelated to social interaction. Nevertheless, previ-\nous oncology trials involving group psychosocial\nsupport37 and nutrition interventions38-40 have also\nprovided substantially more contacts to interven-\ntion patients but did not report a survival benefit.\nMoreover, we did not track the number of patients\nwith Lynch syndrome who would have been at\nhigher risk for second primary cancers; however,\nrandomization would be expected to balance\ngroups with respect to such deleterious genetic\nmutations. Finally, we relied on patients’ retro -\nspective recall of moderate-to-vigorous physical"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M57",
+      "chunk_text": "randomization would be expected to balance\ngroups with respect to such deleterious genetic\nmutations. Finally, we relied on patients’ retro -\nspective recall of moderate-to-vigorous physical\nactivity over the past month, a procedure that has\nknown limitations. However, we confirmed the\nself-reported increases in physical activity with\nimprovements in objective cardiorespiratory fit -\nness and physical functioning.\nIn our trial, we found that a 3-year struc -\ntured exercise program that was initiated with -\nin 6 months after the completion of adjuvant\nchemotherapy for colon cancer improved dis -\nease-free survival. The intervention also resulted\nin findings that were consistent with improved\noverall survival, patient-reported physical func -\ntioning, and objective physical functioning and\nfitness as compared with health education alone,\nwith only a modest increase in musculoskeletal\nadverse events. Our trial provides robust evidence\nof a substantial benefit-to-harm ratio in favor of"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M58",
+      "chunk_text": "fitness as compared with health education alone,\nwith only a modest increase in musculoskeletal\nadverse events. Our trial provides robust evidence\nof a substantial benefit-to-harm ratio in favor of\nstructured exercise over a sedentary lifestyle and\nsupports its incorporation into standard care.\nKnowledge alone, however, is unlikely to change\npatient behavior and outcomes. To achieve mean-\ningful increases in exercise will require that health\nsystems invest in behavior-support programs.\nSupported by the Canadian Cancer Society, the Australian\nNational Health and Medical Research Council, and Cancer\nResearch UK.\nDisclosure forms provided by the authors are available with\nthe full text of this article at NEJM.org.\nA data sharing statement provided by the authors is available\nwith the full text of this article at NEJM.org.\nAuthor Information\n1 Faculty of Kinesiology, Sport, and Recreation, College of\nHealth Sciences, University of Alberta, Edmonton, Canada;"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M59",
+      "chunk_text": "with the full text of this article at NEJM.org.\nAuthor Information\n1 Faculty of Kinesiology, Sport, and Recreation, College of\nHealth Sciences, University of Alberta, Edmonton, Canada;\n2 Faculty of Medicine and Health, University of Sydney, Sydney;\n3 Sydney Cancer Survivorship Centre, Concord Repatriation\nGeneral Hospital, Sydney; 4 Canadian Cancer Trials Group,\nQueen’s University, Kingston, ON, Canada; 5 BC Cancer–Van-\ncouver, Vancouver, BC, Canada; 6 Departments of Oncology\nand Community Health Sciences, Cumming School of Medi -\ncine, University of Calgary, Calgary, AB, Canada; 7 Alberta\nHealth Services–Cancer Care, Calgary, Canada; 8 Princess Mar-\ngaret Cancer Centre, University Health Network, Department\nof Radiation Oncology, University of Toronto, Toronto; 9 Faculty\nof Science, Psycho-Oncology Cooperative Research Group,\nSchool of Psychology, University of Sydney, Sydney; 10 Queen’s\nUniversity Belfast, Belfast, United Kingdom; 11 Cross Cancer In-"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M60",
+      "chunk_text": "of Science, Psycho-Oncology Cooperative Research Group,\nSchool of Psychology, University of Sydney, Sydney; 10 Queen’s\nUniversity Belfast, Belfast, United Kingdom; 11 Cross Cancer In-\nstitute, University of Alberta, Edmonton, Canada; 12 Ottawa\nHospital Research Institute, University of Ottawa, Ottawa;\n13 Concord Cancer Centre, Concord Hospital, Concord, NSW,\nAustralia; 14 Saskatoon Cancer Centre, University of Saskatche -\nwan, Saskatoon, Canada; 15 Arthur J.E. Child Comprehensive\nCancer Centre, University of Calgary, Calgary, AB, Canada;\n16 Newcastle Private Hospital, New Lambton Heights, NSW,\nAustralia; 17 CancerCare Manitoba, St. Boniface General Hospi -\ntal, Winnipeg, Canada; 18 Faculty of Medicine, University of Brit -\nish Columbia, Vancouver, Canada; 19 Royal Brisbane and Wom -\nen’s Hospital, Herston, QLD, Australia; 20 University of\nQueensland, Brisbane, Australia; 21 Department of Oncology,\nGrand River Regional Cancer Centre, Kitchener, ON, Canada;"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M61",
+      "chunk_text": "en’s Hospital, Herston, QLD, Australia; 20 University of\nQueensland, Brisbane, Australia; 21 Department of Oncology,\nGrand River Regional Cancer Centre, Kitchener, ON, Canada;\n22 Division of Medical Oncology, Department of Oncology,\nSchulich School of Medicine and Dentistry, Western University,\nLondon, ON, Canada; 23 Department of Physical Therapy, Uni -\nversity of British Columbia, Vancouver, Canada; 24 Department\nof Oncology, McMaster University, Hamilton, ON, Canada;\n25 Department of Oncology, Queen’s University, Kingston, ON,\nCanada.\nReferences\n1. Morgan E, Arnold M, Gini A, et al.\nGlobal burden of colorectal cancer in\n2020 and 2040: incidence and mortality\nestimates from GLOBOCAN. Gut 2023; 72:\n338-44.\n2. Grothey A, Sobrero AF, Shields AF, et\nal. Duration of adjuvant chemotherapy for\nstage III colon cancer. N Engl J Med 2018;\n378: 1177-88.\n3. Cabilan CJ, Hines S. The short-term im-\npact of colorectal cancer treatment on physi-\ncal activity, functional status and quality"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M62",
+      "chunk_text": "stage III colon cancer. N Engl J Med 2018;\n378: 1177-88.\n3. Cabilan CJ, Hines S. The short-term im-\npact of colorectal cancer treatment on physi-\ncal activity, functional status and quality\nof life: a systematic review. JBI Database\nSystem Rev Implement Rep 2017; 15: 517-66.\n4. Scheepers ERM, Vink GR, Schiphorst\nAHW, Emmelot-Vonk MH, van Huis-Tanja\nLH, Hamaker ME. The impact of surgery\nand adjuvant chemotherapy on health-\nrelated quality of life in patients with co -\nlon cancer: changes at group level versus\nindividual level. Eur J Cancer Care (Engl)\n2022; 31(6): e13691.\n5. Eschke R-CK-R, Lampit A, Schenk A,\net al. Impact of physical exercise on\ngrowth and progression of cancer in ro -\ndents — a systematic review and meta-\nanalysis. Front Oncol 2019; 9: 35.\n6. Devin JL, Hill MM, Mourtzakis M,\nQuadrilatero J, Jenkins DG, Skinner TL.\nAcute high intensity interval exercise re -\nduces colon cancer cell growth. J Physiol\n2019; 597: 2177-84.\n7. Orange ST, Jordan AR, Odell A, et al."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M63",
+      "chunk_text": "Quadrilatero J, Jenkins DG, Skinner TL.\nAcute high intensity interval exercise re -\nduces colon cancer cell growth. J Physiol\n2019; 597: 2177-84.\n7. Orange ST, Jordan AR, Odell A, et al.\nAcute aerobic exercise-conditioned serum\nreduces colon cancer cell proliferation in\nvitro through interleukin-6-induced regu-\nlation of DNA damage. Int J Cancer 2022;\n151: 265-74.\n8. Markozannes G, Becerra-Tomás N,\nCariolou M, et al. Post-diagnosis physi -\ncal activity and sedentary behaviour and\ncolorectal cancer prognosis: a Global Can-\nThe New England Journal of Medicine is produced by NEJM Group, a division of the Massachusetts Medical Society.\nDownloaded from nejm.org at Zucker Sch of Medicine at Hofstra/Northwell Health on December 2, 2025.\nCopyright © 2025 Massachusetts Medical Society. All rights reserved, including those for text and data mining, AI training, and similar technologies."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M64",
+      "chunk_text": "n engl j med 393;1 nejm.org July 3, 2025 25\nExercise after Chemotherapy for Colon Cancer\ncer Update Programme (CUP Global) sys-\ntematic literature review and meta-analysis.\nInt J Cancer 2024; 155: 426-44.\n9. Brown JC, Ma C, Shi Q, et al. Physical\nactivity in stage III colon cancer: CALGB/\nSWOG 80702 (Alliance). J Clin Oncol\n2023; 41: 243-54.\n10. Meyerhardt JA, Heseltine D, Niedz -\nwiecki D, et al. Impact of physical activity\non cancer recurrence and survival in pa -\ntients with stage III colon cancer: find -\nings from CALGB 89803. J Clin Oncol\n2006; 24: 3535-41.\n11. Amirsasan R, Akbarzadeh M, Akbar -\nzadeh S. Exercise and colorectal cancer:\nprevention and molecular mechanisms.\nCancer Cell Int 2022; 22: 247.\n12. Courneya KS, Booth CM, Gill S, et al.\nThe Colon Health and Lifelong Exercise\nChange trial: a randomized trial of the\nNational Cancer Institute of Canada Clin-\nical Trials Group. Curr Oncol 2008; 15:\n279-85.\n13. Courneya KS, Vardy J, Gill S, et al. Up-"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M65",
+      "chunk_text": "Change trial: a randomized trial of the\nNational Cancer Institute of Canada Clin-\nical Trials Group. Curr Oncol 2008; 15:\n279-85.\n13. Courneya KS, Vardy J, Gill S, et al. Up-\ndate on the Colon Health and Lifelong Ex-\nercise Change trial: a phase III study of the\nimpact of an exercise program on disease-\nfree survival in colon cancer survivors.\nCurr Colorectal Cancer Rep 2014; 10: 321-8\n(https://link . springer . com/ article/ 10 . 1007/\ns11888 - 014 - 0231 - 8).\n14. Courneya KS, Vardy JL, O’Callaghan\nCJ, et al. Effects of a structured exercise\nprogram on physical activity and fitness\nin colon cancer survivors: one year feasi -\nbility results from the CHALLENGE trial.\nCancer Epidemiol Biomarkers Prev 2016;\n25: 969-77.\n15. Godin G, Shephard RJ. A simple meth-\nod to assess exercise behavior in the com-\nmunity. Can J Appl Sport Sci 1985; 10: 141-6.\n16. Vallance J, Lesniak SL, Belanger LJ,\nCourneya KS. Development and assess -\nment of a physical activity guidebook for"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M66",
+      "chunk_text": "munity. Can J Appl Sport Sci 1985; 10: 141-6.\n16. Vallance J, Lesniak SL, Belanger LJ,\nCourneya KS. Development and assess -\nment of a physical activity guidebook for\nthe Colon Health and Life-Long Exercise\nChange (CHALLENGE) trial (NCIC CO.21).\nJ Phys Act Health 2010; 7: 794-801.\n17. Ajzen I. The theory of planned behav-\nior. Organ Behav Hum Decis Process\n1991; 50: 179-211 (https://www . sciencedirect\n. com/ science/ article/ abs/ pii/\n074959789190020T?via%3Dihub).\n18. Friedenreich CM, Courneya KS, Neil -\nson HK, et al. Reliability and validity of the\nPast Year Total Physical Activity Question-\nnaire. Am J Epidemiol 2006; 163: 959-70.\n19. Pollock ML, Foster C, Schmidt D,\nHellman C, Linnerud AC, Ward A. Com -\nparative analysis of physiologic responses\nto three different maximal graded exer -\ncise test protocols in healthy women. Am\nHeart J 1982; 103: 363-73.\n20. American College of Sports Medicine.\nACSM’s guidelines for exercise testing\nand prescription. Philidelphia: Lippincott"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M67",
+      "chunk_text": "cise test protocols in healthy women. Am\nHeart J 1982; 103: 363-73.\n20. American College of Sports Medicine.\nACSM’s guidelines for exercise testing\nand prescription. Philidelphia: Lippincott\nWilliams & Wilkins, 2013.\n21. Gledhill N, Jamnik V. The Canadian\nPhysical Activity, Fitness and Lifestyle Ap-\nproach (CPAFLA). Ottawa: Canadian Soci-\nety for Exercise Physiology, 2003.\n22. Rikli R, Jones CJ. Development and\nvalidation of a functional fitness test for\ncommunity-residing older adults. J Aging\nPhys Act 1999; 7: 129-61 ( https://journals\n. humankinetics . com/ view/ journals/ japa/\n7/ 2/ article - p129 . xml).\n23. Punt CJA, Buyse M, Köhne C-H, et al.\nEndpoints in adjuvant treatment trials: a\nsystematic review of the literature in co -\nlon cancer and proposed definitions for\nfuture trials. J Natl Cancer Inst 2007; 99:\n998-1003.\n24. Ware JE Jr, Sherbourne CD. The MOS\n36-item short-form health survey (SF-36).\nI. Conceptual framework and item selec -\ntion. Med Care 1992; 30: 473-83."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M68",
+      "chunk_text": "998-1003.\n24. Ware JE Jr, Sherbourne CD. The MOS\n36-item short-form health survey (SF-36).\nI. Conceptual framework and item selec -\ntion. Med Care 1992; 30: 473-83.\n25. Wang T, Zhang Y, Taaffe DR, et al.\nProtective effects of physical activity in\ncolon cancer and underlying mechanisms:\na review of epidemiological and biological\nevidence. Crit Rev Oncol Hematol 2022;\n170: 103578.\n26. Zheng A, Zhang L, Yang J, et al. Phys-\nical activity prevents tumor metastasis\nthrough modulation of immune function.\nFront Pharmacol 2022; 13: 1034129.\n27. Wang Y, Jin B, Paxton RJ, et al. The\neffects of exercise on insulin, glucose,\nIGF-axis and CRP in cancer survivors:\nmeta-analysis and meta-regression of ran-\ndomised controlled trials. Eur J Cancer\nCare (Engl) 2020; 29(1): e13186.\n28. Kodama S, Saito K, Tanaka S, et al.\nCardiorespiratory fitness as a quantitative\npredictor of all-cause mortality and car -\ndiovascular events in healthy men and\nwomen: a meta-analysis. JAMA 2009; 301:\n2024-35."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M69",
+      "chunk_text": "Cardiorespiratory fitness as a quantitative\npredictor of all-cause mortality and car -\ndiovascular events in healthy men and\nwomen: a meta-analysis. JAMA 2009; 301:\n2024-35.\n29. Boxer R, Kleppinger A, Ahmad A, An-\nnis K, Hager D, Kenny A. The 6-minute\nwalk is associated with frailty and predicts\nmortality in older adults with heart failure.\nCongest Heart Fail 2010; 16: 208-13.\n30. Lucas C, Stevenson LW, Johnson W,\net al. The 6-min walk and peak oxygen\nconsumption in advanced heart failure:\naerobic capacity and survival. Am Heart\nJ 1999; 138: 618-24.\n31. Pinto-Plata VM, Cote C, Cabral H,\nTaylor J, Celli BR. The 6-min walk dis -\ntance: change over time and value as a\npredictor of survival in severe COPD. Eur\nRespir J 2004; 23: 28-33.\n32. Bettariga F, Galvao DA, Taaffe DR, et\nal. Association of muscle strength and\ncardiorespiratory fitness with all-cause\nand cancer-specific mortality in patients\ndiagnosed with cancer: a systematic re -\nview with meta-analysis. Br J Sports Med"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M70",
+      "chunk_text": "cardiorespiratory fitness with all-cause\nand cancer-specific mortality in patients\ndiagnosed with cancer: a systematic re -\nview with meta-analysis. Br J Sports Med\n2025 March 7 (Epub ahead of print).\n33. Kasymjanova G, Correa JA, Kreisman\nH, et al. Prognostic value of the six-minute\nwalk in advanced non-small cell lung can-\ncer. J Thorac Oncol 2009; 4: 602-7.\n34. Hootman JM, Macera CA, Ainsworth\nBE, Addy CL, Martin M, Blair SN. Epide -\nmiology of musculoskeletal injuries among\nsedentary and physically active adults. Med\nSci Sports Exerc 2002; 34: 838-44.\n35. Martínez-Vizcaíno V, Cavero-Redondo\nI, Reina-Gutiérrez S, et al. Comparative\neffects of different types of exercise on\nhealth-related quality of life during and\nafter active cancer treatment: a systematic\nreview and network meta-analysis. J Sport\nHealth Sci 2023; 12: 726-38.\n36. Singh B, Hayes SC, Spence RR, Steele\nML, Millet GY, Gergele L. Exercise and\ncolorectal cancer: a systematic review and"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M71",
+      "chunk_text": "review and network meta-analysis. J Sport\nHealth Sci 2023; 12: 726-38.\n36. Singh B, Hayes SC, Spence RR, Steele\nML, Millet GY, Gergele L. Exercise and\ncolorectal cancer: a systematic review and\nmeta-analysis of exercise safety, feasibili -\nty and effectiveness. Int J Behav Nutr Phys\nAct 2020; 17: 122.\n37. Goodwin PJ, Leszcz M, Ennis M, et al.\nThe effect of group psychosocial support\non survival in metastatic breast cancer.\nN Engl J Med 2001; 345: 1719-26.\n38. Pierce JP, Natarajan L, Caan BJ, et al.\nInfluence of a diet very high in vegetables,\nfruit, and fiber and low in fat on progno-\nsis following treatment for breast cancer:\nthe Women’s Healthy Eating and Living\n(WHEL) randomized trial. JAMA 2007;\n298: 289-98.\n39. Berrino F, Villarini A, Gargano G, et\nal. The effect of diet on breast cancer re -\ncurrence: the DIANA-5 randomized trial.\nClin Cancer Res 2024; 30: 965-74.\n40. Parsons JK, Zahrieh D, Mohler JL, et\nal. Effect of a behavioral intervention to"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M72",
+      "chunk_text": "currence: the DIANA-5 randomized trial.\nClin Cancer Res 2024; 30: 965-74.\n40. Parsons JK, Zahrieh D, Mohler JL, et\nal. Effect of a behavioral intervention to\nincrease vegetable consumption on cancer\nprogression among men with early-stage\nprostate cancer: the MEAL randomized\nclinical trial. JAMA 2020; 323: 140-8.\nCopyright © 2025 Massachusetts Medical Society.\nThe New England Journal of Medicine is produced by NEJM Group, a division of the Massachusetts Medical Society.\nDownloaded from nejm.org at Zucker Sch of Medicine at Hofstra/Northwell Health on December 2, 2025.\nCopyright © 2025 Massachusetts Medical Society. All rights reserved, including those for text and data mining, AI training, and similar technologies."
+    }
+  ],
+  "retrieved_chunks": [
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M15",
+      "chunk_text": "time from randomization to death from any cause.\nThe prespecified quality-of-life outcome of interest\n— physical functioning, as reported by the patient\n— was assessed according to the physical-func-\ntioning subscale on the 36-Item Short Form (SF-36)\nsurvey24 every 6 months during the intervention\nand at years 4 and 5. Patients who had a disease\nevent were included in this assessment. Higher\nscores on the physical-functioning subscale indi-\ncate better functioning. Adverse events were moni-\ntored for 36 months after randomization with\nthe use of the Common Terminology Criteria for\nAdverse Events, version 3.0, with data reported\nfor the patients according to the intervention they\nactually received (as-treated population). Musculo-\nskeletal adverse events were of special interest in\nthis assessment.\nOversight\nThe trial was led by the CCTG and conducted in\naccordance with the provisions of the Declara -\ntion of Helsinki and the International Council"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M14",
+      "chunk_text": "maximal, multistage, modified Balke treadmill\nprotocol19 with a validated formula to predict the\nmaximum volume of oxygen consumption.20 Waist\nand hip circumferences were determined with the\nuse of an anthropometric measuring tape.21 Ob-\njective physical functioning was assessed with the\nSeniors’ Fitness Test, which includes a 6-minute\nwalk test.22 Physical activity and fitness assess -\nments were discontinued in patients who had a\ndisease event.\nEfficacy Assessments\nDisease-free survival (the primary end point) was\nassessed in the intention-to-treat population and\nwas defined as the time from randomization to\nthe first event that was either recurrent (local or\ndistant) colon cancer, a new primary colorectal\ncancer, a second primary cancer, or death from\nany cause.23 Overall survival was defined as the\ntime from randomization to death from any cause.\nThe prespecified quality-of-life outcome of interest\n— physical functioning, as reported by the patient"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M23",
+      "chunk_text": "patients).\nThe feasibility of change in exercise behavior\nwas confirmed in May 2015, and these results\nwere published with permission of the data and\nsafety monitoring committee.14 The first interim\nefficacy analysis was completed in November 2019,\nwhen the committee recommended that the trial\ncontinue. However, because of slow recruitment\nand a lower-than-expected pooled-event rate (which\nsuggested that both the second interim and final\nefficacy analyses would be considerably delayed),\nthe committee approved a request from the trial\ncommittee to set an accrual deadline of Decem-\nber 31, 2023, and a target for declaring a clinical\ndata-cutoff date for the final statistical analysis\nby the end of 2024, conditional on the occurrence\nof at least 200 confirmed events. With at least\n200 events in the final analysis, the trial would\nhave a power of 80% to detect a hazard ratio of\n0.67 (corresponding to an increase in 3-year dis-\nease-free survival from 75% in the health-educa-"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M24",
+      "chunk_text": "200 events in the final analysis, the trial would\nhave a power of 80% to detect a hazard ratio of\n0.67 (corresponding to an increase in 3-year dis-\nease-free survival from 75% in the health-educa-\ntion group to 82.5% in the exercise group) at a\ntwo-sided 0.05 level. Registration of patients\nstopped on December 21, 2023, and the final pa-\ntient underwent randomization on January 24,\n2024. A clinical data-cutoff date was declared on\nAugust 29, 2024, with 224 events confirmed, and\na corresponding final analysis was performed\non a locked database on January 24, 2025.\nWe summarized time-to-event variables using\nKaplan–Meier plots and descriptive estimates at\n5 and 8 years, respectively, for disease-free sur -\nvival and overall survival. Survival was compared\nbetween intervention groups primarily by a two-\nsided log-rank test with adjustment for stratifi -\ncation factors assessed at the time of random -\nization except for the trial center. The annual"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M35",
+      "chunk_text": "group and 66 in the health-education group)\n(Table 3). Disease-free survival was significantly\nlonger in the exercise group than in the health-\neducation group (hazard ratio for disease recur-\nrence, new primary cancer, or death, 0.72; 95%\nconfidence interval [CI], 0.55 to 0.94; P = 0.02)\n(Fig. 2A), with an annual incidence of recurrence,\nnew primary cancer, or death of 3.7% (95% CI,\n3.0 to 4.5) in the exercise group and 5.4% (95%\nCI, 4.5 to 6.4) in the health-education group. The\n5-year disease-free survival was 80.3% in the\nexercise group and 73.9% in the health-education\ngroup (difference, 6.4 percentage points; 95%\nCI, 0.6 to 12.2). In prespecified subgroup analy-\nses, the hazard ratios for disease-free survival\nvaried among the subgroups but were 0.87 or\nless in all subgroups and 0.76 or less in 20 of 22\nsubgroups (Fig. S3A).\nResults support longer overall survival in the\nexercise group than in the health-education\ngroup (hazard ratio for death, 0.63; 95% CI, 0.43"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M38",
+      "chunk_text": "tion with the use of a pattern mixture model\n(Table S3.2).\nSafety\nThe as-treated safety analyses included 428 pa -\ntients who had been randomly assigned to the\nexercise group and had participated in at least\none exercise session and 461 patients who had\nbeen randomly assigned to the health-education\ngroup (444 patients) or to the exercise group but\nhad not participated in any exercise sessions (17\npatients) (Table S4). At least one adverse event of\nany grade occurred during the intervention in\n351 patients (82.0%) in the exercise group and\nin 352 patients (76.4%) in the health-education\ngroup. Musculoskeletal adverse events occurred\nin 79 patients (18.5%) in the exercise group and\nin 53 (11.5%) in the health-education group. Of the\n79 musculoskeletal adverse events in the exercise\ngroup, 8 (10%) were considered to be related to\nthe exercise intervention. A grade 3 or higher ad-\nverse event was reported by 66 patients (15.4%)\nin the exercise group and by 42 patients (9.1%) in"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M37",
+      "chunk_text": "lar in the two trial groups and exceeded 96% at\nbaseline and 78% at 36 months (Table S2). Least-\nsquares estimates that were calculated from a\nregression model for repeated measurements (in-\ncluding a term of interaction between time and\nintervention) indicated that patients in the exer-\ncise group reported having larger improvements\nfrom baseline on the physical-functioning sub -\nscale than did those in the health-education\ngroup at 6 months (7.1 vs. 1.3), 1 year (6.8 vs.\n3.3), 18 months (7.2 vs. 2.4), 2 years (6.1 vs. 2.6),\nand 3 years (6.1 vs. 3.0) (Fig. 1D and Table S3.1).\nA reduced model without interaction showed\nan improvement associated with exercise over\nhealth education alone on the physical-function-\ning subscale over time, which was confirmed by\na sensitivity analysis based on multiple imputa -\ntion with the use of a pattern mixture model\n(Table S3.2).\nSafety\nThe as-treated safety analyses included 428 pa -\ntients who had been randomly assigned to the"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M54",
+      "chunk_text": "159\n142\n119\n107\n58\n53\nPercentage of Patients\n100\n0\n20\n40\n60\n80\nExercise group\nHealth-education group\nNo. of Patients\n48 600 12 24 36 72 84 96 108 120\nMonths\n445\n444\n428\n431\n397\n394\n349\n359\n331\n335\n298\n294\n267\n260\n225\n218\n188\n176\n141\n134\n71\n59\nExercise Group\nHealth-Education\nGroup\nHazard ratio, 0.72 (95% CI, 0.55–0.94)\n2-sided P=0.02\n93\n131\n445\n444\nPatients\nwith Disease\nRecurrence,\nNew Primary\nCancer, or Death\nTotal\nPatients\nExercise Group\nHealth-Education\nGroup\n445\n444\nTotal\nPatients\nHazard ratio, 0.63 (95% CI, 0.43–0.94)\n41\n66\nPatients\nWho Died\n80.3\n73.9\n90.3\n83.2\nDifference,\n7.1 percentage points\n(1.8–12.3)\nExercise group\nHealth-education\ngroup\nExercise group\nHealth-education\ngroup\nno.\nno.\nDifference,\n6.4 percentage points\n(0.6–12.2)\nThe New England Journal of Medicine is produced by NEJM Group, a division of the Massachusetts Medical Society.\nDownloaded from nejm.org at Zucker Sch of Medicine at Hofstra/Northwell Health on December 2, 2025."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M57",
+      "chunk_text": "randomization would be expected to balance\ngroups with respect to such deleterious genetic\nmutations. Finally, we relied on patients’ retro -\nspective recall of moderate-to-vigorous physical\nactivity over the past month, a procedure that has\nknown limitations. However, we confirmed the\nself-reported increases in physical activity with\nimprovements in objective cardiorespiratory fit -\nness and physical functioning.\nIn our trial, we found that a 3-year struc -\ntured exercise program that was initiated with -\nin 6 months after the completion of adjuvant\nchemotherapy for colon cancer improved dis -\nease-free survival. The intervention also resulted\nin findings that were consistent with improved\noverall survival, patient-reported physical func -\ntioning, and objective physical functioning and\nfitness as compared with health education alone,\nwith only a modest increase in musculoskeletal\nadverse events. Our trial provides robust evidence\nof a substantial benefit-to-harm ratio in favor of"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M6",
+      "chunk_text": "can reduce the growth of cancer,5 including colon\ncancer.6,7 In addition, observational studies have\nshown that patients with colorectal cancer who\nperform an increased amount of recreational\nphysical activity after treatment have a lower risk\nof cancer recurrence and death,8 including those\nwith stage III colon cancer. 9,10 Possible mecha-\nnisms for these associations include the effects\nof exercise on metabolic growth factors, inflam-\nmation, and immune function.11 Although these\nfindings are suggestive of an exercise-related\nsurvival benefit, results are inconclusive, given\nthe methodologic limitations of observational\ndesigns.8\nTo address this research gap, the Canadian\nCancer Trials Group (CCTG) launched the CO.21\nColon Health and Lifelong Exercise Change\n(CHALLENGE) trial,12,13 a phase 3 randomized\ntrial comparing the effects of providing health-\neducation materials alone or such materials plus\na 3-year structured exercise program in patients"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M16",
+      "chunk_text": "this assessment.\nOversight\nThe trial was led by the CCTG and conducted in\naccordance with the provisions of the Declara -\ntion of Helsinki and the International Council\nfor Harmonisation guidelines for Good Clinical\nPractice. The trial was funded by the Canadian\nCancer Society, the Australian National Health\nand Medical Research Council, and Cancer Re -\nsearch UK. The protocol and subsequent amend-\nments were developed by the CCTG and approved\nby the research ethics board at each participating\ninstitution. The CCTG was responsible for the\ncollection, maintenance, and analysis of the data.\nInternational cooperative groups were responsi-\nble for regulatory submissions and for the con -\nduct and monitoring of the trial within their\nown jurisdictions. An independent data and safe-\nty monitoring committee confidentially reviewed\ndata biannually.\nAll the authors contributed to the writing of\nthe manuscript and the decision to submit the\nmanuscript for publication and vouch for the ac-"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M71",
+      "chunk_text": "review and network meta-analysis. J Sport\nHealth Sci 2023; 12: 726-38.\n36. Singh B, Hayes SC, Spence RR, Steele\nML, Millet GY, Gergele L. Exercise and\ncolorectal cancer: a systematic review and\nmeta-analysis of exercise safety, feasibili -\nty and effectiveness. Int J Behav Nutr Phys\nAct 2020; 17: 122.\n37. Goodwin PJ, Leszcz M, Ennis M, et al.\nThe effect of group psychosocial support\non survival in metastatic breast cancer.\nN Engl J Med 2001; 345: 1719-26.\n38. Pierce JP, Natarajan L, Caan BJ, et al.\nInfluence of a diet very high in vegetables,\nfruit, and fiber and low in fat on progno-\nsis following treatment for breast cancer:\nthe Women’s Healthy Eating and Living\n(WHEL) randomized trial. JAMA 2007;\n298: 289-98.\n39. Berrino F, Villarini A, Gargano G, et\nal. The effect of diet on breast cancer re -\ncurrence: the DIANA-5 randomized trial.\nClin Cancer Res 2024; 30: 965-74.\n40. Parsons JK, Zahrieh D, Mohler JL, et\nal. Effect of a behavioral intervention to"
+    }
+  ],
+  "chunk_size": 1000,
+  "overlap": 200,
+  "startidx": {
+    "main_idx": 73,
+    "supp_idx": 0,
+    "misc_idx": 0
+  },
+  "task_prompt": "Write an accurate, accessible X thread explaining this paper to scientifically literate readers. Cover its question, methods, key results, uncertainty, and limitations. Support factual claims with evidence from the paper or supplements.",
+  "current_thread": "The study compared exercise vs. health education in colorectal cancer survivors, focusing on disease-free and overall survival. Participants were randomly assigned, with disease-free survival as the primary outcome. Exercise significantly improved disease-free survival (HR 0.72,",
+  "search_text": "methods and limitations of the study, including any genetic or biomarker analyses",
+  "query_reason": "To cover the methods and limitations section, which is missing from the current draft.",
+  "draft_reason": "Missing information on overall survival, subgroup analyses, sample size, and limitations.",
+  "query_history": [
+    "prespecified primary outcome of the study",
+    "adverse events and musculoskeletal adverse events in the exercise and health education groups",
+    "methods and limitations of the study, including any genetic or biomarker analyses"
+  ],
+  "thread_posts": [
+    {
+      "text": "The study compared exercise vs. health education in colorectal cancer survivors, focusing on disease-free and overall survival. Participants were randomly assigned, with disease-free survival as the primary outcome. Exercise significantly improved disease-free survival (HR 0.72,",
+      "chunk_ids": [
+        "M35"
+      ]
+    }
+  ],
+  "iteration": 3,
+  "max_iterations": 3,
+  "complete": false,
+  "stop_reason": "iteration_limit",
+  "human_feedback": null,
+  "human_approved": null,
+  "review_decision": "skip",
+  "revision_count": 0,
+  "max_revisions": 0,
+  "revision_error": "",
+  "revision_tool_attempts": 0
+}

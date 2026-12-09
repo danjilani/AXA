@@ -1,0 +1,13 @@
+{
+  "case": "peptic",
+  "system": "axa_final",
+  "attempt": 1,
+  "generation_status": "finished",
+  "candidate_average": 5.8,
+  "available_draft_average": 5.8,
+  "artifact_status": "valid_final",
+  "reference_average": 5.2,
+  "status": "scored",
+  "win": true,
+  "delta": 0.6
+}

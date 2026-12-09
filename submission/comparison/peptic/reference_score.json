@@ -1,0 +1,733 @@
+{
+  "key": "69d41c8133193ff6cfdf1b553050742b4660ce543f09beee0fe5cd58ececd63d",
+  "status": "scored",
+  "score": {
+    "results_relevance": {
+      "score": 4,
+      "reason": "The thread accurately describes the primary findings of the study, including the comparison of PPIs vs. H2RBs for stress ulcer prophylaxis and the lack of a significant difference in in-hospital mortality. However, it does not fully explain the methodology, limitations, and secondary outcomes in detail. The thread also lacks a clear introduction and conclusion, which affects its organization.",
+      "chunk_ids": [
+        "P6",
+        "P7",
+        "P8",
+        "P9",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16",
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ]
+    },
+    "paper_methodology": {
+      "score": 5,
+      "reason": "The thread provides a basic description of the study design, including the cluster crossover randomized clinical trial, but it does not delve into the details of randomization, outcome measures, or important limitations. The thread also does not explain the rationale behind the study design or the potential biases that could arise from the crossover nature of the trial.",
+      "chunk_ids": [
+        "P6",
+        "P7",
+        "P8",
+        "P9",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16",
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5"
+      ]
+    },
+    "thread_organization": {
+      "score": 5,
+      "reason": "The thread lacks a clear introduction and conclusion, which is a significant organizational flaw. The progression from the context to the results and interpretation is somewhat disjointed, with abrupt sentence splits and a lack of cohesive flow. However, the thread does cover the main points of the study.",
+      "chunk_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8",
+        "P9",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16"
+      ]
+    },
+    "clarity": {
+      "score": 6,
+      "reason": "The thread is generally clear and readable, but it could benefit from more precise language and complete sentences. The thread uses some technical terms without clear definitions, which might be confusing for readers without a background in the field. The thread also includes some unnecessary hashtags and analysis plans that detract from the main points.",
+      "chunk_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8",
+        "P9",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16"
+      ]
+    },
+    "engagement": {
+      "score": 6,
+      "reason": "The thread offers a clear hook and stakes, but it does not provide specific takeaways or encourage further reading. The thread is mostly a summary of the study findings and does not offer much in the way of clinical advice or future research directions. The thread could benefit from a more engaging opening and a stronger conclusion.",
+      "chunk_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8",
+        "P9",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16"
+      ]
+    },
+    "evidence_limitations": "The thread explicitly defers to manual review for factual verification, which is a workflow limitation rather than a confirmed factual error. The thread does not provide enough detail to independently verify the claims made, and the lack of a clear introduction and conclusion affects its overall organization and clarity.",
+    "uncapped_scores": {
+      "results_relevance": {
+        "score": 4,
+        "reason": "The thread accurately describes the primary findings of the study, including the comparison of PPIs vs. H2RBs for stress ulcer prophylaxis and the lack of a significant difference in in-hospital mortality. However, it does not fully explain the methodology, limitations, and secondary outcomes in detail. The thread also lacks a clear introduction and conclusion, which affects its organization.",
+        "chunk_ids": [
+          "P6",
+          "P7",
+          "P8",
+          "P9",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16",
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5"
+        ]
+      },
+      "paper_methodology": {
+        "score": 5,
+        "reason": "The thread provides a basic description of the study design, including the cluster crossover randomized clinical trial, but it does not delve into the details of randomization, outcome measures, or important limitations. The thread also does not explain the rationale behind the study design or the potential biases that could arise from the crossover nature of the trial.",
+        "chunk_ids": [
+          "P6",
+          "P7",
+          "P8",
+          "P9",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16",
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5"
+        ]
+      },
+      "thread_organization": {
+        "score": 5,
+        "reason": "The thread lacks a clear introduction and conclusion, which is a significant organizational flaw. The progression from the context to the results and interpretation is somewhat disjointed, with abrupt sentence splits and a lack of cohesive flow. However, the thread does cover the main points of the study.",
+        "chunk_ids": [
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6",
+          "P7",
+          "P8",
+          "P9",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16"
+        ]
+      },
+      "clarity": {
+        "score": 6,
+        "reason": "The thread is generally clear and readable, but it could benefit from more precise language and complete sentences. The thread uses some technical terms without clear definitions, which might be confusing for readers without a background in the field. The thread also includes some unnecessary hashtags and analysis plans that detract from the main points.",
+        "chunk_ids": [
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6",
+          "P7",
+          "P8",
+          "P9",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16"
+        ]
+      },
+      "engagement": {
+        "score": 6,
+        "reason": "The thread offers a clear hook and stakes, but it does not provide specific takeaways or encourage further reading. The thread is mostly a summary of the study findings and does not offer much in the way of clinical advice or future research directions. The thread could benefit from a more engaging opening and a stronger conclusion.",
+        "chunk_ids": [
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6",
+          "P7",
+          "P8",
+          "P9",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16"
+        ]
+      },
+      "evidence_limitations": "The thread explicitly defers to manual review for factual verification, which is a workflow limitation rather than a confirmed factual error. The thread does not provide enough detail to independently verify the claims made, and the lack of a clear introduction and conclusion affects its overall organization and clarity."
+    },
+    "factuality_audit": {
+      "posts": [
+        {
+          "post_number": 1,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Here’s what we did in the #PEPTICtrial, what we found, and what I think it all means. #CCR20 @jama_current",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            },
+            {
+              "claim": "Here’s what we did in the #PEPTICtrial, what we found, and what I think it all means. #CCR20 @jama_current",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "paper_methodology",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 2,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "We conducted an international, randomized, open-label, cluster crossover, registry-embedded trial to compare strategies of stress ulcer prophylaxis in mechanically ventilated adults implemented at the level of the ICU jamanetwork.com/journals/jama/…",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 3,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "The primary outcome was in-hospital all-cause mortality up to 90 days.  Secondary outcomes were clinically significant upper GI bleeding, C. difficile infection, ICU and hospital length of stay.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 4,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "We compared one default approach to another implemented at the level of the ICU (not PPI vs. H2RB given to every patient) in 26828 patients.  Clinicians chose to give SUP to almost 90% of included patients.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 5,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "A total 18.3% admitted to the ICU when PPIs were used as the default stress ulcer prophylaxis and 17.5% admitted when H2RBs were used died in hospital by day 90 (risk ratio; 1.05 95% CI 1.00 to 1.10, P=0.05).",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 6,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Rates of C. difficile infection, and ICU and hospital length of stay were similar by treatment group but…",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 7,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Clinically significant upper GI bleeding occurred less frequently in the PPI group patients (risk ratio; 0.73 95% CI, 0.57-0.92).",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 8,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "For every 1000 mechanically ventilated patients admitted when PPI was the default SUP, five fewer patients had an upper GI bleed compared to when H2RB was used as the default.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 9,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Making some assumptions based on the SUP ICU supplementary appendix data, this would equate to three fewer patients getting a transfusion and two fewer patients getting an upper GI endoscopy nejm.org/doi/full/10.10…",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 10,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Both PPIs and H2RBs are cheap & adverse events with these drugs are rare",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 11,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "PPIs appear to do what they are supposed to do – they prevent upper GI bleeds.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 12,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Upper GI bleeds may not generally result in death or prolong ICU or hospital LOS but they can certainly:\n1.Cause angst for families, patients, (& doctors)\n2.Create hassles for management related to whether to scope or not and what to do with things like DVT prophylaxis & aspirin",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 13,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "If you want to avoid dealing with upper GI bleeds in an extra 5 out of every 1000 patients, then you may choose to go with the PPI strategy but, if you do there are some VERY important caveats...",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 14,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "First, in patients who had cardiac surgery, the rate of clinically significant GI bleeding was 0.7% irrespective of the strategy of stress ulcer prophylaxis chosen.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 15,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "In the >6500 cardiac surgical patients, the observed risk of death was statistically significantly higher in the PPI-group (2.5%) than the H2RB-group (1.9%) corresponding to a risk ratio of 1.27 95% CI, 1.04 to 1.57.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 16,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "While the increased risk of death with the PPI strategy seen in the #PEPTICtrial in cardiac surgical patients may be a chance finding, there is little to lose by adopting an H2RB strategy as the default for a subgroup where clinically significant upper GI bleeding is rare.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 17,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Second, the findings of the #PEPTICtrial were consistent with a treatment effect estimate that ranges from no effect to a 10% relative increase in mortality using the PPI strategy.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 18,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "The treatment effect estimates on mortality are the narrowest ever seen in an ICU trial.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 19,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "While it is now very unlikely the PPI strategy reduces mortality by a clinically important degree, the possibility of increased mortality is not excluded.  How might PPIs increase mortality risk?",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 20,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "In ventilated ICU patients, the number of GNB in gastric aspirates increases as the gastric pH decreases.  PPIs cause more profound acid suppression than H2RBs.  We cannot exclude the possibility that mortality attributable to VAP is increased by using PPIs.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 21,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "PPIs appear to exert a range of immunosuppressive effects they: (1) inhibit NK cell activity; (2) reduce PMN cell chemotaxis & decrease superoxide generation; & (3) reduces neutrophil bactericidal capacity.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 22,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "These effects provide a mechanism by which mortality could be increased.  The magnitude of the potential increase in mortality suggested is clinically important and could account for around 25000 ICU deaths per year in developed countries alone.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 23,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Weighing a potential increased risk of death with PPIs against an unequivocal reduction in clinically significant upper GI bleeding is not simple and clinicians will not necessarily all come to the same conclusion about how to do this but here’s what I think…",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 24,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "The PEPTIC study suggests that the NNT with a default PPI strategy to prevent clinically significant upper GI bleeding compared to a default H2RB strategy is 200",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 25,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Although there is still uncertainty about whether PPIs actually increase mortality risk, I think most patients would rather not have a therapy that might kill them in order to have a 1 in 200 chance of being prevented from having an upper GI bleed that probably will not.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 26,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Remember though, PPIs are highly effective at treating upper GI bleeding.  If a patient has an upper GI bleed, you should give a PPI.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 27,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Many will now ask whether SUP is required in ICU patients at all.  Further clarity on the issue will likely come from the #REVISEtrial.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 28,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "@threadreaderapp unroll",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        }
+      ],
+      "major_contradictions": 0,
+      "unsupported_claims": 29,
+      "verification_version": "manual-review-deferred-v1",
+      "verification_deferred": true
+    },
+    "score_caps": [],
+    "review_metadata": {
+      "status": "provisional",
+      "manual_review_required": true,
+      "verification_policy": "manual-review-one-pass-v1"
+    }
+  },
+  "average": 5.2,
+  "elapsed_seconds": 363.5459686999675
+}

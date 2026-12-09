@@ -1,0 +1,13 @@
+{
+  "case": "challenge",
+  "system": "codex_fullpaper",
+  "attempt": 1,
+  "generation_status": "finished",
+  "candidate_average": 6.0,
+  "available_draft_average": 6.0,
+  "artifact_status": "valid_final",
+  "reference_average": 6.2,
+  "status": "scored",
+  "win": false,
+  "delta": -0.2
+}

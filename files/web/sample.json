@@ -1,0 +1,435 @@
+{
+  "thread_posts": [
+    {
+      "text": "This study aimed to compare proton pump inhibitors (PPIs) vs histamine-2 receptor blockers (H2RBs) for in-hospital mortality in ICU patients. Why does this matter? Let's dive in.",
+      "chunk_ids": [
+        "M49"
+      ]
+    },
+    {
+      "text": "The primary outcome was in-hospital all-cause mortality within 90 days of ICU admission. Secondary outcomes included upper GI bleeding, C. difficile infection, and mechanical ventilation duration. These were chosen because they are clinically important for ICU patients.",
+      "chunk_ids": [
+        "M49",
+        "M50"
+      ]
+    },
+    {
+      "text": "The study used a randomized controlled trial design, with data from registries and trial-specific sources. Primary analysis used generalized estimating equations, adjusting for randomization batch and order of treatment.",
+      "chunk_ids": [
+        "M52"
+      ]
+    },
+    {
+      "text": "Key results: The primary outcome showed a non-significant increase in mortality risk with PPIs (RR 1.27, 95% CI 1.04-1.57) for patients who had cardiac surgery. For other patients, the risk was slightly lower (RR 1.05, 95% CI 1.00-1.10).",
+      "chunk_ids": [
+        "M72"
+      ]
+    },
+    {
+      "text": "Secondary outcomes like upper GI bleeding and mechanical ventilation duration showed no significant differences between groups. However, the study had some limitations, like missing data handling and potential confounding factors.",
+      "chunk_ids": [
+        "M54"
+      ]
+    },
+    {
+      "text": "Despite the non-significant results, the study provides valuable insights into the use of PPIs vs H2RBs in ICUs. The lack of significant heterogeneity in subgroups suggests these findings may be broadly applicable.",
+      "chunk_ids": [
+        "M72"
+      ]
+    },
+    {
+      "text": "In conclusion, while this study did not find a clear benefit of PPIs over H2RBs for in-hospital mortality, it highlights the need for further research to confirm these findings and explore other potential outcomes.",
+      "chunk_ids": [
+        "M72"
+      ]
+    }
+  ],
+  "retrieved_chunks": [
+    {
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M50",
+      "chunk_text": "The secondary outcomes were clinically important upper gastrointestinal bleeding,1\nClostridioides difficile infection, and ICU and hospital lengths of stay. The occurrence of ventilator-associated conditions15 and the duration of invasive mechanical ventilation were tertiary outcomes. The definitions of the outcome measures appear in the statistical analysis plan posted online16 and appear in Supplement 1. The primary outcome data were obtained from registries. Other outcomes were ascertained using a combination of registry and trial-specific data sources as outlined in eTable 1 and eFigure 1 in Supplement 2.\nAdverse Event Reporting\nBecause proton pump inhibitors and histamine-2 receptor blockers have been in widespread use in ICUs for many years (as outlined in the eMethods in Supplement 2), the usual methods for reporting of suspected adverse reactions to licensed medicines were used rather than trial-specific adverse event reporting methods.\nStatistical Analysis"
+    },
+    {
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M49",
+      "chunk_text": "Outcome Measures\nThe primary outcome was in-hospital all-cause mortality during the index hospitalization up to 90 days from the date of the index ICU admission. When this trial was registered, the primary end point was a composite comprising clinically important upper gastrointestinal bleeding, Clostridioides difficile infections, and episodes of mechanical ventilation lasting longer than 10 days. It was changed in March 2017 to in-hospital mortality because it was determined that giving mortality primacy was preferable to combining components of a composite end point that were not necessarily equally important to patients and which might move in opposite directions. The change was made prior to any site completing recruitment and prior to reviewing any data.\nThe secondary outcomes were clinically important upper gastrointestinal bleeding,1"
+    },
+    {
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M54",
+      "chunk_text": "The approach to the analyses of the secondary end points appears in the eMethods in Supplement 2. The main sensitivity analyses for the effect of missing data on the primary and secondary outcomes involved imputing outcomes under worst-best and best-worst case scenarios. In the worst-best scenario for a binary outcome, a worst outcome event (eg, in-hospital death within 90 days) was assigned to all patients with missing data for the outcome in one treatment group, and a best outcome event (eg, survival to hospital discharge within 90 days) was assigned to all patients with missing data for the outcome in the other treatment group. The best-worst scenario was the opposite assignment of outcomes."
+    },
+    {
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M52",
+      "chunk_text": "The analysis of the primary outcome used individual patient-level data and generalized estimating equations with a logarithmic link function, an exchangeable working correlation matrix, and robust standard errors using the ICU as the clustering unit. Because randomization was performed in batches of ICUs, covariate adjustment for randomization batch, the order of administration of the treatments, and batch Ã— order interaction was performed to allow for separate order and secular time effects occurring in each of the randomization batches."
+    },
+    {
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M72",
+      "chunk_text": "Adverse Events\nOne patient in the proton pump inhibitor group had an allergic reaction to omeprazole and was switched to ranitidine.\nSubgroups\nThere was no statistically significant heterogeneity of treatment response in any prespecified subgroups for mortality during index hospitalization by day 90. For patients in the proton pump inhibitor group vs patients in the histamine-2 receptor blocker group, the RR was 1.27 (95% CI, 1.04-1.57) for those who had cardiac surgery and the RR was 1.05 (95% CI, 1.00-1.10) for other patients (P = .07 for interaction)."
+    }
+  ],
+  "critic_review": {
+    "results_relevance": {
+      "score": 5,
+      "reason": "The thread covers the primary outcome and secondary outcomes, but it does not explicitly state the primary endpoint or the main findings. The lack of a clear primary result and the absence of a specific takeaway limit the relevance.",
+      "chunk_ids": [
+        "M49",
+        "M72"
+      ]
+    },
+    "paper_methodology": {
+      "score": 5,
+      "reason": "The thread accurately describes the study design, but it does not provide enough detail on the randomization process, the sample size, or the handling of missing data. The limitations are mentioned but not fully explained.",
+      "chunk_ids": [
+        "M52",
+        "M54"
+      ]
+    },
+    "thread_organization": {
+      "score": 7,
+      "reason": "The thread progresses logically from the question to the results and conclusions, but it could benefit from a more structured format, such as clear headings or transitions between posts.",
+      "chunk_ids": []
+    },
+    "clarity": {
+      "score": 8,
+      "reason": "The text is clear and precise, with complete sentences and well-defined terms. The use of abbreviations is appropriate and explained.",
+      "chunk_ids": []
+    },
+    "engagement": {
+      "score": 7,
+      "reason": "The thread offers a clear reason to continue reading and a specific takeaway, but it could benefit from a more engaging opening and a stronger conclusion that ties back to the initial question.",
+      "chunk_ids": []
+    },
+    "opening_effective": false,
+    "opening_feedback": "The opening post introduces the question but does not provide a compelling reason to continue reading. It could benefit from a more engaging hook.",
+    "closing_effective": false,
+    "closing_feedback": "The closing post provides a specific takeaway but does not effectively return to the initial question or provide a strong conclusion.",
+    "voice_effective": true,
+    "voice_feedback": "The voice is conversational and appropriate for the target audience.",
+    "suggested_revisions": [
+      "Add a more engaging opening that introduces the question and provides a reason to continue reading.",
+      "Refine the closing to return to the initial question and provide a stronger conclusion.",
+      "Consider adding clear headings or transitions between posts to improve organization.",
+      "Post 1: Retrieve evidence before retaining this claim; otherwise remove or qualify it.",
+      "Post 1: Retrieve evidence before retaining this claim; otherwise remove or qualify it.",
+      "Post 2: Retrieve evidence before retaining this claim; otherwise remove or qualify it.",
+      "Post 3: Retrieve evidence before retaining this claim; otherwise remove or qualify it.",
+      "Post 4: Retrieve evidence before retaining this claim; otherwise remove or qualify it.",
+      "Post 5: Retrieve evidence before retaining this claim; otherwise remove or qualify it.",
+      "Post 6: Retrieve evidence before retaining this claim; otherwise remove or qualify it.",
+      "Post 7: Retrieve evidence before retaining this claim; otherwise remove or qualify it."
+    ],
+    "critical_issues": [
+      "The thread does not explicitly state the primary endpoint or the main findings, which limits its relevance.",
+      "The study design and randomization process are not fully explained, which could confuse readers.",
+      "The limitations of the study are mentioned but not fully elaborated, which could lead to misunderstandings.",
+      "Post 1: This study aimed to compare proton pump inhibitors (PPIs) vs histamine-2 receptor blockers (H2RBs) for in-hospital mortality in ICU patients. Why does this matter? Let's dive in. â€” Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error.",
+      "Post 1: This study aimed to compare proton pump inhibitors (PPIs) vs histamine-2 receptor blockers (H2RBs) for in-hospital mortality in ICU patients. Why does this matter? Let's dive in. â€” Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error.",
+      "Post 2: The primary outcome was in-hospital all-cause mortality within 90 days of ICU admission. Secondary outcomes included upper GI bleeding, C. difficile infection, and mechanical ventilation duration. These were chosen because they are clinically important for ICU patients. â€” Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error.",
+      "Post 3: The study used a randomized controlled trial design, with data from registries and trial-specific sources. Primary analysis used generalized estimating equations, adjusting for randomization batch and order of treatment. â€” Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error.",
+      "Post 4: Key results: The primary outcome showed a non-significant increase in mortality risk with PPIs (RR 1.27, 95% CI 1.04-1.57) for patients who had cardiac surgery. For other patients, the risk was slightly lower (RR 1.05, 95% CI 1.00-1.10). â€” Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error.",
+      "Post 5: Secondary outcomes like upper GI bleeding and mechanical ventilation duration showed no significant differences between groups. However, the study had some limitations, like missing data handling and potential confounding factors. â€” Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error.",
+      "Post 6: Despite the non-significant results, the study provides valuable insights into the use of PPIs vs H2RBs in ICUs. The lack of significant heterogeneity in subgroups suggests these findings may be broadly applicable. â€” Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error.",
+      "Post 7: In conclusion, while this study did not find a clear benefit of PPIs over H2RBs for in-hospital mortality, it highlights the need for further research to confirm these findings and explore other potential outcomes. â€” Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+    ],
+    "evidence_limitations": "The thread lacks explicit evidence to support the primary findings and the main results. More detailed information on the study design and randomization process is needed.",
+    "needs_more_evidence": true,
+    "evidence_queries": [
+      "Find evidence for: This study aimed to compare proton pump inhibitors (PPIs) vs histamine-2 receptor blockers (H2RBs) for in-hospital mortality in ICU patients. Why does this matter? Let's dive in.",
+      "Find evidence for: This study aimed to compare proton pump inhibitors (PPIs) vs histamine-2 receptor blockers (H2RBs) for in-hospital mortality in ICU patients. Why does this matter? Let's dive in.",
+      "Find evidence for: The primary outcome was in-hospital all-cause mortality within 90 days of ICU admission. Secondary outcomes included upper GI bleeding, C. difficile infection, and mechanical ventilation duration. These were chosen because they are clinically important for ICU patients."
+    ],
+    "catastrophic_failure": false,
+    "catastrophic_reasons": [
+      "The thread does not explicitly state the primary endpoint or the main findings, which limits its relevance."
+    ],
+    "incomplete_posts": [
+      1,
+      7
+    ],
+    "factuality_audit": {
+      "posts": [
+        {
+          "post_number": 1,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "This study aimed to compare proton pump inhibitors (PPIs) vs histamine-2 receptor blockers (H2RBs) for in-hospital mortality in ICU patients. Why does this matter? Let's dive in.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            },
+            {
+              "claim": "This study aimed to compare proton pump inhibitors (PPIs) vs histamine-2 receptor blockers (H2RBs) for in-hospital mortality in ICU patients. Why does this matter? Let's dive in.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "paper_methodology",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 2,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "The primary outcome was in-hospital all-cause mortality within 90 days of ICU admission. Secondary outcomes included upper GI bleeding, C. difficile infection, and mechanical ventilation duration. These were chosen because they are clinically important for ICU patients.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 3,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "The study used a randomized controlled trial design, with data from registries and trial-specific sources. Primary analysis used generalized estimating equations, adjusting for randomization batch and order of treatment.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 4,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Key results: The primary outcome showed a non-significant increase in mortality risk with PPIs (RR 1.27, 95% CI 1.04-1.57) for patients who had cardiac surgery. For other patients, the risk was slightly lower (RR 1.05, 95% CI 1.00-1.10).",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 5,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Secondary outcomes like upper GI bleeding and mechanical ventilation duration showed no significant differences between groups. However, the study had some limitations, like missing data handling and potential confounding factors.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 6,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Despite the non-significant results, the study provides valuable insights into the use of PPIs vs H2RBs in ICUs. The lack of significant heterogeneity in subgroups suggests these findings may be broadly applicable.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 7,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "In conclusion, while this study did not find a clear benefit of PPIs over H2RBs for in-hospital mortality, it highlights the need for further research to confirm these findings and explore other potential outcomes.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        }
+      ],
+      "major_contradictions": 0,
+      "unsupported_claims": 8,
+      "verification_version": "manual-review-deferred-v1",
+      "verification_deferred": true
+    },
+    "factual_corrections": [
+      {
+        "post_number": 1,
+        "claim": "This study aimed to compare proton pump inhibitors (PPIs) vs histamine-2 receptor blockers (H2RBs) for in-hospital mortality in ICU patients. Why does this matter? Let's dive in.",
+        "verdict": "insufficient_evidence",
+        "severity": "minor",
+        "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error.",
+        "chunk_ids": [],
+        "sentence_ids": [],
+        "source_quotes": [],
+        "required_action": "Retrieve evidence before retaining this claim; otherwise remove or qualify it."
+      },
+      {
+        "post_number": 1,
+        "claim": "This study aimed to compare proton pump inhibitors (PPIs) vs histamine-2 receptor blockers (H2RBs) for in-hospital mortality in ICU patients. Why does this matter? Let's dive in.",
+        "verdict": "insufficient_evidence",
+        "severity": "minor",
+        "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error.",
+        "chunk_ids": [],
+        "sentence_ids": [],
+        "source_quotes": [],
+        "required_action": "Retrieve evidence before retaining this claim; otherwise remove or qualify it."
+      },
+      {
+        "post_number": 2,
+        "claim": "The primary outcome was in-hospital all-cause mortality within 90 days of ICU admission. Secondary outcomes included upper GI bleeding, C. difficile infection, and mechanical ventilation duration. These were chosen because they are clinically important for ICU patients.",
+        "verdict": "insufficient_evidence",
+        "severity": "minor",
+        "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error.",
+        "chunk_ids": [],
+        "sentence_ids": [],
+        "source_quotes": [],
+        "required_action": "Retrieve evidence before retaining this claim; otherwise remove or qualify it."
+      },
+      {
+        "post_number": 3,
+        "claim": "The study used a randomized controlled trial design, with data from registries and trial-specific sources. Primary analysis used generalized estimating equations, adjusting for randomization batch and order of treatment.",
+        "verdict": "insufficient_evidence",
+        "severity": "minor",
+        "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error.",
+        "chunk_ids": [],
+        "sentence_ids": [],
+        "source_quotes": [],
+        "required_action": "Retrieve evidence before retaining this claim; otherwise remove or qualify it."
+      },
+      {
+        "post_number": 4,
+        "claim": "Key results: The primary outcome showed a non-significant increase in mortality risk with PPIs (RR 1.27, 95% CI 1.04-1.57) for patients who had cardiac surgery. For other patients, the risk was slightly lower (RR 1.05, 95% CI 1.00-1.10).",
+        "verdict": "insufficient_evidence",
+        "severity": "minor",
+        "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error.",
+        "chunk_ids": [],
+        "sentence_ids": [],
+        "source_quotes": [],
+        "required_action": "Retrieve evidence before retaining this claim; otherwise remove or qualify it."
+      },
+      {
+        "post_number": 5,
+        "claim": "Secondary outcomes like upper GI bleeding and mechanical ventilation duration showed no significant differences between groups. However, the study had some limitations, like missing data handling and potential confounding factors.",
+        "verdict": "insufficient_evidence",
+        "severity": "minor",
+        "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error.",
+        "chunk_ids": [],
+        "sentence_ids": [],
+        "source_quotes": [],
+        "required_action": "Retrieve evidence before retaining this claim; otherwise remove or qualify it."
+      },
+      {
+        "post_number": 6,
+        "claim": "Despite the non-significant results, the study provides valuable insights into the use of PPIs vs H2RBs in ICUs. The lack of significant heterogeneity in subgroups suggests these findings may be broadly applicable.",
+        "verdict": "insufficient_evidence",
+        "severity": "minor",
+        "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error.",
+        "chunk_ids": [],
+        "sentence_ids": [],
+        "source_quotes": [],
+        "required_action": "Retrieve evidence before retaining this claim; otherwise remove or qualify it."
+      },
+      {
+        "post_number": 7,
+        "claim": "In conclusion, while this study did not find a clear benefit of PPIs over H2RBs for in-hospital mortality, it highlights the need for further research to confirm these findings and explore other potential outcomes.",
+        "verdict": "insufficient_evidence",
+        "severity": "minor",
+        "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error.",
+        "chunk_ids": [],
+        "sentence_ids": [],
+        "source_quotes": [],
+        "required_action": "Retrieve evidence before retaining this claim; otherwise remove or qualify it."
+      }
+    ],
+    "score_caps": [],
+    "uncapped_scores": {
+      "results_relevance": {
+        "score": 5,
+        "reason": "The thread covers the primary outcome and secondary outcomes, but it does not explicitly state the primary endpoint or the main findings. The lack of a clear primary result and the absence of a specific takeaway limit the relevance.",
+        "chunk_ids": [
+          "M49",
+          "M72"
+        ]
+      },
+      "paper_methodology": {
+        "score": 5,
+        "reason": "The thread accurately describes the study design, but it does not provide enough detail on the randomization process, the sample size, or the handling of missing data. The limitations are mentioned but not fully explained.",
+        "chunk_ids": [
+          "M52",
+          "M54"
+        ]
+      },
+      "thread_organization": {
+        "score": 7,
+        "reason": "The thread progresses logically from the question to the results and conclusions, but it could benefit from a more structured format, such as clear headings or transitions between posts.",
+        "chunk_ids": []
+      },
+      "clarity": {
+        "score": 8,
+        "reason": "The text is clear and precise, with complete sentences and well-defined terms. The use of abbreviations is appropriate and explained.",
+        "chunk_ids": []
+      },
+      "engagement": {
+        "score": 7,
+        "reason": "The thread offers a clear reason to continue reading and a specific takeaway, but it could benefit from a more engaging opening and a stronger conclusion that ties back to the initial question.",
+        "chunk_ids": []
+      }
+    },
+    "assessment_attempts": 1,
+    "validation_errors": [],
+    "average_score": 6.4,
+    "thread_sha256": "7c65ca43337c95dc94b2a338fb49f9db739ced5d085f92554170477901d40b7b",
+    "model": "axa-local",
+    "rubric_version": "7-independent-result-claims",
+    "supplied_retrieved_chunks": 5,
+    "supplied_main_chunks": 8,
+    "review_metadata": {
+      "status": "provisional",
+      "manual_review_required": true,
+      "verification_policy": "manual-review-one-pass-v1"
+    }
+  },
+  "critic_status": "scored"
+}

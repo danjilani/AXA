@@ -1,31 +1,25 @@
-# Paper-to-thread reference corpus
+# Submitted evaluation corpus
 
-Downloaded for the EE599 agentic RAG project on October 29, 2026 (America/Los_Angeles).
+The minimal corpus contains six main-paper texts, six human-reference threads,
+source manifests, and the fixed eight-post Codex baselines. This is enough for
+fresh-clone offline tests and new main-paper comparison runs.
 
-Each study has `paper/`, `supplementary/`, and `tweets/` subfolders, plus a source manifest.
+- `PEPTIC`, `VITAMINS`, `ADROMEDA-SHOCK-2`, `PREOXI`, `PREVENT`, `CHALLENGE`:
+  `paper/paper.txt`, `tweets/tweets.json`, original provenance in `sources.json`.
+- `codex_tweets/eight_post_threads/<case>/`: fixed thread state, numbered Markdown,
+  source/content hashes and authoring provenance. Codex contributes K=1 per paper.
+- Three older single-post Codex references are retained for the legacy
+  `AXA_eval.py` selected-post similarity tool, not the final comparison.
 
-| Study | Paper formats | Supplements saved | Archived posts | Thread images |
-|---|---|---|---|---|
-| [PEPTIC](PEPTIC/README.md) | PDF, HTML, text | 0 of 3 | 28 | 0 |
-| [VITAMINS](VITAMINS/README.md) | HTML, text | 4 of 4 | 25 | 14 |
-| [ANDROMEDA-SHOCK-2](ADROMEDA-SHOCK-2/README.md) | HTML, text | 4 of 4 | 10 | 6 |
+The historical ANDROMEDA directory spelling is `ADROMEDA-SHOCK-2`.
+Reference threads are kept out of the writer's retrieval corpus. PEPTIC is a
+previously used development case; inspected/debugged cases are not untouched holdouts.
+The human references include independent commentators, not exclusively trial authors.
+See the final report for paper DOIs and original X thread links.
 
-## Access limitations
-
-PEPTIC's three supplements could not be downloaded: PMC returned a download challenge, and JAMA access was blocked. Their titles and direct source links are recorded in `PEPTIC/supplementary/README.md` and `PEPTIC/sources.json`.
-
-The VITAMINS and ANDROMEDA-SHOCK-2 papers are saved as complete PMC HTML and extracted text; original paper PDFs were not available through the accessible download endpoints. HTML snapshots can reference remote styles and paper figures. The extracted text is available offline; it does not include OCR of figures. Tweet images are saved locally and embedded in `thread.md`.
-
-## Reference provenance
-
-- PEPTIC: Paul Young (@DogICUma), corresponding author.
-- VITAMINS: Jeremy Faust (@jeremyfaust), independent commentator, not a paper author.
-- ANDROMEDA-SHOCK-2: Ross Prager (@ross_prager), trial-author status not verified.
-
-Threads were archived from Thread Reader, with original X post URLs retained. These are not authenticated X API exports and do not include engagement metrics, full reply conversations, videos, or linked external articles. Archive closing mentions/unroll requests are retained and should be excluded from scientific content scoring. Images have not been transcribed.
-
-## Use in the project
-
-Index `paper/` and, if your experiment permits it, `supplementary/` for generation. Keep `tweets/` hidden from the generating agent and reserve it for evaluation. Do not index the entire `documents/` directory without filtering paths.
-
-Original copyrights remain with the publishers and post authors. The manifests record provenance, not a grant of redistribution or training rights.
+Raw PDFs, duplicate HTML, supplementary downloads and tweet media are excluded from
+this minimal submission. Original manifests/per-paper notes describe those original
+acquisitions and may list files not shipped here. Text extraction artifacts can
+remain in paper text. Use the browser to supply a PDF or supplements of your own;
+image-only PDFs require OCR. Do not silently substitute a different version when
+comparing against the supplied source hashes.

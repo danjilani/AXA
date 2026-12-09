@@ -1,0 +1,9 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.txt text eol=lf
+*.pdf binary
+# Preserve byte-for-byte historical evidence and supplied corpus files.
+submission/** -text -whitespace
+files/documents/** -text -whitespace

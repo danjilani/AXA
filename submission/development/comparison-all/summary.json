@@ -1,0 +1,1511 @@
+{
+  "plan_identity": "16cf2ade779fcc39894be114637709cf0251bc7bb1715c0be616d20587e59611",
+  "metric": "candidate five-score mean >= reference five-score mean; ties pass",
+  "attempts": [
+    {
+      "case": "vitamins",
+      "system": "axa_final",
+      "attempt": 1,
+      "generation_status": "error",
+      "candidate_average": null,
+      "reference_average": 6.8,
+      "status": "generation_failed",
+      "win": false,
+      "delta": null
+    },
+    {
+      "case": "vitamins",
+      "system": "axa_final",
+      "attempt": 2,
+      "generation_status": "error",
+      "candidate_average": null,
+      "reference_average": 6.8,
+      "status": "generation_failed",
+      "win": false,
+      "delta": null
+    },
+    {
+      "case": "vitamins",
+      "system": "axa_final",
+      "attempt": 3,
+      "generation_status": "error",
+      "candidate_average": null,
+      "reference_average": 6.8,
+      "status": "generation_failed",
+      "win": false,
+      "delta": null
+    },
+    {
+      "case": "vitamins",
+      "system": "v1",
+      "attempt": 1,
+      "generation_status": "generation_failed",
+      "candidate_average": null,
+      "reference_average": 6.8,
+      "status": "generation_failed",
+      "win": false,
+      "delta": null
+    },
+    {
+      "case": "vitamins",
+      "system": "v1",
+      "attempt": 2,
+      "generation_status": "generation_failed",
+      "candidate_average": null,
+      "reference_average": 6.8,
+      "status": "generation_failed",
+      "win": false,
+      "delta": null
+    },
+    {
+      "case": "vitamins",
+      "system": "v1",
+      "attempt": 3,
+      "generation_status": "finished",
+      "candidate_average": 7.2,
+      "reference_average": 6.8,
+      "status": "scored",
+      "win": true,
+      "delta": 0.4
+    },
+    {
+      "case": "vitamins",
+      "system": "codex_fullpaper",
+      "attempt": 1,
+      "generation_status": "generation_failed",
+      "candidate_average": null,
+      "reference_average": 6.8,
+      "status": "generation_failed",
+      "win": false,
+      "delta": null
+    },
+    {
+      "case": "vitamins",
+      "system": "codex_fullpaper",
+      "attempt": 2,
+      "generation_status": "generation_failed",
+      "candidate_average": null,
+      "reference_average": 6.8,
+      "status": "generation_failed",
+      "win": false,
+      "delta": null
+    },
+    {
+      "case": "vitamins",
+      "system": "codex_fullpaper",
+      "attempt": 3,
+      "generation_status": "generation_failed",
+      "candidate_average": null,
+      "reference_average": 6.8,
+      "status": "generation_failed",
+      "win": false,
+      "delta": null
+    },
+    {
+      "case": "vitamins",
+      "system": "axa_no_critic",
+      "attempt": 1,
+      "generation_status": "error",
+      "candidate_average": null,
+      "reference_average": 6.8,
+      "status": "generation_failed",
+      "win": false,
+      "delta": null
+    },
+    {
+      "case": "vitamins",
+      "system": "axa_no_critic",
+      "attempt": 2,
+      "generation_status": "error",
+      "candidate_average": null,
+      "reference_average": 6.8,
+      "status": "generation_failed",
+      "win": false,
+      "delta": null
+    },
+    {
+      "case": "vitamins",
+      "system": "axa_no_critic",
+      "attempt": 3,
+      "generation_status": "error",
+      "candidate_average": null,
+      "reference_average": 6.8,
+      "status": "generation_failed",
+      "win": false,
+      "delta": null
+    },
+    {
+      "case": "andromeda",
+      "system": "axa_final",
+      "attempt": 1,
+      "generation_status": "error",
+      "candidate_average": null,
+      "reference_average": 6.8,
+      "status": "generation_failed",
+      "win": false,
+      "delta": null
+    },
+    {
+      "case": "andromeda",
+      "system": "axa_final",
+      "attempt": 2,
+      "generation_status": "generation_failed",
+      "candidate_average": null,
+      "reference_average": 6.8,
+      "status": "generation_failed",
+      "win": false,
+      "delta": null
+    },
+    {
+      "case": "andromeda",
+      "system": "axa_final",
+      "attempt": 3,
+      "generation_status": "generation_failed",
+      "candidate_average": null,
+      "reference_average": 6.8,
+      "status": "generation_failed",
+      "win": false,
+      "delta": null
+    },
+    {
+      "case": "andromeda",
+      "system": "v1",
+      "attempt": 1,
+      "generation_status": "finished",
+      "candidate_average": 6.0,
+      "reference_average": 6.8,
+      "status": "scored",
+      "win": false,
+      "delta": -0.8
+    },
+    {
+      "case": "andromeda",
+      "system": "v1",
+      "attempt": 2,
+      "generation_status": "finished",
+      "candidate_average": 6.8,
+      "reference_average": 6.8,
+      "status": "scored",
+      "win": true,
+      "delta": 0.0
+    },
+    {
+      "case": "andromeda",
+      "system": "v1",
+      "attempt": 3,
+      "generation_status": "generation_failed",
+      "candidate_average": null,
+      "reference_average": 6.8,
+      "status": "generation_failed",
+      "win": false,
+      "delta": null
+    },
+    {
+      "case": "andromeda",
+      "system": "codex_fullpaper",
+      "attempt": 1,
+      "generation_status": "generation_failed",
+      "candidate_average": null,
+      "reference_average": 6.8,
+      "status": "generation_failed",
+      "win": false,
+      "delta": null
+    },
+    {
+      "case": "andromeda",
+      "system": "codex_fullpaper",
+      "attempt": 2,
+      "generation_status": "generation_failed",
+      "candidate_average": null,
+      "reference_average": 6.8,
+      "status": "generation_failed",
+      "win": false,
+      "delta": null
+    },
+    {
+      "case": "andromeda",
+      "system": "codex_fullpaper",
+      "attempt": 3,
+      "generation_status": "generation_failed",
+      "candidate_average": null,
+      "reference_average": 6.8,
+      "status": "generation_failed",
+      "win": false,
+      "delta": null
+    },
+    {
+      "case": "andromeda",
+      "system": "axa_no_critic",
+      "attempt": 1,
+      "generation_status": "finished",
+      "candidate_average": 7.8,
+      "reference_average": 6.8,
+      "status": "scored",
+      "win": true,
+      "delta": 1.0
+    },
+    {
+      "case": "andromeda",
+      "system": "axa_no_critic",
+      "attempt": 2,
+      "generation_status": "finished",
+      "candidate_average": 6.8,
+      "reference_average": 6.8,
+      "status": "scored",
+      "win": true,
+      "delta": 0.0
+    },
+    {
+      "case": "andromeda",
+      "system": "axa_no_critic",
+      "attempt": 3,
+      "generation_status": "finished",
+      "candidate_average": 7.8,
+      "reference_average": 6.8,
+      "status": "scored",
+      "win": true,
+      "delta": 1.0
+    },
+    {
+      "case": "preoxi",
+      "system": "axa_final",
+      "attempt": 1,
+      "generation_status": "finished",
+      "candidate_average": 7.8,
+      "reference_average": 7.2,
+      "status": "scored",
+      "win": true,
+      "delta": 0.6
+    },
+    {
+      "case": "preoxi",
+      "system": "axa_final",
+      "attempt": 2,
+      "generation_status": "generation_failed",
+      "candidate_average": null,
+      "reference_average": 7.2,
+      "status": "generation_failed",
+      "win": false,
+      "delta": null
+    },
+    {
+      "case": "preoxi",
+      "system": "axa_final",
+      "attempt": 3,
+      "generation_status": "finished",
+      "candidate_average": 7.2,
+      "reference_average": 7.2,
+      "status": "scored",
+      "win": true,
+      "delta": 0.0
+    },
+    {
+      "case": "preoxi",
+      "system": "v1",
+      "attempt": 1,
+      "generation_status": "generation_failed",
+      "candidate_average": null,
+      "reference_average": 7.2,
+      "status": "generation_failed",
+      "win": false,
+      "delta": null
+    },
+    {
+      "case": "preoxi",
+      "system": "v1",
+      "attempt": 2,
+      "generation_status": "generation_failed",
+      "candidate_average": null,
+      "reference_average": 7.2,
+      "status": "generation_failed",
+      "win": false,
+      "delta": null
+    },
+    {
+      "case": "preoxi",
+      "system": "v1",
+      "attempt": 3,
+      "generation_status": "generation_failed",
+      "candidate_average": null,
+      "reference_average": 7.2,
+      "status": "generation_failed",
+      "win": false,
+      "delta": null
+    },
+    {
+      "case": "preoxi",
+      "system": "codex_fullpaper",
+      "attempt": 1,
+      "generation_status": "generation_failed",
+      "candidate_average": null,
+      "reference_average": 7.2,
+      "status": "generation_failed",
+      "win": false,
+      "delta": null
+    },
+    {
+      "case": "preoxi",
+      "system": "codex_fullpaper",
+      "attempt": 2,
+      "generation_status": "generation_failed",
+      "candidate_average": null,
+      "reference_average": 7.2,
+      "status": "generation_failed",
+      "win": false,
+      "delta": null
+    },
+    {
+      "case": "preoxi",
+      "system": "codex_fullpaper",
+      "attempt": 3,
+      "generation_status": "generation_failed",
+      "candidate_average": null,
+      "reference_average": 7.2,
+      "status": "generation_failed",
+      "win": false,
+      "delta": null
+    },
+    {
+      "case": "preoxi",
+      "system": "axa_no_critic",
+      "attempt": 1,
+      "generation_status": "finished",
+      "candidate_average": 7.6,
+      "reference_average": 7.2,
+      "status": "scored",
+      "win": true,
+      "delta": 0.4
+    },
+    {
+      "case": "preoxi",
+      "system": "axa_no_critic",
+      "attempt": 2,
+      "generation_status": "finished",
+      "candidate_average": 7.8,
+      "reference_average": 7.2,
+      "status": "scored",
+      "win": true,
+      "delta": 0.6
+    },
+    {
+      "case": "preoxi",
+      "system": "axa_no_critic",
+      "attempt": 3,
+      "generation_status": "finished",
+      "candidate_average": 7.2,
+      "reference_average": 7.2,
+      "status": "scored",
+      "win": true,
+      "delta": 0.0
+    },
+    {
+      "case": "prevent",
+      "system": "axa_final",
+      "attempt": 1,
+      "generation_status": "finished",
+      "candidate_average": 7.8,
+      "reference_average": 6.8,
+      "status": "scored",
+      "win": true,
+      "delta": 1.0
+    },
+    {
+      "case": "prevent",
+      "system": "axa_final",
+      "attempt": 2,
+      "generation_status": "generation_failed",
+      "candidate_average": null,
+      "reference_average": 6.8,
+      "status": "generation_failed",
+      "win": false,
+      "delta": null
+    },
+    {
+      "case": "prevent",
+      "system": "axa_final",
+      "attempt": 3,
+      "generation_status": "generation_failed",
+      "candidate_average": null,
+      "reference_average": 6.8,
+      "status": "generation_failed",
+      "win": false,
+      "delta": null
+    },
+    {
+      "case": "prevent",
+      "system": "v1",
+      "attempt": 1,
+      "generation_status": "finished",
+      "candidate_average": 7.8,
+      "reference_average": 6.8,
+      "status": "scored",
+      "win": true,
+      "delta": 1.0
+    },
+    {
+      "case": "prevent",
+      "system": "v1",
+      "attempt": 2,
+      "generation_status": "generation_failed",
+      "candidate_average": null,
+      "reference_average": 6.8,
+      "status": "generation_failed",
+      "win": false,
+      "delta": null
+    },
+    {
+      "case": "prevent",
+      "system": "v1",
+      "attempt": 3,
+      "generation_status": "finished",
+      "candidate_average": 7.8,
+      "reference_average": 6.8,
+      "status": "scored",
+      "win": true,
+      "delta": 1.0
+    },
+    {
+      "case": "prevent",
+      "system": "codex_fullpaper",
+      "attempt": 1,
+      "generation_status": "generation_failed",
+      "candidate_average": null,
+      "reference_average": 6.8,
+      "status": "generation_failed",
+      "win": false,
+      "delta": null
+    },
+    {
+      "case": "prevent",
+      "system": "codex_fullpaper",
+      "attempt": 2,
+      "generation_status": "generation_failed",
+      "candidate_average": null,
+      "reference_average": 6.8,
+      "status": "generation_failed",
+      "win": false,
+      "delta": null
+    },
+    {
+      "case": "prevent",
+      "system": "codex_fullpaper",
+      "attempt": 3,
+      "generation_status": "generation_failed",
+      "candidate_average": null,
+      "reference_average": 6.8,
+      "status": "generation_failed",
+      "win": false,
+      "delta": null
+    },
+    {
+      "case": "prevent",
+      "system": "axa_no_critic",
+      "attempt": 1,
+      "generation_status": "finished",
+      "candidate_average": 7.8,
+      "reference_average": 6.8,
+      "status": "scored",
+      "win": true,
+      "delta": 1.0
+    },
+    {
+      "case": "prevent",
+      "system": "axa_no_critic",
+      "attempt": 2,
+      "generation_status": "finished",
+      "candidate_average": 7.8,
+      "reference_average": 6.8,
+      "status": "scored",
+      "win": true,
+      "delta": 1.0
+    },
+    {
+      "case": "prevent",
+      "system": "axa_no_critic",
+      "attempt": 3,
+      "generation_status": "finished",
+      "candidate_average": 7.8,
+      "reference_average": 6.8,
+      "status": "scored",
+      "win": true,
+      "delta": 1.0
+    },
+    {
+      "case": "challenge",
+      "system": "axa_final",
+      "attempt": 1,
+      "generation_status": "generation_failed",
+      "candidate_average": null,
+      "reference_average": 7.8,
+      "status": "generation_failed",
+      "win": false,
+      "delta": null
+    },
+    {
+      "case": "challenge",
+      "system": "axa_final",
+      "attempt": 2,
+      "generation_status": "generation_failed",
+      "candidate_average": null,
+      "reference_average": 7.8,
+      "status": "generation_failed",
+      "win": false,
+      "delta": null
+    },
+    {
+      "case": "challenge",
+      "system": "axa_final",
+      "attempt": 3,
+      "generation_status": "finished",
+      "candidate_average": 7.8,
+      "reference_average": 7.8,
+      "status": "scored",
+      "win": true,
+      "delta": 0.0
+    },
+    {
+      "case": "challenge",
+      "system": "v1",
+      "attempt": 1,
+      "generation_status": "generation_failed",
+      "candidate_average": null,
+      "reference_average": 7.8,
+      "status": "generation_failed",
+      "win": false,
+      "delta": null
+    },
+    {
+      "case": "challenge",
+      "system": "v1",
+      "attempt": 2,
+      "generation_status": "generation_failed",
+      "candidate_average": null,
+      "reference_average": 7.8,
+      "status": "generation_failed",
+      "win": false,
+      "delta": null
+    },
+    {
+      "case": "challenge",
+      "system": "v1",
+      "attempt": 3,
+      "generation_status": "generation_failed",
+      "candidate_average": null,
+      "reference_average": 7.8,
+      "status": "generation_failed",
+      "win": false,
+      "delta": null
+    },
+    {
+      "case": "challenge",
+      "system": "codex_fullpaper",
+      "attempt": 1,
+      "generation_status": "generation_failed",
+      "candidate_average": null,
+      "reference_average": 7.8,
+      "status": "generation_failed",
+      "win": false,
+      "delta": null
+    },
+    {
+      "case": "challenge",
+      "system": "codex_fullpaper",
+      "attempt": 2,
+      "generation_status": "generation_failed",
+      "candidate_average": null,
+      "reference_average": 7.8,
+      "status": "generation_failed",
+      "win": false,
+      "delta": null
+    },
+    {
+      "case": "challenge",
+      "system": "codex_fullpaper",
+      "attempt": 3,
+      "generation_status": "generation_failed",
+      "candidate_average": null,
+      "reference_average": 7.8,
+      "status": "generation_failed",
+      "win": false,
+      "delta": null
+    },
+    {
+      "case": "challenge",
+      "system": "axa_no_critic",
+      "attempt": 1,
+      "generation_status": "finished",
+      "candidate_average": 7.8,
+      "reference_average": 7.8,
+      "status": "scored",
+      "win": true,
+      "delta": 0.0
+    },
+    {
+      "case": "challenge",
+      "system": "axa_no_critic",
+      "attempt": 2,
+      "generation_status": "finished",
+      "candidate_average": 7.8,
+      "reference_average": 7.8,
+      "status": "scored",
+      "win": true,
+      "delta": 0.0
+    },
+    {
+      "case": "challenge",
+      "system": "axa_no_critic",
+      "attempt": 3,
+      "generation_status": "finished",
+      "candidate_average": 7.8,
+      "reference_average": 7.8,
+      "status": "scored",
+      "win": true,
+      "delta": 0.0
+    }
+  ],
+  "reference": {
+    "average_score": 7.08,
+    "criterion_averages": {
+      "results_relevance": 7.4,
+      "paper_methodology": 6.4,
+      "thread_organization": 8.2,
+      "clarity": 7.2,
+      "engagement": 6.2
+    },
+    "scored_threads": 5,
+    "scored_cases": 5,
+    "total_cases": 5,
+    "case_scores": {
+      "vitamins": {
+        "scored_threads": 1,
+        "criterion_averages": {
+          "results_relevance": 7.0,
+          "paper_methodology": 6.0,
+          "thread_organization": 8.0,
+          "clarity": 7.0,
+          "engagement": 6.0
+        },
+        "average_score": 6.8
+      },
+      "andromeda": {
+        "scored_threads": 1,
+        "criterion_averages": {
+          "results_relevance": 7.0,
+          "paper_methodology": 6.0,
+          "thread_organization": 8.0,
+          "clarity": 7.0,
+          "engagement": 6.0
+        },
+        "average_score": 6.8
+      },
+      "preoxi": {
+        "scored_threads": 1,
+        "criterion_averages": {
+          "results_relevance": 8.0,
+          "paper_methodology": 7.0,
+          "thread_organization": 8.0,
+          "clarity": 7.0,
+          "engagement": 6.0
+        },
+        "average_score": 7.2
+      },
+      "prevent": {
+        "scored_threads": 1,
+        "criterion_averages": {
+          "results_relevance": 7.0,
+          "paper_methodology": 6.0,
+          "thread_organization": 8.0,
+          "clarity": 7.0,
+          "engagement": 6.0
+        },
+        "average_score": 6.8
+      },
+      "challenge": {
+        "scored_threads": 1,
+        "criterion_averages": {
+          "results_relevance": 8.0,
+          "paper_methodology": 7.0,
+          "thread_organization": 9.0,
+          "clarity": 8.0,
+          "engagement": 7.0
+        },
+        "average_score": 7.8
+      }
+    },
+    "weighting": "mean of scored attempts within paper, then equal weight per scored paper"
+  },
+  "systems": {
+    "axa_final": {
+      "cases": {
+        "vitamins": {
+          "k": 3,
+          "attempts_present": 3,
+          "wins": 0,
+          "eligible": true,
+          "pass@3": false,
+          "pass^3": false
+        },
+        "andromeda": {
+          "k": 3,
+          "attempts_present": 3,
+          "wins": 0,
+          "eligible": true,
+          "pass@3": false,
+          "pass^3": false
+        },
+        "preoxi": {
+          "k": 3,
+          "attempts_present": 3,
+          "wins": 2,
+          "eligible": true,
+          "pass@3": true,
+          "pass^3": false
+        },
+        "prevent": {
+          "k": 3,
+          "attempts_present": 3,
+          "wins": 1,
+          "eligible": true,
+          "pass@3": true,
+          "pass^3": false
+        },
+        "challenge": {
+          "k": 3,
+          "attempts_present": 3,
+          "wins": 1,
+          "eligible": true,
+          "pass@3": true,
+          "pass^3": false
+        }
+      },
+      "eligible_cases": 5,
+      "metric_k": 3,
+      "total_cases": 5,
+      "average_score": 7.7,
+      "criterion_averages": {
+        "results_relevance": 8.0,
+        "paper_methodology": 7.0,
+        "thread_organization": 8.0,
+        "clarity": 8.666666666666666,
+        "engagement": 6.833333333333333
+      },
+      "scored_threads": 4,
+      "scored_cases": 3,
+      "case_scores": {
+        "vitamins": {
+          "scored_threads": 0,
+          "criterion_averages": {
+            "results_relevance": null,
+            "paper_methodology": null,
+            "thread_organization": null,
+            "clarity": null,
+            "engagement": null
+          },
+          "average_score": null
+        },
+        "andromeda": {
+          "scored_threads": 0,
+          "criterion_averages": {
+            "results_relevance": null,
+            "paper_methodology": null,
+            "thread_organization": null,
+            "clarity": null,
+            "engagement": null
+          },
+          "average_score": null
+        },
+        "preoxi": {
+          "scored_threads": 2,
+          "criterion_averages": {
+            "results_relevance": 8.0,
+            "paper_methodology": 7.0,
+            "thread_organization": 8.0,
+            "clarity": 8.0,
+            "engagement": 6.5
+          },
+          "average_score": 7.5
+        },
+        "prevent": {
+          "scored_threads": 1,
+          "criterion_averages": {
+            "results_relevance": 8.0,
+            "paper_methodology": 7.0,
+            "thread_organization": 8.0,
+            "clarity": 9.0,
+            "engagement": 7.0
+          },
+          "average_score": 7.8
+        },
+        "challenge": {
+          "scored_threads": 1,
+          "criterion_averages": {
+            "results_relevance": 8.0,
+            "paper_methodology": 7.0,
+            "thread_organization": 8.0,
+            "clarity": 9.0,
+            "engagement": 7.0
+          },
+          "average_score": 7.8
+        }
+      },
+      "weighting": "mean of scored attempts within paper, then equal weight per scored paper",
+      "available_drafts": {
+        "average_score": 7.7,
+        "criterion_averages": {
+          "results_relevance": 8.0,
+          "paper_methodology": 7.0,
+          "thread_organization": 8.0,
+          "clarity": 8.666666666666666,
+          "engagement": 6.833333333333333
+        },
+        "scored_threads": 4,
+        "scored_cases": 3,
+        "total_cases": 5,
+        "case_scores": {
+          "vitamins": {
+            "scored_threads": 0,
+            "criterion_averages": {
+              "results_relevance": null,
+              "paper_methodology": null,
+              "thread_organization": null,
+              "clarity": null,
+              "engagement": null
+            },
+            "average_score": null
+          },
+          "andromeda": {
+            "scored_threads": 0,
+            "criterion_averages": {
+              "results_relevance": null,
+              "paper_methodology": null,
+              "thread_organization": null,
+              "clarity": null,
+              "engagement": null
+            },
+            "average_score": null
+          },
+          "preoxi": {
+            "scored_threads": 2,
+            "criterion_averages": {
+              "results_relevance": 8.0,
+              "paper_methodology": 7.0,
+              "thread_organization": 8.0,
+              "clarity": 8.0,
+              "engagement": 6.5
+            },
+            "average_score": 7.5
+          },
+          "prevent": {
+            "scored_threads": 1,
+            "criterion_averages": {
+              "results_relevance": 8.0,
+              "paper_methodology": 7.0,
+              "thread_organization": 8.0,
+              "clarity": 9.0,
+              "engagement": 7.0
+            },
+            "average_score": 7.8
+          },
+          "challenge": {
+            "scored_threads": 1,
+            "criterion_averages": {
+              "results_relevance": 8.0,
+              "paper_methodology": 7.0,
+              "thread_organization": 8.0,
+              "clarity": 9.0,
+              "engagement": 7.0
+            },
+            "average_score": 7.8
+          }
+        },
+        "weighting": "mean of scored attempts within paper, then equal weight per scored paper"
+      },
+      "wins": 4,
+      "adjudicated_attempts": 15,
+      "total_attempts": 15,
+      "win_rate": 0.26666666666666666,
+      "pass@3": 0.6,
+      "pass^3": 0.0,
+      "warning": null
+    },
+    "v1": {
+      "cases": {
+        "vitamins": {
+          "k": 3,
+          "attempts_present": 3,
+          "wins": 1,
+          "eligible": true,
+          "pass@3": true,
+          "pass^3": false
+        },
+        "andromeda": {
+          "k": 3,
+          "attempts_present": 3,
+          "wins": 1,
+          "eligible": true,
+          "pass@3": true,
+          "pass^3": false
+        },
+        "preoxi": {
+          "k": 3,
+          "attempts_present": 3,
+          "wins": 0,
+          "eligible": true,
+          "pass@3": false,
+          "pass^3": false
+        },
+        "prevent": {
+          "k": 3,
+          "attempts_present": 3,
+          "wins": 2,
+          "eligible": true,
+          "pass@3": true,
+          "pass^3": false
+        },
+        "challenge": {
+          "k": 3,
+          "attempts_present": 3,
+          "wins": 0,
+          "eligible": true,
+          "pass@3": false,
+          "pass^3": false
+        }
+      },
+      "eligible_cases": 5,
+      "metric_k": 3,
+      "total_cases": 5,
+      "average_score": 7.133333333333333,
+      "criterion_averages": {
+        "results_relevance": 7.666666666666667,
+        "paper_methodology": 6.666666666666667,
+        "thread_organization": 7.333333333333333,
+        "clarity": 7.833333333333333,
+        "engagement": 6.166666666666667
+      },
+      "scored_threads": 5,
+      "scored_cases": 3,
+      "case_scores": {
+        "vitamins": {
+          "scored_threads": 1,
+          "criterion_averages": {
+            "results_relevance": 8.0,
+            "paper_methodology": 7.0,
+            "thread_organization": 7.0,
+            "clarity": 8.0,
+            "engagement": 6.0
+          },
+          "average_score": 7.2
+        },
+        "andromeda": {
+          "scored_threads": 2,
+          "criterion_averages": {
+            "results_relevance": 7.0,
+            "paper_methodology": 6.0,
+            "thread_organization": 7.0,
+            "clarity": 6.5,
+            "engagement": 5.5
+          },
+          "average_score": 6.4
+        },
+        "preoxi": {
+          "scored_threads": 0,
+          "criterion_averages": {
+            "results_relevance": null,
+            "paper_methodology": null,
+            "thread_organization": null,
+            "clarity": null,
+            "engagement": null
+          },
+          "average_score": null
+        },
+        "prevent": {
+          "scored_threads": 2,
+          "criterion_averages": {
+            "results_relevance": 8.0,
+            "paper_methodology": 7.0,
+            "thread_organization": 8.0,
+            "clarity": 9.0,
+            "engagement": 7.0
+          },
+          "average_score": 7.8
+        },
+        "challenge": {
+          "scored_threads": 0,
+          "criterion_averages": {
+            "results_relevance": null,
+            "paper_methodology": null,
+            "thread_organization": null,
+            "clarity": null,
+            "engagement": null
+          },
+          "average_score": null
+        }
+      },
+      "weighting": "mean of scored attempts within paper, then equal weight per scored paper",
+      "available_drafts": {
+        "average_score": 7.133333333333333,
+        "criterion_averages": {
+          "results_relevance": 7.666666666666667,
+          "paper_methodology": 6.666666666666667,
+          "thread_organization": 7.333333333333333,
+          "clarity": 7.833333333333333,
+          "engagement": 6.166666666666667
+        },
+        "scored_threads": 5,
+        "scored_cases": 3,
+        "total_cases": 5,
+        "case_scores": {
+          "vitamins": {
+            "scored_threads": 1,
+            "criterion_averages": {
+              "results_relevance": 8.0,
+              "paper_methodology": 7.0,
+              "thread_organization": 7.0,
+              "clarity": 8.0,
+              "engagement": 6.0
+            },
+            "average_score": 7.2
+          },
+          "andromeda": {
+            "scored_threads": 2,
+            "criterion_averages": {
+              "results_relevance": 7.0,
+              "paper_methodology": 6.0,
+              "thread_organization": 7.0,
+              "clarity": 6.5,
+              "engagement": 5.5
+            },
+            "average_score": 6.4
+          },
+          "preoxi": {
+            "scored_threads": 0,
+            "criterion_averages": {
+              "results_relevance": null,
+              "paper_methodology": null,
+              "thread_organization": null,
+              "clarity": null,
+              "engagement": null
+            },
+            "average_score": null
+          },
+          "prevent": {
+            "scored_threads": 2,
+            "criterion_averages": {
+              "results_relevance": 8.0,
+              "paper_methodology": 7.0,
+              "thread_organization": 8.0,
+              "clarity": 9.0,
+              "engagement": 7.0
+            },
+            "average_score": 7.8
+          },
+          "challenge": {
+            "scored_threads": 0,
+            "criterion_averages": {
+              "results_relevance": null,
+              "paper_methodology": null,
+              "thread_organization": null,
+              "clarity": null,
+              "engagement": null
+            },
+            "average_score": null
+          }
+        },
+        "weighting": "mean of scored attempts within paper, then equal weight per scored paper"
+      },
+      "wins": 4,
+      "adjudicated_attempts": 15,
+      "total_attempts": 15,
+      "win_rate": 0.26666666666666666,
+      "pass@3": 0.6,
+      "pass^3": 0.0,
+      "warning": null
+    },
+    "codex_fullpaper": {
+      "cases": {
+        "vitamins": {
+          "k": 3,
+          "attempts_present": 3,
+          "wins": 0,
+          "eligible": true,
+          "pass@3": false,
+          "pass^3": false
+        },
+        "andromeda": {
+          "k": 3,
+          "attempts_present": 3,
+          "wins": 0,
+          "eligible": true,
+          "pass@3": false,
+          "pass^3": false
+        },
+        "preoxi": {
+          "k": 3,
+          "attempts_present": 3,
+          "wins": 0,
+          "eligible": true,
+          "pass@3": false,
+          "pass^3": false
+        },
+        "prevent": {
+          "k": 3,
+          "attempts_present": 3,
+          "wins": 0,
+          "eligible": true,
+          "pass@3": false,
+          "pass^3": false
+        },
+        "challenge": {
+          "k": 3,
+          "attempts_present": 3,
+          "wins": 0,
+          "eligible": true,
+          "pass@3": false,
+          "pass^3": false
+        }
+      },
+      "eligible_cases": 5,
+      "metric_k": 3,
+      "total_cases": 5,
+      "average_score": null,
+      "criterion_averages": {
+        "results_relevance": null,
+        "paper_methodology": null,
+        "thread_organization": null,
+        "clarity": null,
+        "engagement": null
+      },
+      "scored_threads": 0,
+      "scored_cases": 0,
+      "case_scores": {
+        "vitamins": {
+          "scored_threads": 0,
+          "criterion_averages": {
+            "results_relevance": null,
+            "paper_methodology": null,
+            "thread_organization": null,
+            "clarity": null,
+            "engagement": null
+          },
+          "average_score": null
+        },
+        "andromeda": {
+          "scored_threads": 0,
+          "criterion_averages": {
+            "results_relevance": null,
+            "paper_methodology": null,
+            "thread_organization": null,
+            "clarity": null,
+            "engagement": null
+          },
+          "average_score": null
+        },
+        "preoxi": {
+          "scored_threads": 0,
+          "criterion_averages": {
+            "results_relevance": null,
+            "paper_methodology": null,
+            "thread_organization": null,
+            "clarity": null,
+            "engagement": null
+          },
+          "average_score": null
+        },
+        "prevent": {
+          "scored_threads": 0,
+          "criterion_averages": {
+            "results_relevance": null,
+            "paper_methodology": null,
+            "thread_organization": null,
+            "clarity": null,
+            "engagement": null
+          },
+          "average_score": null
+        },
+        "challenge": {
+          "scored_threads": 0,
+          "criterion_averages": {
+            "results_relevance": null,
+            "paper_methodology": null,
+            "thread_organization": null,
+            "clarity": null,
+            "engagement": null
+          },
+          "average_score": null
+        }
+      },
+      "weighting": "mean of scored attempts within paper, then equal weight per scored paper",
+      "available_drafts": {
+        "average_score": null,
+        "criterion_averages": {
+          "results_relevance": null,
+          "paper_methodology": null,
+          "thread_organization": null,
+          "clarity": null,
+          "engagement": null
+        },
+        "scored_threads": 0,
+        "scored_cases": 0,
+        "total_cases": 5,
+        "case_scores": {
+          "vitamins": {
+            "scored_threads": 0,
+            "criterion_averages": {
+              "results_relevance": null,
+              "paper_methodology": null,
+              "thread_organization": null,
+              "clarity": null,
+              "engagement": null
+            },
+            "average_score": null
+          },
+          "andromeda": {
+            "scored_threads": 0,
+            "criterion_averages": {
+              "results_relevance": null,
+              "paper_methodology": null,
+              "thread_organization": null,
+              "clarity": null,
+              "engagement": null
+            },
+            "average_score": null
+          },
+          "preoxi": {
+            "scored_threads": 0,
+            "criterion_averages": {
+              "results_relevance": null,
+              "paper_methodology": null,
+              "thread_organization": null,
+              "clarity": null,
+              "engagement": null
+            },
+            "average_score": null
+          },
+          "prevent": {
+            "scored_threads": 0,
+            "criterion_averages": {
+              "results_relevance": null,
+              "paper_methodology": null,
+              "thread_organization": null,
+              "clarity": null,
+              "engagement": null
+            },
+            "average_score": null
+          },
+          "challenge": {
+            "scored_threads": 0,
+            "criterion_averages": {
+              "results_relevance": null,
+              "paper_methodology": null,
+              "thread_organization": null,
+              "clarity": null,
+              "engagement": null
+            },
+            "average_score": null
+          }
+        },
+        "weighting": "mean of scored attempts within paper, then equal weight per scored paper"
+      },
+      "wins": 0,
+      "adjudicated_attempts": 15,
+      "total_attempts": 15,
+      "win_rate": 0.0,
+      "pass@3": 0.0,
+      "pass^3": 0.0,
+      "warning": null
+    },
+    "axa_no_critic": {
+      "cases": {
+        "vitamins": {
+          "k": 3,
+          "attempts_present": 3,
+          "wins": 0,
+          "eligible": true,
+          "pass@3": false,
+          "pass^3": false
+        },
+        "andromeda": {
+          "k": 3,
+          "attempts_present": 3,
+          "wins": 3,
+          "eligible": true,
+          "pass@3": true,
+          "pass^3": true
+        },
+        "preoxi": {
+          "k": 3,
+          "attempts_present": 3,
+          "wins": 3,
+          "eligible": true,
+          "pass@3": true,
+          "pass^3": true
+        },
+        "prevent": {
+          "k": 3,
+          "attempts_present": 3,
+          "wins": 3,
+          "eligible": true,
+          "pass@3": true,
+          "pass^3": true
+        },
+        "challenge": {
+          "k": 3,
+          "attempts_present": 3,
+          "wins": 3,
+          "eligible": true,
+          "pass@3": true,
+          "pass^3": true
+        }
+      },
+      "eligible_cases": 5,
+      "metric_k": 3,
+      "total_cases": 5,
+      "average_score": 7.65,
+      "criterion_averages": {
+        "results_relevance": 7.916666666666667,
+        "paper_methodology": 6.916666666666667,
+        "thread_organization": 8.583333333333332,
+        "clarity": 8.0,
+        "engagement": 6.833333333333334
+      },
+      "scored_threads": 12,
+      "scored_cases": 4,
+      "case_scores": {
+        "vitamins": {
+          "scored_threads": 0,
+          "criterion_averages": {
+            "results_relevance": null,
+            "paper_methodology": null,
+            "thread_organization": null,
+            "clarity": null,
+            "engagement": null
+          },
+          "average_score": null
+        },
+        "andromeda": {
+          "scored_threads": 3,
+          "criterion_averages": {
+            "results_relevance": 7.666666666666667,
+            "paper_methodology": 6.666666666666667,
+            "thread_organization": 8.666666666666666,
+            "clarity": 7.666666666666667,
+            "engagement": 6.666666666666667
+          },
+          "average_score": 7.466666666666666
+        },
+        "preoxi": {
+          "scored_threads": 3,
+          "criterion_averages": {
+            "results_relevance": 8.0,
+            "paper_methodology": 7.0,
+            "thread_organization": 8.0,
+            "clarity": 8.0,
+            "engagement": 6.666666666666667
+          },
+          "average_score": 7.533333333333334
+        },
+        "prevent": {
+          "scored_threads": 3,
+          "criterion_averages": {
+            "results_relevance": 8.0,
+            "paper_methodology": 7.0,
+            "thread_organization": 9.0,
+            "clarity": 8.0,
+            "engagement": 7.0
+          },
+          "average_score": 7.8
+        },
+        "challenge": {
+          "scored_threads": 3,
+          "criterion_averages": {
+            "results_relevance": 8.0,
+            "paper_methodology": 7.0,
+            "thread_organization": 8.666666666666666,
+            "clarity": 8.333333333333334,
+            "engagement": 7.0
+          },
+          "average_score": 7.8
+        }
+      },
+      "weighting": "mean of scored attempts within paper, then equal weight per scored paper",
+      "available_drafts": {
+        "average_score": 7.65,
+        "criterion_averages": {
+          "results_relevance": 7.916666666666667,
+          "paper_methodology": 6.916666666666667,
+          "thread_organization": 8.583333333333332,
+          "clarity": 8.0,
+          "engagement": 6.833333333333334
+        },
+        "scored_threads": 12,
+        "scored_cases": 4,
+        "total_cases": 5,
+        "case_scores": {
+          "vitamins": {
+            "scored_threads": 0,
+            "criterion_averages": {
+              "results_relevance": null,
+              "paper_methodology": null,
+              "thread_organization": null,
+              "clarity": null,
+              "engagement": null
+            },
+            "average_score": null
+          },
+          "andromeda": {
+            "scored_threads": 3,
+            "criterion_averages": {
+              "results_relevance": 7.666666666666667,
+              "paper_methodology": 6.666666666666667,
+              "thread_organization": 8.666666666666666,
+              "clarity": 7.666666666666667,
+              "engagement": 6.666666666666667
+            },
+            "average_score": 7.466666666666666
+          },
+          "preoxi": {
+            "scored_threads": 3,
+            "criterion_averages": {
+              "results_relevance": 8.0,
+              "paper_methodology": 7.0,
+              "thread_organization": 8.0,
+              "clarity": 8.0,
+              "engagement": 6.666666666666667
+            },
+            "average_score": 7.533333333333334
+          },
+          "prevent": {
+            "scored_threads": 3,
+            "criterion_averages": {
+              "results_relevance": 8.0,
+              "paper_methodology": 7.0,
+              "thread_organization": 9.0,
+              "clarity": 8.0,
+              "engagement": 7.0
+            },
+            "average_score": 7.8
+          },
+          "challenge": {
+            "scored_threads": 3,
+            "criterion_averages": {
+              "results_relevance": 8.0,
+              "paper_methodology": 7.0,
+              "thread_organization": 8.666666666666666,
+              "clarity": 8.333333333333334,
+              "engagement": 7.0
+            },
+            "average_score": 7.8
+          }
+        },
+        "weighting": "mean of scored attempts within paper, then equal weight per scored paper"
+      },
+      "wins": 12,
+      "adjudicated_attempts": 15,
+      "total_attempts": 15,
+      "win_rate": 0.8,
+      "pass@3": 0.8,
+      "pass^3": 0.8,
+      "warning": null
+    }
+  }
+}

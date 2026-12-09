@@ -1,0 +1,1818 @@
+{
+  "description": "Byte-for-byte selected artifacts from the final comparison; no new inference.",
+  "source_run": "comparison-full-manual-review",
+  "files": {
+    "comparison/andromeda/axa_final/1/comparison.json": {
+      "bytes": 294,
+      "sha256": "8983dd663edf95954d1576e6c4a21759fa7e307729ac78e8c0e0f83c8eb3b8b6"
+    },
+    "comparison/andromeda/axa_final/1/generation.json": {
+      "bytes": 11560,
+      "sha256": "b68d63f3f2cdcd4090b0049598ac8a35645abdea05d51e937c14513902932350"
+    },
+    "comparison/andromeda/axa_final/1/manual_review.md": {
+      "bytes": 5074,
+      "sha256": "c6b143eaef4d0866e18e49995439892d9c704afb6e2fa6a75f21aae3def3e7af"
+    },
+    "comparison/andromeda/axa_final/1/model_calls.jsonl": {
+      "bytes": 20762,
+      "sha256": "a83a3f29d4fc810f77362b6a0fce3cf4d59e2b779ef5636d184366d0b2752213"
+    },
+    "comparison/andromeda/axa_final/1/score.json": {
+      "bytes": 15152,
+      "sha256": "02838ef785840624fbf849a8b18b23dec1dddbe67c74d104fd26a98cb71c5200"
+    },
+    "comparison/andromeda/axa_final/1/state.json": {
+      "bytes": 205723,
+      "sha256": "0ec618d72955886b770e00ea8202b224dfe2fdd3dd2d6e26f3a7d11cb6151b50"
+    },
+    "comparison/andromeda/axa_final/1/thread.md": {
+      "bytes": 1190,
+      "sha256": "bbd83f708b423cb2912a7c519e0c6850523de2cdb0685a8a953404193bd3fd9a"
+    },
+    "comparison/andromeda/axa_final/1/usage.jsonl": {
+      "bytes": 607,
+      "sha256": "7bcc47a78a5d63b706c7c13bd3dd22a8d685b1258efd617f2d8c575cb057b446"
+    },
+    "comparison/andromeda/axa_final/2/comparison.json": {
+      "bytes": 294,
+      "sha256": "5f9c0707a533ee445b314a931cb9e8a3be6d8f142cfe999228061c9cfcb1dab4"
+    },
+    "comparison/andromeda/axa_final/2/generation.json": {
+      "bytes": 11560,
+      "sha256": "155e524569e4ec00c4ad2f0504503cdd73ce9687b62ea10df751aa4f8c4d1b3f"
+    },
+    "comparison/andromeda/axa_final/2/manual_review.md": {
+      "bytes": 5288,
+      "sha256": "013435ee3aff2aaca261cd96025ce2afd52c8ad997226114b2cfcf7eba17b43d"
+    },
+    "comparison/andromeda/axa_final/2/model_calls.jsonl": {
+      "bytes": 21838,
+      "sha256": "8c4ddf7f8b267611e1fa112c35da2058f898856cd40298a83b99c0748552ac5f"
+    },
+    "comparison/andromeda/axa_final/2/score.json": {
+      "bytes": 14364,
+      "sha256": "f58e2e42bd5c717522b6fd3bc850eebafaea77da0c7a31cea9a54d1de2983f2d"
+    },
+    "comparison/andromeda/axa_final/2/state.json": {
+      "bytes": 207397,
+      "sha256": "74b9094da1cac703024ace3e67810b2c17174d04c2ee0a7e8768e5325999d15a"
+    },
+    "comparison/andromeda/axa_final/2/thread.md": {
+      "bytes": 1218,
+      "sha256": "95cdcc50db8d26a73000d3c30c897949a607774e4a33a2cb8f63034404ec2679"
+    },
+    "comparison/andromeda/axa_final/2/usage.jsonl": {
+      "bytes": 608,
+      "sha256": "087968b057cec6cc6435cc4526db2406f7009643a510ff427b3573ff55a53162"
+    },
+    "comparison/andromeda/axa_final/3/comparison.json": {
+      "bytes": 292,
+      "sha256": "768906a053992f44ceb65ee19f608ac0f52bd8feaeac5aa346ff481a60117f8f"
+    },
+    "comparison/andromeda/axa_final/3/generation.json": {
+      "bytes": 11561,
+      "sha256": "384e1afc428fbfe3886d01ef0ce81974eecb415082f44cf5462dafc355368656"
+    },
+    "comparison/andromeda/axa_final/3/manual_review.md": {
+      "bytes": 5411,
+      "sha256": "fd89ab03a73faa9e30eba2e05350750f4c939334785e171510a5bafa74199a7d"
+    },
+    "comparison/andromeda/axa_final/3/model_calls.jsonl": {
+      "bytes": 23829,
+      "sha256": "9228abb486ebfad0cc74a51c3eee078f7a2858c7dcb8f4ebf88ed3b12a2083b0"
+    },
+    "comparison/andromeda/axa_final/3/score.json": {
+      "bytes": 13525,
+      "sha256": "8eba3979e3ba785e93d4279614b44bded49007f444e4901f215c4ee3b9e98050"
+    },
+    "comparison/andromeda/axa_final/3/state.json": {
+      "bytes": 209463,
+      "sha256": "eb4af077a731e16b9a91720c0a5c8a4ff0415e41f759a18716ae6c6b544a50f6"
+    },
+    "comparison/andromeda/axa_final/3/thread.md": {
+      "bytes": 1218,
+      "sha256": "95cdcc50db8d26a73000d3c30c897949a607774e4a33a2cb8f63034404ec2679"
+    },
+    "comparison/andromeda/axa_final/3/usage.jsonl": {
+      "bytes": 608,
+      "sha256": "6d8757a1f0b5e90405ea2ceadc3d0f9cad68b5a5324294a55877e73a8ddf5948"
+    },
+    "comparison/andromeda/axa_no_critic/1/comparison.json": {
+      "bytes": 296,
+      "sha256": "16ffd9ee80a165e78c004869ad6d05e28f706edadec7dcba90aba3865a9c3f3c"
+    },
+    "comparison/andromeda/axa_no_critic/1/generation.json": {
+      "bytes": 11561,
+      "sha256": "32f70a81ef66a773c4dbf60f9ab6951585fc1ec5df2739163452b12a7678e737"
+    },
+    "comparison/andromeda/axa_no_critic/1/manual_review.md": {
+      "bytes": 1524,
+      "sha256": "02a0973fffe556fc8777a24396b37e9c59aac6c3161a2a6f02bdec6df16f0175"
+    },
+    "comparison/andromeda/axa_no_critic/1/model_calls.jsonl": {
+      "bytes": 9715,
+      "sha256": "ba5d35206f188069526ecf55481d7b480f13f7ec891ab9537ad607b6a44d886e"
+    },
+    "comparison/andromeda/axa_no_critic/1/score.json": {
+      "bytes": 13525,
+      "sha256": "b61acc27b11a103b19ecf9b1aa908ce77c41673dc3528010b6ee54b3e968ad29"
+    },
+    "comparison/andromeda/axa_no_critic/1/state.json": {
+      "bytes": 144908,
+      "sha256": "feaeb4cb1bb2341887b1e362ce94a55e5d0785487ddd5d69d671a3e5f23ae424"
+    },
+    "comparison/andromeda/axa_no_critic/1/thread.md": {
+      "bytes": 1218,
+      "sha256": "95cdcc50db8d26a73000d3c30c897949a607774e4a33a2cb8f63034404ec2679"
+    },
+    "comparison/andromeda/axa_no_critic/1/usage.jsonl": {
+      "bytes": 454,
+      "sha256": "03e4b4195d74e306f2bb001d775d4893c92d64062731803db7fe359769711bf9"
+    },
+    "comparison/andromeda/axa_no_critic/2/comparison.json": {
+      "bytes": 296,
+      "sha256": "270c410d20b377180810f55b33eec5da0db4edfc3f69d48b3c5bf50d00727800"
+    },
+    "comparison/andromeda/axa_no_critic/2/generation.json": {
+      "bytes": 11561,
+      "sha256": "4f36a87be1e1eb44ac320c20ed31fd931d13341b69d4ccb76ce4397a4895e79a"
+    },
+    "comparison/andromeda/axa_no_critic/2/manual_review.md": {
+      "bytes": 1524,
+      "sha256": "02a0973fffe556fc8777a24396b37e9c59aac6c3161a2a6f02bdec6df16f0175"
+    },
+    "comparison/andromeda/axa_no_critic/2/model_calls.jsonl": {
+      "bytes": 9715,
+      "sha256": "63ce625d977738395d4881ca0ca4dfee7f1f4e16017faf556be00474f341fefc"
+    },
+    "comparison/andromeda/axa_no_critic/2/score.json": {
+      "bytes": 13525,
+      "sha256": "3ec8d2e190eb8442699d948d98cc8b741afa50570976eecc7cfa58dd91af2503"
+    },
+    "comparison/andromeda/axa_no_critic/2/state.json": {
+      "bytes": 144908,
+      "sha256": "feaeb4cb1bb2341887b1e362ce94a55e5d0785487ddd5d69d671a3e5f23ae424"
+    },
+    "comparison/andromeda/axa_no_critic/2/thread.md": {
+      "bytes": 1218,
+      "sha256": "95cdcc50db8d26a73000d3c30c897949a607774e4a33a2cb8f63034404ec2679"
+    },
+    "comparison/andromeda/axa_no_critic/2/usage.jsonl": {
+      "bytes": 454,
+      "sha256": "03e4b4195d74e306f2bb001d775d4893c92d64062731803db7fe359769711bf9"
+    },
+    "comparison/andromeda/axa_no_critic/3/comparison.json": {
+      "bytes": 296,
+      "sha256": "4fe385784e5b4d9c33328b0c88ce909d4ce338c74ee4f90bb71c9d6b73e1b51c"
+    },
+    "comparison/andromeda/axa_no_critic/3/generation.json": {
+      "bytes": 11560,
+      "sha256": "bb970808070efd8d5673f434ca9c4053b847e617caf6b93bda24613a36e37740"
+    },
+    "comparison/andromeda/axa_no_critic/3/manual_review.md": {
+      "bytes": 1524,
+      "sha256": "02a0973fffe556fc8777a24396b37e9c59aac6c3161a2a6f02bdec6df16f0175"
+    },
+    "comparison/andromeda/axa_no_critic/3/model_calls.jsonl": {
+      "bytes": 9715,
+      "sha256": "e76c19432a3a794bf43fdbbce2cd69c07302903b6af5db78f8e634653a9abecf"
+    },
+    "comparison/andromeda/axa_no_critic/3/score.json": {
+      "bytes": 13525,
+      "sha256": "3a73372137ee427b19a2319d0bf7a6fb5034fe7d1601cd6a5f795d3faddd47ea"
+    },
+    "comparison/andromeda/axa_no_critic/3/state.json": {
+      "bytes": 144908,
+      "sha256": "feaeb4cb1bb2341887b1e362ce94a55e5d0785487ddd5d69d671a3e5f23ae424"
+    },
+    "comparison/andromeda/axa_no_critic/3/thread.md": {
+      "bytes": 1218,
+      "sha256": "95cdcc50db8d26a73000d3c30c897949a607774e4a33a2cb8f63034404ec2679"
+    },
+    "comparison/andromeda/axa_no_critic/3/usage.jsonl": {
+      "bytes": 454,
+      "sha256": "03e4b4195d74e306f2bb001d775d4893c92d64062731803db7fe359769711bf9"
+    },
+    "comparison/andromeda/codex_fullpaper/1/comparison.json": {
+      "bytes": 298,
+      "sha256": "62c939f138a981ac9dac65800614119cb19402332e242947f318d8ec882628f6"
+    },
+    "comparison/andromeda/codex_fullpaper/1/generation.json": {
+      "bytes": 214,
+      "sha256": "3b36028c18e514c1404a9dcfc996bdf43f405920c8c89eeb6cefdf3b6e0f671e"
+    },
+    "comparison/andromeda/codex_fullpaper/1/provenance.json": {
+      "bytes": 1072,
+      "sha256": "ea5fcc34d97ead948094cfed507d591ea48f171455ac613a39f9c1e4289fdb6f"
+    },
+    "comparison/andromeda/codex_fullpaper/1/score.json": {
+      "bytes": 15159,
+      "sha256": "660789e5261d3595d2ec932bf52774cc208db543985d521c8166cdda072ff27a"
+    },
+    "comparison/andromeda/codex_fullpaper/1/state.json": {
+      "bytes": 2331,
+      "sha256": "a043bd68d2f9d33122ddf3e0ac078d441ae52f618a4f42a3b28009b712d09ccd"
+    },
+    "comparison/andromeda/codex_fullpaper/1/thread.md": {
+      "bytes": 1853,
+      "sha256": "46b1a17b2845fb55b099f8453869ffa017d8c6b1ce17bd4ca6b2cca40a094a5a"
+    },
+    "comparison/andromeda/evidence.json": {
+      "bytes": 34219,
+      "sha256": "2c84fafc51fb1a99b588b8063a7a321317557cbda569d5298e3563f171894221"
+    },
+    "comparison/andromeda/reference_score.json": {
+      "bytes": 20193,
+      "sha256": "5b664b8728419967c789610f86fc1e0711d634e99de3a630e8836f3ccba8c4bd"
+    },
+    "comparison/andromeda/v1/1/comparison.json": {
+      "bytes": 287,
+      "sha256": "422a95e9698426914ecc1430aab9689b99bf95c8371dff0460e05b5d1fec9a1e"
+    },
+    "comparison/andromeda/v1/1/generation.json": {
+      "bytes": 11613,
+      "sha256": "17031991e7b8c3417caeef5bc5e543274c3f615aa01686f04ad9770f07a82122"
+    },
+    "comparison/andromeda/v1/1/manual_review.md": {
+      "bytes": 1751,
+      "sha256": "3c2f66ab8286bb7eb0e8298d75f24e0474489ad40484b9f5400466a6a7bac1ed"
+    },
+    "comparison/andromeda/v1/1/model_calls.jsonl": {
+      "bytes": 19276,
+      "sha256": "c15990989e5e2b024f5161f42109d4cd46fc388322b213251f7c160877db32fe"
+    },
+    "comparison/andromeda/v1/1/score.json": {
+      "bytes": 14912,
+      "sha256": "53def14edacd66470dfd678fdb9304ca748187c23fcd478fc4ff2aaff0369727"
+    },
+    "comparison/andromeda/v1/1/state.json": {
+      "bytes": 148136,
+      "sha256": "0bb5c241074146196ba94be5f2bc76da1a937de0fbf5efe446b5d90abe8a8b75"
+    },
+    "comparison/andromeda/v1/1/thread.md": {
+      "bytes": 1451,
+      "sha256": "855cefe1753fcfddd5d3bd8f006c69e742d3b735c8dab79b357fe54d61acc95d"
+    },
+    "comparison/andromeda/v1/1/usage.jsonl": {
+      "bytes": 907,
+      "sha256": "069ee24f91009c83c81efe0bf444332503eebfc9be1e96777b0902dab57ed9a5"
+    },
+    "comparison/andromeda/v1/2/comparison.json": {
+      "bytes": 321,
+      "sha256": "9ec143e382cbaa517d79f490b59c7f14a6569d8c8766e950b3ebcaf189fbff6d"
+    },
+    "comparison/andromeda/v1/2/generation.json": {
+      "bytes": 11629,
+      "sha256": "66ee0d2a2d7900b6b7ecab0fe227dc465be0ea233cc11c25c519a8a6b8a85e76"
+    },
+    "comparison/andromeda/v1/2/manual_review.md": {
+      "bytes": 1122,
+      "sha256": "9dbe1ba002f5191528711676bb3ac4c602ae9329471c9f4bad0bdc8b1bb44243"
+    },
+    "comparison/andromeda/v1/2/model_calls.jsonl": {
+      "bytes": 16863,
+      "sha256": "4e810540eac3f6cf121ad5e67fa09551c6a99884d3c8118dd567fd0a2bd23cfc"
+    },
+    "comparison/andromeda/v1/2/state.json": {
+      "bytes": 146626,
+      "sha256": "e79fd5dfea5f54ae72cd73bb2cb51b7684037526c380858022eb7b8befd5fba9"
+    },
+    "comparison/andromeda/v1/2/usage.jsonl": {
+      "bytes": 910,
+      "sha256": "a977a2d92fda83fbde0745ddb49819c8e2d6d4265ff57199a9a9b3a82ed7facf"
+    },
+    "comparison/andromeda/v1/3/comparison.json": {
+      "bytes": 321,
+      "sha256": "27ef2b8e86b182c5d527277df21c5a6531b71a1f40d49c692bb4051adf6c7e50"
+    },
+    "comparison/andromeda/v1/3/generation.json": {
+      "bytes": 11630,
+      "sha256": "8c8908a1ea228d2f6bfba34b7a43f0b9ced373e0581fa9456bb7737d992ff859"
+    },
+    "comparison/andromeda/v1/3/manual_review.md": {
+      "bytes": 1122,
+      "sha256": "9dbe1ba002f5191528711676bb3ac4c602ae9329471c9f4bad0bdc8b1bb44243"
+    },
+    "comparison/andromeda/v1/3/model_calls.jsonl": {
+      "bytes": 16853,
+      "sha256": "f531f432104ab151214493f65bfa5d311fcd7e5c52e64c9640868cab4dacee56"
+    },
+    "comparison/andromeda/v1/3/state.json": {
+      "bytes": 146621,
+      "sha256": "93a2034f18c4ea9f0a713ce34c27622b1cbb294e62c879e783edb740b4fc7da0"
+    },
+    "comparison/andromeda/v1/3/usage.jsonl": {
+      "bytes": 912,
+      "sha256": "6aca3ee5cb7e1bd216557e7ed5349eee70cf23b7c4e3b68891745a99ca57e85a"
+    },
+    "comparison/challenge/axa_final/1/comparison.json": {
+      "bytes": 292,
+      "sha256": "34d47ab9d6d8f559184c166dc431dbf63517c06e65ae58b81cc3acc707cf34e3"
+    },
+    "comparison/challenge/axa_final/1/generation.json": {
+      "bytes": 11553,
+      "sha256": "ce86c520f365704849b82fab2361fa8602604c66db922c91f14e6d8e075cd74e"
+    },
+    "comparison/challenge/axa_final/1/manual_review.md": {
+      "bytes": 5529,
+      "sha256": "f2345bf1fe0c2c10bd25eb837ae1a3f6625a23f808bdae125baffe816e367a44"
+    },
+    "comparison/challenge/axa_final/1/model_calls.jsonl": {
+      "bytes": 18404,
+      "sha256": "6ae0411dca44f6b5a2376ed5bd425df538452936a73e07f2e5b177105db32b9a"
+    },
+    "comparison/challenge/axa_final/1/score.json": {
+      "bytes": 13212,
+      "sha256": "30acb3981bcf7764fdc779fd437b36043f5d209354a0701c065d34e151ee8230"
+    },
+    "comparison/challenge/axa_final/1/state.json": {
+      "bytes": 162156,
+      "sha256": "876cf4e3b241374f274206120159becaddef09133e11099aad33e0dc9d313c58"
+    },
+    "comparison/challenge/axa_final/1/thread.md": {
+      "bytes": 1242,
+      "sha256": "ac89b27f96f9d4a3e8ff4b1f327392c66e0cf7ca4e5682a64faeb630486749a1"
+    },
+    "comparison/challenge/axa_final/1/usage.jsonl": {
+      "bytes": 458,
+      "sha256": "544630a2c4d759ed72e5460b6a76c1e11f3e05e200f7ad5f439194e897edea86"
+    },
+    "comparison/challenge/axa_final/2/comparison.json": {
+      "bytes": 294,
+      "sha256": "7a8d90a3ef8573a0f405954acd8a3429888c976e06ea5d21204375cd61c37325"
+    },
+    "comparison/challenge/axa_final/2/generation.json": {
+      "bytes": 11553,
+      "sha256": "6d3069e985f2e99de43f2bcb92b980e96411fe97b46b0ef0294c4a3960a2fa2e"
+    },
+    "comparison/challenge/axa_final/2/manual_review.md": {
+      "bytes": 5458,
+      "sha256": "807facf94c5de5dd0d3ef5532d46b68da0d9775d7504ed13b059dc5bc65c496c"
+    },
+    "comparison/challenge/axa_final/2/model_calls.jsonl": {
+      "bytes": 19035,
+      "sha256": "eeef33c845eb543b49031d39e435fa39002fe6d931f9fa308d47f6990fc3f124"
+    },
+    "comparison/challenge/axa_final/2/score.json": {
+      "bytes": 15125,
+      "sha256": "d61ba0ac2eefaa77ad482534f761e94b6a8fdef08b064a87b9e7a638f2ecd9bb"
+    },
+    "comparison/challenge/axa_final/2/state.json": {
+      "bytes": 163761,
+      "sha256": "9490a34cbd4ff10b080605afd5a0e5cd9971657ca3003d304da1288cd89ac683"
+    },
+    "comparison/challenge/axa_final/2/thread.md": {
+      "bytes": 1225,
+      "sha256": "87b1432a67fa49a36bfd3d5c228c81973a1c5e9cbc168a75434654bbb522335c"
+    },
+    "comparison/challenge/axa_final/2/usage.jsonl": {
+      "bytes": 458,
+      "sha256": "a326086ea8c87f0ebea0c9453bd9d4dc27861eb0ff9d264926aec4a452399766"
+    },
+    "comparison/challenge/axa_final/3/comparison.json": {
+      "bytes": 294,
+      "sha256": "ba237fb41fe07dedb6643510f9ea42db1e8c0c045c6efebf1f2b2aec9350920a"
+    },
+    "comparison/challenge/axa_final/3/generation.json": {
+      "bytes": 11554,
+      "sha256": "134139a179e3ade2aa8e779fd2335738a2c1b29f5ec6d771cdb85e34f933dd01"
+    },
+    "comparison/challenge/axa_final/3/manual_review.md": {
+      "bytes": 6246,
+      "sha256": "989a37afddf41ba0da2b212d93a87a8d7d9b9975b3f7a09c83eb4b7b4bf8c214"
+    },
+    "comparison/challenge/axa_final/3/model_calls.jsonl": {
+      "bytes": 22153,
+      "sha256": "cbdfccf9f15efef10ab1394d4aff40521874148adfd3fcc8e7a0153f00f458ea"
+    },
+    "comparison/challenge/axa_final/3/score.json": {
+      "bytes": 17309,
+      "sha256": "e22677835e6a94c22c5585bf6b744ce68be8e36237ac6116ddcc50c45e883e7d"
+    },
+    "comparison/challenge/axa_final/3/state.json": {
+      "bytes": 168101,
+      "sha256": "8b886551364632de1143af107ea25ca3ff5c234950d6e8fc268097f705357fb1"
+    },
+    "comparison/challenge/axa_final/3/thread.md": {
+      "bytes": 1225,
+      "sha256": "87b1432a67fa49a36bfd3d5c228c81973a1c5e9cbc168a75434654bbb522335c"
+    },
+    "comparison/challenge/axa_final/3/usage.jsonl": {
+      "bytes": 458,
+      "sha256": "ffe6620928c5fa9e9ddde723ef309cc6baf9030ae5853f5ffefe63cd3bbbd554"
+    },
+    "comparison/challenge/axa_no_critic/1/comparison.json": {
+      "bytes": 298,
+      "sha256": "c48cffc57287d666dd017ed567c2fbb5617a1b3e6c2115362a94ccca3f46ff59"
+    },
+    "comparison/challenge/axa_no_critic/1/generation.json": {
+      "bytes": 11554,
+      "sha256": "3a30663499c155f2249f5c906c99ca986010e2f5fce8df13618059edd140670b"
+    },
+    "comparison/challenge/axa_no_critic/1/manual_review.md": {
+      "bytes": 1525,
+      "sha256": "3c3f934aaa2fb37a4719ec60cf837d9220429f1b65b6227ed5b61267acdab486"
+    },
+    "comparison/challenge/axa_no_critic/1/model_calls.jsonl": {
+      "bytes": 7778,
+      "sha256": "1f00c50618ade570a0604810e2cd1d4410c7322dc6eee33e2720c737be8cb646"
+    },
+    "comparison/challenge/axa_no_critic/1/score.json": {
+      "bytes": 17309,
+      "sha256": "8c05e6360f187a4e21aa02c6ad47773640f8078937e111b24da015286644af52"
+    },
+    "comparison/challenge/axa_no_critic/1/state.json": {
+      "bytes": 98915,
+      "sha256": "438fd97e7b50e06f234593b760dffbd285bd17964a5b69b2de1b8468585ef99f"
+    },
+    "comparison/challenge/axa_no_critic/1/thread.md": {
+      "bytes": 1225,
+      "sha256": "87b1432a67fa49a36bfd3d5c228c81973a1c5e9cbc168a75434654bbb522335c"
+    },
+    "comparison/challenge/axa_no_critic/1/usage.jsonl": {
+      "bytes": 304,
+      "sha256": "7d8bc816f658dca0e1edf572bf41651b26dd8e22629af9a14a02b7538a6f4e93"
+    },
+    "comparison/challenge/axa_no_critic/2/comparison.json": {
+      "bytes": 298,
+      "sha256": "99a585f16b43be32fe4bffe035b46ed0eef42d15339269795ca87d0d35c3bc60"
+    },
+    "comparison/challenge/axa_no_critic/2/generation.json": {
+      "bytes": 11554,
+      "sha256": "22510b5ce2b650a16968c61e7f9772be51947c67debf4d5a8ec92e0ed43b7003"
+    },
+    "comparison/challenge/axa_no_critic/2/manual_review.md": {
+      "bytes": 1525,
+      "sha256": "3c3f934aaa2fb37a4719ec60cf837d9220429f1b65b6227ed5b61267acdab486"
+    },
+    "comparison/challenge/axa_no_critic/2/model_calls.jsonl": {
+      "bytes": 7778,
+      "sha256": "8b105715a07bba64cf73ab9fe0beda6254647ece57e623f95604bb4407601ad6"
+    },
+    "comparison/challenge/axa_no_critic/2/score.json": {
+      "bytes": 17309,
+      "sha256": "4e0f989d35ccb46b84bcd1f20e9f9e81704feddb93baa6488eaa101b5b61846f"
+    },
+    "comparison/challenge/axa_no_critic/2/state.json": {
+      "bytes": 98915,
+      "sha256": "438fd97e7b50e06f234593b760dffbd285bd17964a5b69b2de1b8468585ef99f"
+    },
+    "comparison/challenge/axa_no_critic/2/thread.md": {
+      "bytes": 1225,
+      "sha256": "87b1432a67fa49a36bfd3d5c228c81973a1c5e9cbc168a75434654bbb522335c"
+    },
+    "comparison/challenge/axa_no_critic/2/usage.jsonl": {
+      "bytes": 304,
+      "sha256": "7d8bc816f658dca0e1edf572bf41651b26dd8e22629af9a14a02b7538a6f4e93"
+    },
+    "comparison/challenge/axa_no_critic/3/comparison.json": {
+      "bytes": 298,
+      "sha256": "4dfabc63ba92e31dcbd57eee95e1b1a99114382104cbeade3f3b06b92ac9b1a9"
+    },
+    "comparison/challenge/axa_no_critic/3/generation.json": {
+      "bytes": 11554,
+      "sha256": "f38381df65f4a0d28d72102f6fad824bbdbf9aa085fe9fc5a7bf3ab32879cef3"
+    },
+    "comparison/challenge/axa_no_critic/3/manual_review.md": {
+      "bytes": 1525,
+      "sha256": "3c3f934aaa2fb37a4719ec60cf837d9220429f1b65b6227ed5b61267acdab486"
+    },
+    "comparison/challenge/axa_no_critic/3/model_calls.jsonl": {
+      "bytes": 7778,
+      "sha256": "57d34c73ffcd2bcaf43d8c8ff0b992237928e15a2a7147bce95ac08eb4e9bf53"
+    },
+    "comparison/challenge/axa_no_critic/3/score.json": {
+      "bytes": 17309,
+      "sha256": "8f0387c3bc88d36ccbacf807cd4c0d6302cac0b614b7a4d51de05be552bb9369"
+    },
+    "comparison/challenge/axa_no_critic/3/state.json": {
+      "bytes": 98915,
+      "sha256": "438fd97e7b50e06f234593b760dffbd285bd17964a5b69b2de1b8468585ef99f"
+    },
+    "comparison/challenge/axa_no_critic/3/thread.md": {
+      "bytes": 1225,
+      "sha256": "87b1432a67fa49a36bfd3d5c228c81973a1c5e9cbc168a75434654bbb522335c"
+    },
+    "comparison/challenge/axa_no_critic/3/usage.jsonl": {
+      "bytes": 304,
+      "sha256": "7d8bc816f658dca0e1edf572bf41651b26dd8e22629af9a14a02b7538a6f4e93"
+    },
+    "comparison/challenge/codex_fullpaper/1/comparison.json": {
+      "bytes": 300,
+      "sha256": "04666e77108a8834e65a32c2f4509affe00621c111c797ca845996eadc7449f7"
+    },
+    "comparison/challenge/codex_fullpaper/1/generation.json": {
+      "bytes": 214,
+      "sha256": "3b36028c18e514c1404a9dcfc996bdf43f405920c8c89eeb6cefdf3b6e0f671e"
+    },
+    "comparison/challenge/codex_fullpaper/1/provenance.json": {
+      "bytes": 1058,
+      "sha256": "54a42be68eb8ae9337e00e70f29d2122845edc9821bb98514618258ea93e2205"
+    },
+    "comparison/challenge/codex_fullpaper/1/score.json": {
+      "bytes": 19291,
+      "sha256": "a2bcadeec30d1128f59ff6c7de5e4577773d29542e6be691e9e9506c50693d54"
+    },
+    "comparison/challenge/codex_fullpaper/1/state.json": {
+      "bytes": 2571,
+      "sha256": "be41645c75b9a319e8e658e9f3d2fceaaeb3d867816f5ea424b69fd6a9424faf"
+    },
+    "comparison/challenge/codex_fullpaper/1/thread.md": {
+      "bytes": 2093,
+      "sha256": "6a61e6d5a80d726e270059ebc656ac42be40b3489b1e728cdbc5bc072357a030"
+    },
+    "comparison/challenge/evidence.json": {
+      "bytes": 34504,
+      "sha256": "399689fc97f882d2ffcbc8d967cac4ae089614efa319facf7bedb61a0e5c057b"
+    },
+    "comparison/challenge/reference_score.json": {
+      "bytes": 24021,
+      "sha256": "bb39854ca91c7a6b0c34363d283a8bd7e3349c1f5f21670b6a64e404f0b79fdc"
+    },
+    "comparison/challenge/v1/1/comparison.json": {
+      "bytes": 321,
+      "sha256": "6b9817a67d37767dc56f72ac3edf4a0cbe5a99503aaf8189573b8fed962b33ee"
+    },
+    "comparison/challenge/v1/1/generation.json": {
+      "bytes": 11622,
+      "sha256": "4394fe6f39318314393221ca909d51c4db00b1c70f8b1b871f7b1c580b06838c"
+    },
+    "comparison/challenge/v1/1/manual_review.md": {
+      "bytes": 742,
+      "sha256": "14ca1e0c535a12aaac056163a3de99d9c75ac8707a34aa97ded0274a8cbfb5a2"
+    },
+    "comparison/challenge/v1/1/model_calls.jsonl": {
+      "bytes": 14321,
+      "sha256": "2164ba3f6203f8ca1c748ee92099beb3f3b337a9e247b230bb8aaca1cae5ba49"
+    },
+    "comparison/challenge/v1/1/state.json": {
+      "bytes": 102601,
+      "sha256": "b3990addd574efa08f80056e820d8110c9d1b5b2c0f7f2788a383bcd60eae72b"
+    },
+    "comparison/challenge/v1/1/usage.jsonl": {
+      "bytes": 905,
+      "sha256": "84f7ce02b1477b7b7ffd04eafe6456ffca544a3693bfa47d6dd991969b94533c"
+    },
+    "comparison/challenge/v1/2/comparison.json": {
+      "bytes": 321,
+      "sha256": "83bf3d223d6c5b1dba5439fb7d20b3b310cebd5ffa8a8f45044f1995465d8c22"
+    },
+    "comparison/challenge/v1/2/generation.json": {
+      "bytes": 11620,
+      "sha256": "7138c7eb59ff68b3694181080c944e76bc9899e3e5a3e58c9b904678df373225"
+    },
+    "comparison/challenge/v1/2/manual_review.md": {
+      "bytes": 627,
+      "sha256": "7a1e5692ab5eeec72d656d6b479b44258ab89994bdb604b7486bf8de286ae805"
+    },
+    "comparison/challenge/v1/2/model_calls.jsonl": {
+      "bytes": 18765,
+      "sha256": "0d69816a4cecf35044119b46ded08bad89638c090ed9c02011b86eb1cac172a1"
+    },
+    "comparison/challenge/v1/2/state.json": {
+      "bytes": 104746,
+      "sha256": "2a1200ca0643810a429820364e60c8c670513aa8954c5d2bfc0b1282d6daeb6c"
+    },
+    "comparison/challenge/v1/2/usage.jsonl": {
+      "bytes": 904,
+      "sha256": "b4c2a2a512c46e12f2c1420ef4e566674b6462dc0516bfa3b583fb200ef908b7"
+    },
+    "comparison/challenge/v1/3/comparison.json": {
+      "bytes": 321,
+      "sha256": "4cb63a7d9378110c684ec969876c375660227ba46e53153513409c68623b159c"
+    },
+    "comparison/challenge/v1/3/generation.json": {
+      "bytes": 11623,
+      "sha256": "177ecdddc5dd3305f410210997db6e41f05cb0380764e747a1bce3901efcc180"
+    },
+    "comparison/challenge/v1/3/manual_review.md": {
+      "bytes": 1607,
+      "sha256": "15be9b4d822ecd5e25279a7d0b77e162fc337f150e54f7dc3ba26d79cd6ba41a"
+    },
+    "comparison/challenge/v1/3/model_calls.jsonl": {
+      "bytes": 23149,
+      "sha256": "451349921e530db11d888030e86a6ca3f119e935d31c9df785d1c27a5484ecfe"
+    },
+    "comparison/challenge/v1/3/state.json": {
+      "bytes": 106852,
+      "sha256": "1551bd189c813055fd936f063d76f8dbb3f56bb9a4fa38496b4f8e06556bd0e5"
+    },
+    "comparison/challenge/v1/3/usage.jsonl": {
+      "bytes": 908,
+      "sha256": "5791ff3a18654cd3abaf8e1082872535542385245c44179007660421102512f6"
+    },
+    "comparison/judge_model_calls.jsonl": {
+      "bytes": 451468,
+      "sha256": "483c067c45244c26e39fe1499142e40b19f2510217244905871e5d947e40c942"
+    },
+    "comparison/peptic/axa_final/1/comparison.json": {
+      "bytes": 289,
+      "sha256": "6ac5e67c8ba5528833299bac6268c2d90d0942631c7add54bc459cd66eb79350"
+    },
+    "comparison/peptic/axa_final/1/generation.json": {
+      "bytes": 11551,
+      "sha256": "f59df6e6d1d7ceaa5bc7fc2734d191ad8eeb18324d7cd35652f71cf3ce50dbd9"
+    },
+    "comparison/peptic/axa_final/1/manual_review.md": {
+      "bytes": 6216,
+      "sha256": "c6eb58e76cd246ce5f6d556e42de1154a99f55891b06c8906eed895f6fa94f8c"
+    },
+    "comparison/peptic/axa_final/1/model_calls.jsonl": {
+      "bytes": 20131,
+      "sha256": "d37a8de955db802c892097d89f185783a9dfb95b0c21c93fa4ddfed6a3f7341a"
+    },
+    "comparison/peptic/axa_final/1/score.json": {
+      "bytes": 14136,
+      "sha256": "3d245f1fc2646740272d5380d00d4a1f8aa98219d892f788840de1d0a1aadb04"
+    },
+    "comparison/peptic/axa_final/1/state.json": {
+      "bytes": 179195,
+      "sha256": "2a987b29ed7f5b1d7fe3f959b47626741ecae1cb005d63cef6a50fddb953e768"
+    },
+    "comparison/peptic/axa_final/1/thread.md": {
+      "bytes": 1629,
+      "sha256": "3286a0179d0c8480c66f9276856568ab3c9391f405ef858a0148924e86372fb0"
+    },
+    "comparison/peptic/axa_final/1/usage.jsonl": {
+      "bytes": 450,
+      "sha256": "9bfa5dc806db3c2c9523217f3f3a5771f4e2a3b12a3ad68091d29a166fbc4307"
+    },
+    "comparison/peptic/axa_final/2/comparison.json": {
+      "bytes": 289,
+      "sha256": "923bfb4f1fbac2f10b7ea0bcf1324546c42481d35d8f33354b1768cbbbea3754"
+    },
+    "comparison/peptic/axa_final/2/generation.json": {
+      "bytes": 11551,
+      "sha256": "1bd829db3f06a4b4c2d0f6f7a4753e31e205db5f68b5c86e158730bfa2cf152f"
+    },
+    "comparison/peptic/axa_final/2/manual_review.md": {
+      "bytes": 6220,
+      "sha256": "59101b34c7fd854f157a3db54a7e06be228d29423e1ec4ee30acdef33f648b10"
+    },
+    "comparison/peptic/axa_final/2/model_calls.jsonl": {
+      "bytes": 19950,
+      "sha256": "28d18cc5b921a33e76403e0d3ab54899e2ed3bb17c1e091ddfea18d0753ecf7e"
+    },
+    "comparison/peptic/axa_final/2/score.json": {
+      "bytes": 14472,
+      "sha256": "4d250e8beed2fbf0159324f7f07b2be29e63cb63a05690da23bc9e9ba26807bc"
+    },
+    "comparison/peptic/axa_final/2/state.json": {
+      "bytes": 180984,
+      "sha256": "ed179d5432d671c6421e329fefc619fb30ec1ebc7768a5b5333a8a4a7a54ed1d"
+    },
+    "comparison/peptic/axa_final/2/thread.md": {
+      "bytes": 1658,
+      "sha256": "f0dfc90725b9416285a5bbe1c2203d0a8638f38ce8792b68ddc28a74d3b89335"
+    },
+    "comparison/peptic/axa_final/2/usage.jsonl": {
+      "bytes": 458,
+      "sha256": "c13a96863c0a1f47f98288fb980125aea0c0202401d2c2900901d7df71c2b2b0"
+    },
+    "comparison/peptic/axa_final/3/comparison.json": {
+      "bytes": 289,
+      "sha256": "aeedd3ff1fcc91932962d564757f7d735d98382714db7742e3674fd95b8717b6"
+    },
+    "comparison/peptic/axa_final/3/generation.json": {
+      "bytes": 11551,
+      "sha256": "b2e89ee80de2bb6ad867d75fd769788863d9cbab4780f5ea30efe3d5d31d3b8d"
+    },
+    "comparison/peptic/axa_final/3/manual_review.md": {
+      "bytes": 6375,
+      "sha256": "142941ee95b35fe598dd383f1a5b7cbb04e0524de55b9a119274e3d8d62b119a"
+    },
+    "comparison/peptic/axa_final/3/model_calls.jsonl": {
+      "bytes": 20910,
+      "sha256": "0ad4841ef6b26463c291b3bc63913aaaae61d68fb194a03af9075c00501b7171"
+    },
+    "comparison/peptic/axa_final/3/score.json": {
+      "bytes": 12174,
+      "sha256": "c5a8ea3ce658420c827a439cb8d14ad009bf99a20daa855586822720d0c399a1"
+    },
+    "comparison/peptic/axa_final/3/state.json": {
+      "bytes": 181080,
+      "sha256": "f3b7efcce22f91b15826cce7bd031c77fbd0890dc397970c94bea82470f0e867"
+    },
+    "comparison/peptic/axa_final/3/thread.md": {
+      "bytes": 1652,
+      "sha256": "fb1ed67477945c1bfbbe2a6a80d8c44d548b1b1575f992706299a6d9cb729839"
+    },
+    "comparison/peptic/axa_final/3/usage.jsonl": {
+      "bytes": 458,
+      "sha256": "8e20434cb97ec56c2edd4e055ccb5a205ac5c82585af6b00a640f1926db320ed"
+    },
+    "comparison/peptic/axa_no_critic/1/comparison.json": {
+      "bytes": 293,
+      "sha256": "c519182bf67cc4f0487fc418f93549277cfdd0d0c938b2e8811342f7f19c7c1f"
+    },
+    "comparison/peptic/axa_no_critic/1/generation.json": {
+      "bytes": 11551,
+      "sha256": "d8836653abc1d52254ebe77a91e63d25394e6208e834f0630962b1d93fa9b8f2"
+    },
+    "comparison/peptic/axa_no_critic/1/manual_review.md": {
+      "bytes": 1958,
+      "sha256": "5b5ca69290eb4c9b6b2eb06e9c61c9ca6b5dd08102f7bf3513afa02164e2fe67"
+    },
+    "comparison/peptic/axa_no_critic/1/model_calls.jsonl": {
+      "bytes": 9008,
+      "sha256": "b9746ad9e044ea28ce0c22bd9b62156aa8c99e93170c3ae274a5627c4b6ec545"
+    },
+    "comparison/peptic/axa_no_critic/1/score.json": {
+      "bytes": 12173,
+      "sha256": "38ac810f9c164cda5a65896acd8859ba40206aee35345bc73c77c30d757e5889"
+    },
+    "comparison/peptic/axa_no_critic/1/state.json": {
+      "bytes": 114525,
+      "sha256": "7043b46e7d0b3f70d98e2309b63cb2fd7c3817e3e58c461c527ed9b936cc258d"
+    },
+    "comparison/peptic/axa_no_critic/1/thread.md": {
+      "bytes": 1652,
+      "sha256": "fb1ed67477945c1bfbbe2a6a80d8c44d548b1b1575f992706299a6d9cb729839"
+    },
+    "comparison/peptic/axa_no_critic/1/usage.jsonl": {
+      "bytes": 304,
+      "sha256": "03f51bf6c1411d63a86c5e7fab4fd3ca404c717b5979bde87d2ab15240979b77"
+    },
+    "comparison/peptic/axa_no_critic/2/comparison.json": {
+      "bytes": 293,
+      "sha256": "fabe594345cc18a855d377f68add6f59dea253e4a0364f13ea001859f2132404"
+    },
+    "comparison/peptic/axa_no_critic/2/generation.json": {
+      "bytes": 11551,
+      "sha256": "471c0f8c986545bec2047846713839e967a0deb58a91361c1912788d25745dce"
+    },
+    "comparison/peptic/axa_no_critic/2/manual_review.md": {
+      "bytes": 1958,
+      "sha256": "5b5ca69290eb4c9b6b2eb06e9c61c9ca6b5dd08102f7bf3513afa02164e2fe67"
+    },
+    "comparison/peptic/axa_no_critic/2/model_calls.jsonl": {
+      "bytes": 9008,
+      "sha256": "a9447805cb48849cb5af5304e632c0f8ced198f08f4897043c328b4e5b455f6e"
+    },
+    "comparison/peptic/axa_no_critic/2/score.json": {
+      "bytes": 12174,
+      "sha256": "819254d877abb5428e319bd597cf786702162bc9fa07612055fc41eecfa65b52"
+    },
+    "comparison/peptic/axa_no_critic/2/state.json": {
+      "bytes": 114525,
+      "sha256": "7043b46e7d0b3f70d98e2309b63cb2fd7c3817e3e58c461c527ed9b936cc258d"
+    },
+    "comparison/peptic/axa_no_critic/2/thread.md": {
+      "bytes": 1652,
+      "sha256": "fb1ed67477945c1bfbbe2a6a80d8c44d548b1b1575f992706299a6d9cb729839"
+    },
+    "comparison/peptic/axa_no_critic/2/usage.jsonl": {
+      "bytes": 304,
+      "sha256": "03f51bf6c1411d63a86c5e7fab4fd3ca404c717b5979bde87d2ab15240979b77"
+    },
+    "comparison/peptic/axa_no_critic/3/comparison.json": {
+      "bytes": 293,
+      "sha256": "e2ad99d8fce41d783674a5ee5d1cd6dd4d4d09d68a8d52797d488e57965fa088"
+    },
+    "comparison/peptic/axa_no_critic/3/generation.json": {
+      "bytes": 11551,
+      "sha256": "12ff2575acf00b79d9f25b87b08c69904aee99d4a29aaac192d301bae80ec30f"
+    },
+    "comparison/peptic/axa_no_critic/3/manual_review.md": {
+      "bytes": 1958,
+      "sha256": "5b5ca69290eb4c9b6b2eb06e9c61c9ca6b5dd08102f7bf3513afa02164e2fe67"
+    },
+    "comparison/peptic/axa_no_critic/3/model_calls.jsonl": {
+      "bytes": 9008,
+      "sha256": "c26aae3ad22b6c54a0f126a350b1d3fba9d0fd01502f37a67249f47ad51d0b67"
+    },
+    "comparison/peptic/axa_no_critic/3/score.json": {
+      "bytes": 12174,
+      "sha256": "2b99030fc79a61b7b386db2508422cb3a0e25a61fd0b40b1c554811676864769"
+    },
+    "comparison/peptic/axa_no_critic/3/state.json": {
+      "bytes": 114525,
+      "sha256": "7043b46e7d0b3f70d98e2309b63cb2fd7c3817e3e58c461c527ed9b936cc258d"
+    },
+    "comparison/peptic/axa_no_critic/3/thread.md": {
+      "bytes": 1652,
+      "sha256": "fb1ed67477945c1bfbbe2a6a80d8c44d548b1b1575f992706299a6d9cb729839"
+    },
+    "comparison/peptic/axa_no_critic/3/usage.jsonl": {
+      "bytes": 304,
+      "sha256": "03f51bf6c1411d63a86c5e7fab4fd3ca404c717b5979bde87d2ab15240979b77"
+    },
+    "comparison/peptic/codex_fullpaper/1/comparison.json": {
+      "bytes": 295,
+      "sha256": "bb1531734bd9ce64bdf1b1c117828d2b1ed5991db1c73e24b858439eb02e5229"
+    },
+    "comparison/peptic/codex_fullpaper/1/generation.json": {
+      "bytes": 214,
+      "sha256": "3b36028c18e514c1404a9dcfc996bdf43f405920c8c89eeb6cefdf3b6e0f671e"
+    },
+    "comparison/peptic/codex_fullpaper/1/provenance.json": {
+      "bytes": 1229,
+      "sha256": "00a3af3f32aa91641db0e8f39e19884f5f2a4f0cbd596f9a911cf00225390e5e"
+    },
+    "comparison/peptic/codex_fullpaper/1/score.json": {
+      "bytes": 12488,
+      "sha256": "b405da7ac46c6e6684a8bbe99371b94785e0f17516124d8487917bbb9cded4e9"
+    },
+    "comparison/peptic/codex_fullpaper/1/state.json": {
+      "bytes": 2380,
+      "sha256": "589aa421d896081c3f05f40face55352419899423798f772441f6a489e4ca336"
+    },
+    "comparison/peptic/codex_fullpaper/1/thread.md": {
+      "bytes": 1902,
+      "sha256": "47cea671c0958027f485eea3e56331246c5a1491a377fd5be48ae358601e8c84"
+    },
+    "comparison/peptic/evidence.json": {
+      "bytes": 33937,
+      "sha256": "f4f7ec4bdcb4779638d461056a3e4b97b5e59ceeb76e05d88a753f20ceaffbe7"
+    },
+    "comparison/peptic/reference_score.json": {
+      "bytes": 32206,
+      "sha256": "f8905fb5bb3aaadaa5ec7995d2a4c4b86b9d4fc4cddb36d66f943277c8eb977e"
+    },
+    "comparison/peptic/v1/1/comparison.json": {
+      "bytes": 282,
+      "sha256": "60a8293387062d8b9a9b42e9679a240b318cc0ba9eb11bbd4ff9beb155b696b6"
+    },
+    "comparison/peptic/v1/1/generation.json": {
+      "bytes": 11603,
+      "sha256": "e20a1fb977dfa7c701dcc46014c4e4ef4211c7d2796234fded0b2397138414a6"
+    },
+    "comparison/peptic/v1/1/manual_review.md": {
+      "bytes": 1400,
+      "sha256": "68e37c0d0700042da1d227eedc432e965f10ae30aefb0d2d07d348ca113005ea"
+    },
+    "comparison/peptic/v1/1/model_calls.jsonl": {
+      "bytes": 7097,
+      "sha256": "f8a6027ece39e4c535093309d3670c0073adc00d47578220719125a2c55763b9"
+    },
+    "comparison/peptic/v1/1/score.json": {
+      "bytes": 14073,
+      "sha256": "8a71d8f5ea39a1acb2677a6604a3d654a931d2d1de985e28f5253649ab073c81"
+    },
+    "comparison/peptic/v1/1/state.json": {
+      "bytes": 112798,
+      "sha256": "e492fe48caea673dc2d24ac4f2f08559b2f527a8abbcdfb7b57e869ab8f7dbd8"
+    },
+    "comparison/peptic/v1/1/thread.md": {
+      "bytes": 1094,
+      "sha256": "ebd96404738a122f5a43423b53cd1a3b6aab55794b79334d6376e9449ac9512a"
+    },
+    "comparison/peptic/v1/1/usage.jsonl": {
+      "bytes": 299,
+      "sha256": "27a1a7a1e9f7c2e1fc2d5c2554007b5a952bf94361cf9846e23821d1810c7158"
+    },
+    "comparison/peptic/v1/2/comparison.json": {
+      "bytes": 282,
+      "sha256": "f0f69db72c360eb585f7cf81f532cbe38a9afe52a14852baf4b629d11b1bf7ef"
+    },
+    "comparison/peptic/v1/2/generation.json": {
+      "bytes": 11603,
+      "sha256": "97c9bf3af90b3d12aa2bacd076a9c4a5f41a7e75aa068a6f325a8db56622eb56"
+    },
+    "comparison/peptic/v1/2/manual_review.md": {
+      "bytes": 1667,
+      "sha256": "79c6f708685297484a2aaf4359c8cf36bb0a1e40bea3de0e149231a113712615"
+    },
+    "comparison/peptic/v1/2/model_calls.jsonl": {
+      "bytes": 8386,
+      "sha256": "0db80c3fca2a769e3c6307d8a548cd495a38a24eacd8d4c61a8b4c7435796507"
+    },
+    "comparison/peptic/v1/2/score.json": {
+      "bytes": 13792,
+      "sha256": "2e2352cbd4b3286322733c88d597dfb7dc1aaa1440bf7dce4b20ba783b3ad248"
+    },
+    "comparison/peptic/v1/2/state.json": {
+      "bytes": 113117,
+      "sha256": "774b99906671a6cb459142d1e066f18d2cb13a7b796d5a8538f74f832b5c9b27"
+    },
+    "comparison/peptic/v1/2/thread.md": {
+      "bytes": 1367,
+      "sha256": "4bac801ae9ea720b242cd5d0ca6f4e74980b7ede9b415079c09443b7c828f805"
+    },
+    "comparison/peptic/v1/2/usage.jsonl": {
+      "bytes": 303,
+      "sha256": "f8601ba10dedb79e1cf4b8ad5818a8e6707c4a4f2bf648c7a74bfc258902c12e"
+    },
+    "comparison/peptic/v1/3/comparison.json": {
+      "bytes": 306,
+      "sha256": "047577f073fac9806a86e8e54ed08c3e335062b2d84a6687ed49448d3b385583"
+    },
+    "comparison/peptic/v1/3/error.json": {
+      "bytes": 6399,
+      "sha256": "a94260b3607a89f98eb538b5a9a5e3d8e1c0a4d076f1047c373f21ce3d78865d"
+    },
+    "comparison/peptic/v1/3/generation.json": {
+      "bytes": 11344,
+      "sha256": "42d24be0fd4422864bd4a3d14a603e5cc8110bafda5e9f96e5a6c9bb5b0dde9f"
+    },
+    "comparison/peptic/v1/3/model_calls.jsonl": {
+      "bytes": 11698,
+      "sha256": "26543fb7de597b3c1440901f27ad364f8c993e0da2686eb970c3cf30efd74380"
+    },
+    "comparison/peptic/v1/3/usage.jsonl": {
+      "bytes": 304,
+      "sha256": "e5fd0a2b354b5b98e2b75a5b9c8ea8b908b878a5b794e054ded70e9993816630"
+    },
+    "comparison/plan.json": {
+      "bytes": 11057,
+      "sha256": "5d2a1a7399169e47381b5523184904021d0f5ceced71acc309d7f11aa2ec5b32"
+    },
+    "comparison/preoxi/axa_final/1/comparison.json": {
+      "bytes": 289,
+      "sha256": "cb00abb335802ee7499a160cd0db90850bdbfbccbce8090ec4da2faf039fa274"
+    },
+    "comparison/preoxi/axa_final/1/generation.json": {
+      "bytes": 11551,
+      "sha256": "b23be20d894783bc0fefca24b7046a113feaf663c650380d1c8fafdfba0bc415"
+    },
+    "comparison/preoxi/axa_final/1/manual_review.md": {
+      "bytes": 5507,
+      "sha256": "0c3b1a40e2eea1b60253b3a156382cdc18c80b44a05067a9b78cd584496a629a"
+    },
+    "comparison/preoxi/axa_final/1/model_calls.jsonl": {
+      "bytes": 19666,
+      "sha256": "02f8227b9397c77f336f5596b451cf7d588ad8d8959245eb03946b0d8b874823"
+    },
+    "comparison/preoxi/axa_final/1/score.json": {
+      "bytes": 14764,
+      "sha256": "0931ac3db97f03d8f60155e744b44edf3aae7b5cdbef2a10e165d9ff082e5937"
+    },
+    "comparison/preoxi/axa_final/1/state.json": {
+      "bytes": 166975,
+      "sha256": "3442c4b40e0959edf8291000500dca63a60e0c765301e12317e00301ecad9a1c"
+    },
+    "comparison/preoxi/axa_final/1/thread.md": {
+      "bytes": 1272,
+      "sha256": "3c6af110395f6d2d4059c66cb928a181ab84faa165d312e66386d89bb1193153"
+    },
+    "comparison/preoxi/axa_final/1/usage.jsonl": {
+      "bytes": 458,
+      "sha256": "4cb253f8c7f8eb7296fe2fb5b9b32b30b90375d44ee5e1025e65af7562b35f8a"
+    },
+    "comparison/preoxi/axa_final/2/comparison.json": {
+      "bytes": 289,
+      "sha256": "8c713c73d7f58a26713a31c6b700f606273fd2c9b5ad14f5dfc3b9982e8a4e28"
+    },
+    "comparison/preoxi/axa_final/2/generation.json": {
+      "bytes": 11550,
+      "sha256": "68cae62cbfa465e47c9aec15a97d9739f55860877516ec2459307da36702fef0"
+    },
+    "comparison/preoxi/axa_final/2/manual_review.md": {
+      "bytes": 6139,
+      "sha256": "a5d7ca1968813e54357a1910207449a43fd1f52c00f2d17bd827bd86422161cf"
+    },
+    "comparison/preoxi/axa_final/2/model_calls.jsonl": {
+      "bytes": 20550,
+      "sha256": "ac3558f9e5d3944321ab2a4c928069bf4d9015d6988d073438ebb32b40573c19"
+    },
+    "comparison/preoxi/axa_final/2/score.json": {
+      "bytes": 15111,
+      "sha256": "104d770d8ac544e2a608f53ddc0eff3e4a82ad76eea1e199f314c8906a900ae4"
+    },
+    "comparison/preoxi/axa_final/2/state.json": {
+      "bytes": 169804,
+      "sha256": "1b816b8e64e60917edab90379a6a1c734d0cbfa59af0eefe1e1a0a30113ca795"
+    },
+    "comparison/preoxi/axa_final/2/thread.md": {
+      "bytes": 1467,
+      "sha256": "278c6fb52ecc51bd4e5f12166203dacaa34d731cbb5b385ebc718ab8518a249b"
+    },
+    "comparison/preoxi/axa_final/2/usage.jsonl": {
+      "bytes": 458,
+      "sha256": "e4969d2f0adc9288ef82888452c104a79aa93144daa6b415c957cbc305e1a396"
+    },
+    "comparison/preoxi/axa_final/3/comparison.json": {
+      "bytes": 289,
+      "sha256": "c77a545011be64cec3fe9bcd7bebfe9664f8178104de4cdd362fe04ac7893a71"
+    },
+    "comparison/preoxi/axa_final/3/generation.json": {
+      "bytes": 11551,
+      "sha256": "3a5dbab6f55af1d2b494c60387d6d3b9c8c6e343370ced48ff73e0545b4f698e"
+    },
+    "comparison/preoxi/axa_final/3/manual_review.md": {
+      "bytes": 5983,
+      "sha256": "36fa46d15d6f708c7b9a0598a5120a8bcaa888691beff8f9fefe1089a9a1bb5d"
+    },
+    "comparison/preoxi/axa_final/3/model_calls.jsonl": {
+      "bytes": 19771,
+      "sha256": "1ca11217b6740e0510d50342beabe496e631f373d424529cd0ff4a83822ed9c2"
+    },
+    "comparison/preoxi/axa_final/3/score.json": {
+      "bytes": 15300,
+      "sha256": "8006635af56ac3d68bb5896dd0feb7190c91ef59039042e3faed7c2b604f10d4"
+    },
+    "comparison/preoxi/axa_final/3/state.json": {
+      "bytes": 169963,
+      "sha256": "e5d4c5bbe77f335701ddeb5fc7885c3c95c693f8610e5aedcb7a342d12e8a0cd"
+    },
+    "comparison/preoxi/axa_final/3/thread.md": {
+      "bytes": 1467,
+      "sha256": "278c6fb52ecc51bd4e5f12166203dacaa34d731cbb5b385ebc718ab8518a249b"
+    },
+    "comparison/preoxi/axa_final/3/usage.jsonl": {
+      "bytes": 458,
+      "sha256": "6aed0ac0e63a37ced26c819552581afd721deda118e8e0b0906289496225c539"
+    },
+    "comparison/preoxi/axa_no_critic/1/comparison.json": {
+      "bytes": 293,
+      "sha256": "f3eda1a3ee75e255a5a58a220c340fb3e2440b04da097c90417f0b9d09a5e551"
+    },
+    "comparison/preoxi/axa_no_critic/1/generation.json": {
+      "bytes": 11551,
+      "sha256": "576aaaaf184d1dcab7ee2ef7e8fe92d79411d0ecc18a33b465338569e1c286b4"
+    },
+    "comparison/preoxi/axa_no_critic/1/manual_review.md": {
+      "bytes": 1767,
+      "sha256": "f5d48a296804ad5ba9628d8f8e400c8616964faf3f6eff3e9c0e2c1bb897fa19"
+    },
+    "comparison/preoxi/axa_no_critic/1/model_calls.jsonl": {
+      "bytes": 8459,
+      "sha256": "c986098af732df2fb0d822add5f4565283174cdcc9ea588d6cd6c2c34e3a67f1"
+    },
+    "comparison/preoxi/axa_no_critic/1/score.json": {
+      "bytes": 15299,
+      "sha256": "be74a5d0a4dfffb6fce97fc3fff3ba6527b1c83d730552c6a2c363572cbd53b7"
+    },
+    "comparison/preoxi/axa_no_critic/1/state.json": {
+      "bytes": 101921,
+      "sha256": "65943d27929baba4236cfd7a7029d582aa155831e886124802162bacdf31cf9c"
+    },
+    "comparison/preoxi/axa_no_critic/1/thread.md": {
+      "bytes": 1467,
+      "sha256": "278c6fb52ecc51bd4e5f12166203dacaa34d731cbb5b385ebc718ab8518a249b"
+    },
+    "comparison/preoxi/axa_no_critic/1/usage.jsonl": {
+      "bytes": 304,
+      "sha256": "9b402515faeb6bdbeae432b4db34c19b6191a28ee2b9f23fe2f59b5792a5b2af"
+    },
+    "comparison/preoxi/axa_no_critic/2/comparison.json": {
+      "bytes": 293,
+      "sha256": "f588dfad9a1ad714081aedf0b2b2dbff886f44c763f8a5938ba8686c33973a60"
+    },
+    "comparison/preoxi/axa_no_critic/2/generation.json": {
+      "bytes": 11551,
+      "sha256": "ccf86dabfc4ac69a21f241a6cb8c57e0ef55e1788ca37412d3d1e235f4c8d616"
+    },
+    "comparison/preoxi/axa_no_critic/2/manual_review.md": {
+      "bytes": 1767,
+      "sha256": "f5d48a296804ad5ba9628d8f8e400c8616964faf3f6eff3e9c0e2c1bb897fa19"
+    },
+    "comparison/preoxi/axa_no_critic/2/model_calls.jsonl": {
+      "bytes": 8459,
+      "sha256": "960054fa85c1687dbe6d16df1689699185995fa7f0f7312f0b298e170adcda02"
+    },
+    "comparison/preoxi/axa_no_critic/2/score.json": {
+      "bytes": 15300,
+      "sha256": "cd7cf5c4b283d2c034d8d52eef8bdc1e0920da733d3007912fc24f0da6611b9c"
+    },
+    "comparison/preoxi/axa_no_critic/2/state.json": {
+      "bytes": 101921,
+      "sha256": "65943d27929baba4236cfd7a7029d582aa155831e886124802162bacdf31cf9c"
+    },
+    "comparison/preoxi/axa_no_critic/2/thread.md": {
+      "bytes": 1467,
+      "sha256": "278c6fb52ecc51bd4e5f12166203dacaa34d731cbb5b385ebc718ab8518a249b"
+    },
+    "comparison/preoxi/axa_no_critic/2/usage.jsonl": {
+      "bytes": 304,
+      "sha256": "9b402515faeb6bdbeae432b4db34c19b6191a28ee2b9f23fe2f59b5792a5b2af"
+    },
+    "comparison/preoxi/axa_no_critic/3/comparison.json": {
+      "bytes": 293,
+      "sha256": "3ba00973cc860400904a24a7b53b8404f5d18b9434ff8c78e6299f4cabc08eb9"
+    },
+    "comparison/preoxi/axa_no_critic/3/generation.json": {
+      "bytes": 11551,
+      "sha256": "b7977a77ed12771e69e3e219b3b773436a823e8b77794d1fce9deba5c90b33e3"
+    },
+    "comparison/preoxi/axa_no_critic/3/manual_review.md": {
+      "bytes": 1767,
+      "sha256": "f5d48a296804ad5ba9628d8f8e400c8616964faf3f6eff3e9c0e2c1bb897fa19"
+    },
+    "comparison/preoxi/axa_no_critic/3/model_calls.jsonl": {
+      "bytes": 8457,
+      "sha256": "289ce359a0acf5ecdbb427b9a3bfb264c67aac5227df2c92197f63d23f42b3fa"
+    },
+    "comparison/preoxi/axa_no_critic/3/score.json": {
+      "bytes": 15299,
+      "sha256": "bb54f6b12453f737939d086b868d7a08827403bbfcf7d496620fb12c421f5e56"
+    },
+    "comparison/preoxi/axa_no_critic/3/state.json": {
+      "bytes": 101921,
+      "sha256": "65943d27929baba4236cfd7a7029d582aa155831e886124802162bacdf31cf9c"
+    },
+    "comparison/preoxi/axa_no_critic/3/thread.md": {
+      "bytes": 1467,
+      "sha256": "278c6fb52ecc51bd4e5f12166203dacaa34d731cbb5b385ebc718ab8518a249b"
+    },
+    "comparison/preoxi/axa_no_critic/3/usage.jsonl": {
+      "bytes": 304,
+      "sha256": "9b402515faeb6bdbeae432b4db34c19b6191a28ee2b9f23fe2f59b5792a5b2af"
+    },
+    "comparison/preoxi/codex_fullpaper/1/comparison.json": {
+      "bytes": 297,
+      "sha256": "7684eba8008171c7f1ef9b2db3378e62a7248ce96091cba79436dbf559d16df3"
+    },
+    "comparison/preoxi/codex_fullpaper/1/generation.json": {
+      "bytes": 214,
+      "sha256": "3b36028c18e514c1404a9dcfc996bdf43f405920c8c89eeb6cefdf3b6e0f671e"
+    },
+    "comparison/preoxi/codex_fullpaper/1/provenance.json": {
+      "bytes": 1052,
+      "sha256": "fa849c7ac30a2c37f892731eb34aac0ae9d7a96fafec845c9c0472962ae880f9"
+    },
+    "comparison/preoxi/codex_fullpaper/1/score.json": {
+      "bytes": 15483,
+      "sha256": "fe8780e911727753e9983efe891b7321be9d92a730c9c40db08d8017712b01fe"
+    },
+    "comparison/preoxi/codex_fullpaper/1/state.json": {
+      "bytes": 2419,
+      "sha256": "0f9e6eff05c979528f033fcff94c5f56fb77afb3754cffbdb851fe5cafbe3d4b"
+    },
+    "comparison/preoxi/codex_fullpaper/1/thread.md": {
+      "bytes": 1941,
+      "sha256": "9ae7415d53283914a6a085feafc1a712656f6c0429a79338119e46bb507cd409"
+    },
+    "comparison/preoxi/evidence.json": {
+      "bytes": 34407,
+      "sha256": "e3ed45fee63ef6c25518a2f1824b83288579ce1061e3453330b0f82b6e4ab120"
+    },
+    "comparison/preoxi/reference_score.json": {
+      "bytes": 20002,
+      "sha256": "137c6986330844969f6df121e845189b744c1eb8406f1aa7ecd701c4cdb9f267"
+    },
+    "comparison/preoxi/v1/1/comparison.json": {
+      "bytes": 282,
+      "sha256": "13bc5db414a968159ddb658ded1b142415ff05853a2f916281fb34491c00a3d8"
+    },
+    "comparison/preoxi/v1/1/generation.json": {
+      "bytes": 11603,
+      "sha256": "92fdced9eecf7337b2805265adc345543e0725027432ebd8bd93a85e026ccc56"
+    },
+    "comparison/preoxi/v1/1/manual_review.md": {
+      "bytes": 715,
+      "sha256": "655c8063abbf18276abf604eb9d244a4e9f0055e576a2fd3e906b52b4d7b0c67"
+    },
+    "comparison/preoxi/v1/1/model_calls.jsonl": {
+      "bytes": 15478,
+      "sha256": "144ec7e6c9b10f57ef7e6e4874e976d8cd6d50f9178848e7cf699ec1d685966d"
+    },
+    "comparison/preoxi/v1/1/score.json": {
+      "bytes": 10065,
+      "sha256": "be7e89552f81e5d3e4396d697bcf628d5957a5ae0c9eb4585efda59be8bd65f0"
+    },
+    "comparison/preoxi/v1/1/state.json": {
+      "bytes": 105721,
+      "sha256": "d4a006fc4b11a9005e3f0fb6d27df5cac8f8b6f5730dbe69246b697ea8880952"
+    },
+    "comparison/preoxi/v1/1/thread.md": {
+      "bytes": 379,
+      "sha256": "80827c8fe285e893fe6a38e650a29eb5e57d6d8baf6cad68c78edfd89680c3c6"
+    },
+    "comparison/preoxi/v1/1/usage.jsonl": {
+      "bytes": 905,
+      "sha256": "5e9a18aaa3bb0361c206eb580e6ea119aab39fc7bb7e474cf5df2ae2a94e9df9"
+    },
+    "comparison/preoxi/v1/2/comparison.json": {
+      "bytes": 284,
+      "sha256": "c44620c524c46979e6635b38e202813e9810f5ff130c7c06f02c9f8206c2fd2a"
+    },
+    "comparison/preoxi/v1/2/generation.json": {
+      "bytes": 11603,
+      "sha256": "e661ffbf9fd35e74692d28f8435b8528d675e9e003d177db6094a92f504a0be5"
+    },
+    "comparison/preoxi/v1/2/manual_review.md": {
+      "bytes": 1372,
+      "sha256": "2c739fd6805c0815ae9369ba559e471028a8fb9c14a32ccba35310498ea70566"
+    },
+    "comparison/preoxi/v1/2/model_calls.jsonl": {
+      "bytes": 7257,
+      "sha256": "a53264a0da6969f2003c6dfa0cd7890f8751d04402ab7c1b98ce87a2650fd894"
+    },
+    "comparison/preoxi/v1/2/score.json": {
+      "bytes": 13968,
+      "sha256": "c0e35ab10c0281615314be09958d9b013caca1b9ed6b56f3e53dcad7a3a99c6a"
+    },
+    "comparison/preoxi/v1/2/state.json": {
+      "bytes": 99769,
+      "sha256": "17d04007ea18450ad6e4d5e71d7b75d2d3b0c3ddd95fd99dabc26b694ba2db89"
+    },
+    "comparison/preoxi/v1/2/thread.md": {
+      "bytes": 1054,
+      "sha256": "747e6f39e09a30686a4f4677de52f57126146ff36b707ae70a682ce4b93bfba1"
+    },
+    "comparison/preoxi/v1/2/usage.jsonl": {
+      "bytes": 302,
+      "sha256": "7adaacee5a2d352c7d94ed743c04cf5a2c62ef7b98489ad7d334f2859494477d"
+    },
+    "comparison/preoxi/v1/3/comparison.json": {
+      "bytes": 318,
+      "sha256": "7e4e010d4571ba4897e217abcfdc39527a2e64192811505c70a81a9f9606ac1c"
+    },
+    "comparison/preoxi/v1/3/generation.json": {
+      "bytes": 11619,
+      "sha256": "afdbd66cd93440749717c532439a169a417c12fa3c813de9984d1adc485b1182"
+    },
+    "comparison/preoxi/v1/3/manual_review.md": {
+      "bytes": 852,
+      "sha256": "16b9bcc6447d64c03d21c92725f1c03fef81f497a1094c746bfff599c5c2a2d6"
+    },
+    "comparison/preoxi/v1/3/model_calls.jsonl": {
+      "bytes": 15015,
+      "sha256": "bda1e906383e6af777668fe60059c7325c987adca7797f44c576e7990cad2a69"
+    },
+    "comparison/preoxi/v1/3/state.json": {
+      "bytes": 109722,
+      "sha256": "3f489b2c79d963e0dbedb5c03becab4d98c164a88fcb11c75264d0ec4d654edf"
+    },
+    "comparison/preoxi/v1/3/usage.jsonl": {
+      "bytes": 908,
+      "sha256": "bb87ad09eb7ed5b752b2ac4ea9cf7ed515d7b7d3bd95cc17ea70b3c82f57e20b"
+    },
+    "comparison/prevent/axa_final/1/comparison.json": {
+      "bytes": 290,
+      "sha256": "b306b83546ad0537deeea062dff0180f8d233c3f45eb21e72dc5ff39467f567e"
+    },
+    "comparison/prevent/axa_final/1/generation.json": {
+      "bytes": 11552,
+      "sha256": "4a605c5b7072108a917b5a9253b70f1a6b2d4aee9482cca8c37b8b655df349e6"
+    },
+    "comparison/prevent/axa_final/1/manual_review.md": {
+      "bytes": 6205,
+      "sha256": "12fd519a5ee0d14ce2fea3472be9a7c560c4e67cd7180e9bc903ba96817cc0b6"
+    },
+    "comparison/prevent/axa_final/1/model_calls.jsonl": {
+      "bytes": 21152,
+      "sha256": "2c5fcf4c41fcd35ccc090098b7698ead41fa6200b7e8358b62d470647099e1e7"
+    },
+    "comparison/prevent/axa_final/1/score.json": {
+      "bytes": 16223,
+      "sha256": "d7ad93fd896876aea11b7956347c0713ddce4ef2dbaee42345163005edc0ae4e"
+    },
+    "comparison/prevent/axa_final/1/state.json": {
+      "bytes": 157855,
+      "sha256": "976126131fc39d0c099032fda25d0d271593151ee2d05ddcc421e3f650995f3c"
+    },
+    "comparison/prevent/axa_final/1/thread.md": {
+      "bytes": 1532,
+      "sha256": "2f776ec3e961fc8d5cabd552fb59a9e61dab882500f5f282525d97dac73eaf75"
+    },
+    "comparison/prevent/axa_final/1/usage.jsonl": {
+      "bytes": 455,
+      "sha256": "18251f48916f1a7d0e6a081963345458521afc4da090ec902cb25ac1c64c2922"
+    },
+    "comparison/prevent/axa_final/2/comparison.json": {
+      "bytes": 290,
+      "sha256": "07b9cf07ef471407930d520a83f590fd5fe0412b205923e9c64774a74678fdcb"
+    },
+    "comparison/prevent/axa_final/2/generation.json": {
+      "bytes": 11551,
+      "sha256": "aa5e4f14a84d6b83d7b8a2181d59c1198cd9b4cb371f378118d6e2404acd9737"
+    },
+    "comparison/prevent/axa_final/2/manual_review.md": {
+      "bytes": 6329,
+      "sha256": "62da31bd1aa1f52d011cea89c638ebe8c4e7e21169cc2a0fe3e0de96d8efdde9"
+    },
+    "comparison/prevent/axa_final/2/model_calls.jsonl": {
+      "bytes": 21162,
+      "sha256": "905469bf5eff8545d55c0f8525ad759a5802139f89f2a327c820a0d712433d3b"
+    },
+    "comparison/prevent/axa_final/2/score.json": {
+      "bytes": 14254,
+      "sha256": "4e288505e450e840bab8c4d015cdc7d1e2fca3bdd2a6dd4910d380a1e7924beb"
+    },
+    "comparison/prevent/axa_final/2/state.json": {
+      "bytes": 159556,
+      "sha256": "3eb8bdc1dec4dfd3a448e3c617660f3edb391c36ffe15189df56087ffa17deb2"
+    },
+    "comparison/prevent/axa_final/2/thread.md": {
+      "bytes": 1574,
+      "sha256": "5300985a500b5a1cb5652579868470675f1074add475bef309f24d39c131a9a5"
+    },
+    "comparison/prevent/axa_final/2/usage.jsonl": {
+      "bytes": 458,
+      "sha256": "54becfa671b9dcd7153a5bfee4bcccf48d41796ff6b476c7383ea67b3c222f9b"
+    },
+    "comparison/prevent/axa_final/3/comparison.json": {
+      "bytes": 290,
+      "sha256": "4d866aa13fd1edee6e29de869874db5924bcb6fec50e25f1c0abdc3d655b2981"
+    },
+    "comparison/prevent/axa_final/3/generation.json": {
+      "bytes": 11551,
+      "sha256": "328c7f4ec4e6adb6c6305c3ae269ad52ea125d3baa764985932d3782c70c83ae"
+    },
+    "comparison/prevent/axa_final/3/manual_review.md": {
+      "bytes": 6483,
+      "sha256": "94c32559041ab307e5086dbe6473df0789c910059383e2e6f46d28b7e3156e7a"
+    },
+    "comparison/prevent/axa_final/3/model_calls.jsonl": {
+      "bytes": 21948,
+      "sha256": "b955a4c4d61d0d2257330f72fd41a8f28414d242de1986b78c482967605e823d"
+    },
+    "comparison/prevent/axa_final/3/score.json": {
+      "bytes": 14247,
+      "sha256": "0475ca2e5ffe8ccd9f510e994c4badbe88941fd9f1f7b6a4ae9e53b5d771a9ce"
+    },
+    "comparison/prevent/axa_final/3/state.json": {
+      "bytes": 160852,
+      "sha256": "4bacbefa69cb98f445d11e95b3f142cba46f78e22fe4b0142d77cf48548b2e04"
+    },
+    "comparison/prevent/axa_final/3/thread.md": {
+      "bytes": 1565,
+      "sha256": "70760d5b75b48b3532e106b2863e8ec81698627eafcf3cee170e26349561301c"
+    },
+    "comparison/prevent/axa_final/3/usage.jsonl": {
+      "bytes": 458,
+      "sha256": "ecfc34ea53100e27bfd0b6cc8d9d343770fcaa0ee3b31c1b4dbd8deba39a3c81"
+    },
+    "comparison/prevent/axa_no_critic/1/comparison.json": {
+      "bytes": 294,
+      "sha256": "3058a63f141d4e4039ddf054e6718d6d826de34a61a207077ea727d4bb14d35a"
+    },
+    "comparison/prevent/axa_no_critic/1/generation.json": {
+      "bytes": 11552,
+      "sha256": "ea4de97d4b2e9aa6f7c96386b976494b44b1a0e59a1ec5b2fca9d0d06221190c"
+    },
+    "comparison/prevent/axa_no_critic/1/manual_review.md": {
+      "bytes": 1865,
+      "sha256": "6332780015983b9ef052289d8a943b5344047db916583505625debc5b14658b4"
+    },
+    "comparison/prevent/axa_no_critic/1/model_calls.jsonl": {
+      "bytes": 8966,
+      "sha256": "7c7a233bb4150a6bdf48932e9f4eed73980ca7a76e36623f58e916d5729c33ac"
+    },
+    "comparison/prevent/axa_no_critic/1/score.json": {
+      "bytes": 14247,
+      "sha256": "93ef065a60f43c4de1483562076959c9f0dcf8360781a5e9e450207b460aacbb"
+    },
+    "comparison/prevent/axa_no_critic/1/state.json": {
+      "bytes": 88912,
+      "sha256": "e18d903a0fe1c3fb1350485cd26c7101506b6bf24dd074976a090fce62a484fd"
+    },
+    "comparison/prevent/axa_no_critic/1/thread.md": {
+      "bytes": 1565,
+      "sha256": "70760d5b75b48b3532e106b2863e8ec81698627eafcf3cee170e26349561301c"
+    },
+    "comparison/prevent/axa_no_critic/1/usage.jsonl": {
+      "bytes": 304,
+      "sha256": "f24291c57c2e5c1b2ee7564e78cf52e24f33a0a55ce5a1cdd0e2b9d2c94b0b60"
+    },
+    "comparison/prevent/axa_no_critic/2/comparison.json": {
+      "bytes": 294,
+      "sha256": "cacf65ea3075d968e06e59acf8c5de403f0f74fcb88c61064897ede3dec3893b"
+    },
+    "comparison/prevent/axa_no_critic/2/generation.json": {
+      "bytes": 11552,
+      "sha256": "d0e8211f0f5a9a4c4fafb3ef49c26aced6fba80ba4c8ae9914deeb03a8412057"
+    },
+    "comparison/prevent/axa_no_critic/2/manual_review.md": {
+      "bytes": 1865,
+      "sha256": "6332780015983b9ef052289d8a943b5344047db916583505625debc5b14658b4"
+    },
+    "comparison/prevent/axa_no_critic/2/model_calls.jsonl": {
+      "bytes": 8966,
+      "sha256": "740f2126adfb1cc722124d11d30e4c96785bfec1701d9b9b7e3104820c5ded67"
+    },
+    "comparison/prevent/axa_no_critic/2/score.json": {
+      "bytes": 14247,
+      "sha256": "a3084ed99ee958d3264bf49598af04d97afc30c3fa088357de332ad6ffb2b4cd"
+    },
+    "comparison/prevent/axa_no_critic/2/state.json": {
+      "bytes": 88912,
+      "sha256": "e18d903a0fe1c3fb1350485cd26c7101506b6bf24dd074976a090fce62a484fd"
+    },
+    "comparison/prevent/axa_no_critic/2/thread.md": {
+      "bytes": 1565,
+      "sha256": "70760d5b75b48b3532e106b2863e8ec81698627eafcf3cee170e26349561301c"
+    },
+    "comparison/prevent/axa_no_critic/2/usage.jsonl": {
+      "bytes": 304,
+      "sha256": "f24291c57c2e5c1b2ee7564e78cf52e24f33a0a55ce5a1cdd0e2b9d2c94b0b60"
+    },
+    "comparison/prevent/axa_no_critic/3/comparison.json": {
+      "bytes": 294,
+      "sha256": "39618bfe183926611e2b0a9daccc3090e677ea8d91fb0914a4d5b491d5b3613b"
+    },
+    "comparison/prevent/axa_no_critic/3/generation.json": {
+      "bytes": 11552,
+      "sha256": "cd0c668c1d081b8430fbd630d8ade3120a336445ce06cf934414aa379a9ab19b"
+    },
+    "comparison/prevent/axa_no_critic/3/manual_review.md": {
+      "bytes": 1865,
+      "sha256": "6332780015983b9ef052289d8a943b5344047db916583505625debc5b14658b4"
+    },
+    "comparison/prevent/axa_no_critic/3/model_calls.jsonl": {
+      "bytes": 8965,
+      "sha256": "7d36f3cdbbe131f30a29e545a29199c7cab90a4ca113c95ec04f3ffbcfe315cb"
+    },
+    "comparison/prevent/axa_no_critic/3/score.json": {
+      "bytes": 14247,
+      "sha256": "ee7b0c14223a30396d7a8a2a77a2dda2ed5b61aa53b34d3f4dd76bfb0177f781"
+    },
+    "comparison/prevent/axa_no_critic/3/state.json": {
+      "bytes": 88912,
+      "sha256": "e18d903a0fe1c3fb1350485cd26c7101506b6bf24dd074976a090fce62a484fd"
+    },
+    "comparison/prevent/axa_no_critic/3/thread.md": {
+      "bytes": 1565,
+      "sha256": "70760d5b75b48b3532e106b2863e8ec81698627eafcf3cee170e26349561301c"
+    },
+    "comparison/prevent/axa_no_critic/3/usage.jsonl": {
+      "bytes": 304,
+      "sha256": "f24291c57c2e5c1b2ee7564e78cf52e24f33a0a55ce5a1cdd0e2b9d2c94b0b60"
+    },
+    "comparison/prevent/codex_fullpaper/1/comparison.json": {
+      "bytes": 296,
+      "sha256": "32bbb62cebf35897b958c9e26ae6f05d5ccb84642ff6498088720f98c837a8e6"
+    },
+    "comparison/prevent/codex_fullpaper/1/generation.json": {
+      "bytes": 214,
+      "sha256": "3b36028c18e514c1404a9dcfc996bdf43f405920c8c89eeb6cefdf3b6e0f671e"
+    },
+    "comparison/prevent/codex_fullpaper/1/provenance.json": {
+      "bytes": 1055,
+      "sha256": "1a2260f59d454b99e23730dd27a626286794447870729f63c0ed66c0ddb14b1f"
+    },
+    "comparison/prevent/codex_fullpaper/1/score.json": {
+      "bytes": 17225,
+      "sha256": "f32ab9ef00db9c868691d00afd52ac25729ae94615c54ed803486911db47f536"
+    },
+    "comparison/prevent/codex_fullpaper/1/state.json": {
+      "bytes": 2473,
+      "sha256": "5e1fd6fe1cf16c2729324b51ae3b0c482e0bb79bbb3f68b85930c6b488d45315"
+    },
+    "comparison/prevent/codex_fullpaper/1/thread.md": {
+      "bytes": 1995,
+      "sha256": "f230325d2361294ef38daaeed9a6c9b93c7badf0a04459f1bb31be09e8342e2f"
+    },
+    "comparison/prevent/evidence.json": {
+      "bytes": 34629,
+      "sha256": "73bd914bee719683f5c5ea506b82f19198d08408e5e3cf23013aab4274658838"
+    },
+    "comparison/prevent/reference_score.json": {
+      "bytes": 17668,
+      "sha256": "2aadee05c73da605319776f88449551db0e44e679241ec37aa08191a1aa531bc"
+    },
+    "comparison/prevent/v1/1/comparison.json": {
+      "bytes": 283,
+      "sha256": "c1d5a305a2f9359786533caf9a2672b40f6526c55a3bcba58bb2a21d9418f91b"
+    },
+    "comparison/prevent/v1/1/generation.json": {
+      "bytes": 11604,
+      "sha256": "feca5cf2069ff833fb4cce7cfefa391ee6dfb943c416ca79ebe4dc12b869e7dd"
+    },
+    "comparison/prevent/v1/1/manual_review.md": {
+      "bytes": 1542,
+      "sha256": "940871c86b4d166ee61c98b999ec601a5c6a20bb21e10e369fe2a25785fcdd2e"
+    },
+    "comparison/prevent/v1/1/model_calls.jsonl": {
+      "bytes": 8078,
+      "sha256": "0d3ef9a317984110e94ac0270914832f323f5344349409930438a6e4dac16ac3"
+    },
+    "comparison/prevent/v1/1/score.json": {
+      "bytes": 14239,
+      "sha256": "84a03280906a0ba67d4f69ecf63e2d3ed7775a449955b473db786ff3d8495a8f"
+    },
+    "comparison/prevent/v1/1/state.json": {
+      "bytes": 87087,
+      "sha256": "7ff74c5322a6aab6f09bd442037dd547e7306f065fcdb9b9632494bf97b976fb"
+    },
+    "comparison/prevent/v1/1/thread.md": {
+      "bytes": 1242,
+      "sha256": "fa9009ebb213d5c5b75c570ace1dd125df66cf6a70adbc68c0da1e4e0c9b0e25"
+    },
+    "comparison/prevent/v1/1/usage.jsonl": {
+      "bytes": 299,
+      "sha256": "96be7084cbbea265ed87e78ace7d131832c155fbfa7427b80f7efb5a425b471c"
+    },
+    "comparison/prevent/v1/2/comparison.json": {
+      "bytes": 319,
+      "sha256": "ef925ab25e85257c3a58e9bddf013e95c18871f83040bb247ebf14291145ea19"
+    },
+    "comparison/prevent/v1/2/generation.json": {
+      "bytes": 11621,
+      "sha256": "c75e9ccaaf342733f0b435c2ed84e539a761b0748eed9dd078b348d7e347302e"
+    },
+    "comparison/prevent/v1/2/manual_review.md": {
+      "bytes": 794,
+      "sha256": "1d3efd35e5d7886c5ae88d36085756a7be66f51a9313abcf13620b7e0b010a3f"
+    },
+    "comparison/prevent/v1/2/model_calls.jsonl": {
+      "bytes": 16399,
+      "sha256": "0e327c23edcc04cd13885c0fb46799fe2112b99bf016c91c5d58a4dad3f1a380"
+    },
+    "comparison/prevent/v1/2/state.json": {
+      "bytes": 88932,
+      "sha256": "4d1572c3ea3f1d9857d11e3b680a8fcc4ceba8f9bf54df6776bd4385efbcf45c"
+    },
+    "comparison/prevent/v1/2/usage.jsonl": {
+      "bytes": 905,
+      "sha256": "4c66836427571bd77edb1bade1d5908429850ff2ce8cda8e5fe1413be18ef738"
+    },
+    "comparison/prevent/v1/3/comparison.json": {
+      "bytes": 283,
+      "sha256": "10c5818c202b61b2d69f5246a1c13111be93bef2dc62d9b86431e0d64b9a2871"
+    },
+    "comparison/prevent/v1/3/generation.json": {
+      "bytes": 11604,
+      "sha256": "35623e5e29d4a0852b8744da03ff59fc02cb1c8dbb07436c0ec209ef98591026"
+    },
+    "comparison/prevent/v1/3/manual_review.md": {
+      "bytes": 1765,
+      "sha256": "de242f5ace41e5272ec8c8d6e79c7d2c7812da78dfd4923cc7ce33bcabc8ebce"
+    },
+    "comparison/prevent/v1/3/model_calls.jsonl": {
+      "bytes": 8954,
+      "sha256": "352e735791c4c76bf1853dabf3f7b6e96baa5504d5efc69bb87d5db283a1a204"
+    },
+    "comparison/prevent/v1/3/score.json": {
+      "bytes": 15173,
+      "sha256": "150b9965351737c7d20fff630a206fb5aa7da4d026e4f5f5996055cda48e98d4"
+    },
+    "comparison/prevent/v1/3/state.json": {
+      "bytes": 87599,
+      "sha256": "c920a98fbf5361ddcf3e718822197743ff7f515c95ef5630ebed64706a4cd2d4"
+    },
+    "comparison/prevent/v1/3/thread.md": {
+      "bytes": 1465,
+      "sha256": "163afe919ff4720060eae04f7857e438cf049530619e2be2e235444de9532ece"
+    },
+    "comparison/prevent/v1/3/usage.jsonl": {
+      "bytes": 302,
+      "sha256": "f4417efafe4fe6f31bd4010c62a9d082ebd4d6cbd8d3e776dfde73b18378c105"
+    },
+    "comparison/summary.json": {
+      "bytes": 50150,
+      "sha256": "10396a2cd2916a4b1605072633133245e66ac55a80c099e4b6f2cd365706fb01"
+    },
+    "comparison/summary.md": {
+      "bytes": 7476,
+      "sha256": "58c5ab524fd03f281f53af2f966ecacfcd15e1ba4d47d8d0136afbfaa87907a6"
+    },
+    "comparison/usage_summary.json": {
+      "bytes": 53848,
+      "sha256": "3958ca5e2ca7c82564f60fd18a470b8b570c460de9651c97165df70b54f36f4d"
+    },
+    "comparison/usage_summary.md": {
+      "bytes": 10394,
+      "sha256": "3ef6c32c461b4ace7c38aee3e2e2670b9971b1ac5cd5805f609fec261d8e6f71"
+    },
+    "comparison/usage_trials.csv": {
+      "bytes": 5348,
+      "sha256": "96714116bc6677a15a66fa2d5e577d51e3d4f94354c7ec4b1a74904bf748dcb7"
+    },
+    "comparison/vitamins/axa_final/1/comparison.json": {
+      "bytes": 315,
+      "sha256": "412c9bc3c370f72074c4d85977c1adee5bf3c482c9bc7f8e851d9ef9c4b1eade"
+    },
+    "comparison/vitamins/axa_final/1/error.json": {
+      "bytes": 10350,
+      "sha256": "fd507110f9a22a6df04c76440da9307ea1ba726c2643c3581a66523c263b5908"
+    },
+    "comparison/vitamins/axa_final/1/generation.json": {
+      "bytes": 11743,
+      "sha256": "4646e51ac7c761a298a1093e9ab5a0b4896583d81a8ff55459ef3e9099a75c96"
+    },
+    "comparison/vitamins/axa_final/1/model_calls.jsonl": {
+      "bytes": 48686,
+      "sha256": "f8cedcfd93bfa612173309f8eaa5278a0ae7964371316967db4588e10abbf5c9"
+    },
+    "comparison/vitamins/axa_final/1/usage.jsonl": {
+      "bytes": 1364,
+      "sha256": "9134b885801c00733d89b4726912efff07f22e2d9ae46b27b3920d227395149d"
+    },
+    "comparison/vitamins/axa_final/1/validation_errors.jsonl": {
+      "bytes": 17270,
+      "sha256": "7174c3a3c94bf9919d33ab9354d7b542bd5f26e86b44ec775ebe1aa596be7b94"
+    },
+    "comparison/vitamins/axa_final/2/comparison.json": {
+      "bytes": 315,
+      "sha256": "2cf91f3a46cd68fa9e98ef2309ba8b3869feb369a5cf0300ba4ac4c9f9ed0ca5"
+    },
+    "comparison/vitamins/axa_final/2/error.json": {
+      "bytes": 11251,
+      "sha256": "30e74f1dd9dbe6a0dd55acd3255cd332b6c7c42bd683c6c2708183e22a231712"
+    },
+    "comparison/vitamins/axa_final/2/generation.json": {
+      "bytes": 11917,
+      "sha256": "274d1b628755670d5c31ea7a58ea05374671bbf74ae84cdacc263a405088065d"
+    },
+    "comparison/vitamins/axa_final/2/model_calls.jsonl": {
+      "bytes": 49982,
+      "sha256": "121b178b6c0e3c41eab59da0211e96999c5b07509e033c0aedbaa19e42111659"
+    },
+    "comparison/vitamins/axa_final/2/usage.jsonl": {
+      "bytes": 1366,
+      "sha256": "9984b3825921467f7bcd2725103e2f8bb27fd3fcabd0088fdbdd68bc30dcda92"
+    },
+    "comparison/vitamins/axa_final/2/validation_errors.jsonl": {
+      "bytes": 20103,
+      "sha256": "97c9e671c21d3755d83ef6cf252655d2d2f08a9a1822abdef0d7041a6db1524d"
+    },
+    "comparison/vitamins/axa_final/3/comparison.json": {
+      "bytes": 315,
+      "sha256": "2ff230191e65bf01677f0df65837d78e3fc180b25e2aa2ba0859d17476d0a8db"
+    },
+    "comparison/vitamins/axa_final/3/error.json": {
+      "bytes": 11251,
+      "sha256": "af287b2db3cbc1eaa4533f909a5aad9cc9dc605fc47dc0e4f44757166cf70847"
+    },
+    "comparison/vitamins/axa_final/3/generation.json": {
+      "bytes": 11916,
+      "sha256": "f0a5e21a4848e5c2be3d16b16a6b0a7e3bb6c4c91dd6465c2ca9d76c2bc7be1f"
+    },
+    "comparison/vitamins/axa_final/3/model_calls.jsonl": {
+      "bytes": 49980,
+      "sha256": "58025c5a30e00aeec7b13de24647ad2811e080d42e6ee8916bde959b2133ce8e"
+    },
+    "comparison/vitamins/axa_final/3/usage.jsonl": {
+      "bytes": 1366,
+      "sha256": "9984b3825921467f7bcd2725103e2f8bb27fd3fcabd0088fdbdd68bc30dcda92"
+    },
+    "comparison/vitamins/axa_final/3/validation_errors.jsonl": {
+      "bytes": 20103,
+      "sha256": "97c9e671c21d3755d83ef6cf252655d2d2f08a9a1822abdef0d7041a6db1524d"
+    },
+    "comparison/vitamins/axa_no_critic/1/comparison.json": {
+      "bytes": 319,
+      "sha256": "571bd066594e608c96d208ba9ab16f4889050ee1ac2859291c5b3da37af75776"
+    },
+    "comparison/vitamins/axa_no_critic/1/error.json": {
+      "bytes": 11251,
+      "sha256": "821d4ea6851cee375943f1e93a5881091d4fe2338af5c9378c98602369d40e80"
+    },
+    "comparison/vitamins/axa_no_critic/1/generation.json": {
+      "bytes": 11920,
+      "sha256": "02fcf597038578ffa1552a904822cb49e49b8db0cf23ea67c4bfb682814c5be0"
+    },
+    "comparison/vitamins/axa_no_critic/1/model_calls.jsonl": {
+      "bytes": 49979,
+      "sha256": "0b075c626eed327c5a61d0d640fbcf328e4fcc2ec7142b5cc77d33a5c8664b92"
+    },
+    "comparison/vitamins/axa_no_critic/1/usage.jsonl": {
+      "bytes": 1366,
+      "sha256": "9984b3825921467f7bcd2725103e2f8bb27fd3fcabd0088fdbdd68bc30dcda92"
+    },
+    "comparison/vitamins/axa_no_critic/1/validation_errors.jsonl": {
+      "bytes": 20103,
+      "sha256": "97c9e671c21d3755d83ef6cf252655d2d2f08a9a1822abdef0d7041a6db1524d"
+    },
+    "comparison/vitamins/axa_no_critic/2/comparison.json": {
+      "bytes": 319,
+      "sha256": "82e320485fab16cd2e11858721b6c0216b68646d0779b919aaaebce054b30476"
+    },
+    "comparison/vitamins/axa_no_critic/2/error.json": {
+      "bytes": 11251,
+      "sha256": "377f94717ee0a1889789d6066d7f989e2b971b59ed619087b04e5876b9629c5e"
+    },
+    "comparison/vitamins/axa_no_critic/2/generation.json": {
+      "bytes": 11921,
+      "sha256": "0dc0a2732f70ff43e42ac1d91287e23c05de8e74646fa8a3baef073a004aeb80"
+    },
+    "comparison/vitamins/axa_no_critic/2/model_calls.jsonl": {
+      "bytes": 49982,
+      "sha256": "e3ee43a606d7c1e5fb7553379d7a991fd8957879b37fa4a039c9e1ceaf059d81"
+    },
+    "comparison/vitamins/axa_no_critic/2/usage.jsonl": {
+      "bytes": 1366,
+      "sha256": "9984b3825921467f7bcd2725103e2f8bb27fd3fcabd0088fdbdd68bc30dcda92"
+    },
+    "comparison/vitamins/axa_no_critic/2/validation_errors.jsonl": {
+      "bytes": 20103,
+      "sha256": "97c9e671c21d3755d83ef6cf252655d2d2f08a9a1822abdef0d7041a6db1524d"
+    },
+    "comparison/vitamins/axa_no_critic/3/comparison.json": {
+      "bytes": 319,
+      "sha256": "4a47a091e2f1e60ce2e7a156e424ccd19d27dca41bc39e096c4ad90b48cd4eb8"
+    },
+    "comparison/vitamins/axa_no_critic/3/error.json": {
+      "bytes": 11251,
+      "sha256": "34eade7231f6bcfc13b2a34db6be918f50418601f8b0af07efa31a673a218ffa"
+    },
+    "comparison/vitamins/axa_no_critic/3/generation.json": {
+      "bytes": 11920,
+      "sha256": "35a13dece81944424217b7d11b272fb3e59c152492527ae65d0b5eaf42679eed"
+    },
+    "comparison/vitamins/axa_no_critic/3/model_calls.jsonl": {
+      "bytes": 49983,
+      "sha256": "2b0255fe39ac7356a3ebf88374d422490255a28adb61b57ddb3b06f2b64dca96"
+    },
+    "comparison/vitamins/axa_no_critic/3/usage.jsonl": {
+      "bytes": 1366,
+      "sha256": "9984b3825921467f7bcd2725103e2f8bb27fd3fcabd0088fdbdd68bc30dcda92"
+    },
+    "comparison/vitamins/axa_no_critic/3/validation_errors.jsonl": {
+      "bytes": 20103,
+      "sha256": "97c9e671c21d3755d83ef6cf252655d2d2f08a9a1822abdef0d7041a6db1524d"
+    },
+    "comparison/vitamins/codex_fullpaper/1/comparison.json": {
+      "bytes": 297,
+      "sha256": "3ee15fe366de2ccaa05e39f425741fc8fd0638080785cec4747716e43b91211a"
+    },
+    "comparison/vitamins/codex_fullpaper/1/generation.json": {
+      "bytes": 214,
+      "sha256": "3b36028c18e514c1404a9dcfc996bdf43f405920c8c89eeb6cefdf3b6e0f671e"
+    },
+    "comparison/vitamins/codex_fullpaper/1/provenance.json": {
+      "bytes": 1056,
+      "sha256": "6d7d5e671b5353c44f14e94a921ff2bfe935a74bf11cc43a9eedb4fac19325af"
+    },
+    "comparison/vitamins/codex_fullpaper/1/score.json": {
+      "bytes": 16524,
+      "sha256": "80e381bfff6812c5c6903c4a960f5521fc14399112e8f23fc5421df27a06c6f1"
+    },
+    "comparison/vitamins/codex_fullpaper/1/state.json": {
+      "bytes": 2277,
+      "sha256": "609520aa23ebe316a85bffa6a9f9da1ea87ba2adf23e44991e16f2e1fcf97911"
+    },
+    "comparison/vitamins/codex_fullpaper/1/thread.md": {
+      "bytes": 1799,
+      "sha256": "990a9daccda519ccec7b6260a123bd932447423e504dfd0217c2a5440b0fbd50"
+    },
+    "comparison/vitamins/evidence.json": {
+      "bytes": 33920,
+      "sha256": "d055d1c2b0dcee6b25165cffb770d4637a5fa59c16d2b03c6645c57fb0fe74f9"
+    },
+    "comparison/vitamins/reference_score.json": {
+      "bytes": 30612,
+      "sha256": "710773c6ff2e2240f651de4360f944b722976372092b8c9cfa62bd1a8b22d226"
+    },
+    "comparison/vitamins/v1/1/comparison.json": {
+      "bytes": 320,
+      "sha256": "61446e9244b86460431f74bd191556049d0d792118b0a46510e5a9b1c97eab7e"
+    },
+    "comparison/vitamins/v1/1/generation.json": {
+      "bytes": 11621,
+      "sha256": "8f4ca02cafca11a649b8ea007f6c4b71595d9c08aab6fca4b439e5058294c163"
+    },
+    "comparison/vitamins/v1/1/manual_review.md": {
+      "bytes": 840,
+      "sha256": "3ec1628f599c07b6941620b6f1c57609aa3912c1e3947aa702d31cbd53f9e947"
+    },
+    "comparison/vitamins/v1/1/model_calls.jsonl": {
+      "bytes": 16074,
+      "sha256": "524d2a8ecd653afb28355916ae977cc97689bfa4483452616fcf8e660902b856"
+    },
+    "comparison/vitamins/v1/1/state.json": {
+      "bytes": 101924,
+      "sha256": "e64578471679077d71b9749596f2e30833deec43c7de961fb28c5e4ed947248c"
+    },
+    "comparison/vitamins/v1/1/usage.jsonl": {
+      "bytes": 911,
+      "sha256": "47968daef932e28aae49ec281eced50a64a4908f16b35c128e6ffb6299cb76cf"
+    },
+    "comparison/vitamins/v1/2/comparison.json": {
+      "bytes": 320,
+      "sha256": "6681325fbe53140d673795abf4ef0bc0acabc4dbd7c86f4e94197eb981339a07"
+    },
+    "comparison/vitamins/v1/2/generation.json": {
+      "bytes": 11622,
+      "sha256": "e9c56725709a1701d6b891816057c2098da14c9503bec024f01d18e7a90fb779"
+    },
+    "comparison/vitamins/v1/2/manual_review.md": {
+      "bytes": 1661,
+      "sha256": "50a115ae89e4424dc0f3cdf46a3954c6b4326802446c04e0b09a83df649014e6"
+    },
+    "comparison/vitamins/v1/2/model_calls.jsonl": {
+      "bytes": 23558,
+      "sha256": "467d6b45224d037e7f42ee88bf216105e3bf7147b464d326b4951d845437972a"
+    },
+    "comparison/vitamins/v1/2/state.json": {
+      "bytes": 107031,
+      "sha256": "f2d83a6997203133ae2a7941b83660cbcd682cb520c80c0e87da945208f8ef29"
+    },
+    "comparison/vitamins/v1/2/usage.jsonl": {
+      "bytes": 903,
+      "sha256": "75528c57b04ad156a294535771732ce2d067eb6a71937d819cc52bb2c01c4b23"
+    },
+    "comparison/vitamins/v1/3/comparison.json": {
+      "bytes": 320,
+      "sha256": "272ac9687887bf350d23cdd485dfbbd50c869395b2445f2e2e4447fd55cf436b"
+    },
+    "comparison/vitamins/v1/3/generation.json": {
+      "bytes": 11622,
+      "sha256": "b3d046a722be9c84df41ede54c136dc5b2bb9e7b2c87355e37aad544c36441a0"
+    },
+    "comparison/vitamins/v1/3/manual_review.md": {
+      "bytes": 1190,
+      "sha256": "136ea3d35174cc9b0127e695213f9caf6f0d4b458117f67658e38f8633145bfa"
+    },
+    "comparison/vitamins/v1/3/model_calls.jsonl": {
+      "bytes": 19154,
+      "sha256": "ed30062f9556d711a07c91a7781a733927d39741b63633150cc5b43a5e497a11"
+    },
+    "comparison/vitamins/v1/3/state.json": {
+      "bytes": 104275,
+      "sha256": "e71215421bc2fbf7125e4daded54e8c5dc7a71b0ae045e7b004a5bc2059f1a42"
+    },
+    "comparison/vitamins/v1/3/usage.jsonl": {
+      "bytes": 908,
+      "sha256": "74b4eb3ace20a16b9a1e970379a799041677781511a0fbf94d92cd3ee1ff5973"
+    },
+    "offline-tests.xml": {
+      "bytes": 71160,
+      "sha256": "31f94814921aa35508e771ed9b75d44e91bc4baa9b38f8dccdc761fab9f05204"
+    }
+  }
+}

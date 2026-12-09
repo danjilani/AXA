@@ -1,0 +1,371 @@
+{
+  "key": "8e4c7b59d4df1efe95963bcfa2b978bc0ad08e64e5af6a6c1f5ea810b41dc998",
+  "status": "scored",
+  "score": {
+    "results_relevance": {
+      "score": 5,
+      "reason": "The thread focuses on the primary findings and secondary results but lacks detailed verification of the actual primary results and effect measures. The claim about a 48.9% win ratio is supported, but the thread does not provide the full context of the composite outcome or the individual components, which are critical for a complete understanding. The thread also does not discuss the secondary outcomes in detail, which are important for a comprehensive analysis of the study's relevance.",
+      "chunk_ids": [
+        "P7",
+        "P12"
+      ]
+    },
+    "paper_methodology": {
+      "score": 5,
+      "reason": "The thread provides a general overview of the study design, randomization, and outcomes but lacks specific details about the randomization process, such as the exact allocation concealment methods. The thread also does not mention the interim enrollment or final sample size, which are important for understanding the study's methodology. The thread does not discuss the specific measurements and thresholds used in the CRT-PHR algorithm, which are crucial for understanding the methodology.",
+      "chunk_ids": [
+        "P7",
+        "P10"
+      ]
+    },
+    "thread_organization": {
+      "score": 7,
+      "reason": "The thread progresses coherently from the introduction of the study to the results and conclusions, with a clear structure. However, the thread could benefit from a more detailed explanation of the methodology and a more thorough discussion of the results. The thread is well-organized but could be improved with additional context and analysis.",
+      "chunk_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8",
+        "P9",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16"
+      ]
+    },
+    "clarity": {
+      "score": 8,
+      "reason": "The text is generally clear and precise, with explained terminology and complete sentences. The thread uses clear group and outcome labels, and the language is appropriate for scientifically literate readers. However, the thread could benefit from more detailed explanations of the CRT-PHR algorithm and the specific measurements used in the study.",
+      "chunk_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8",
+        "P9",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16"
+      ]
+    },
+    "engagement": {
+      "score": 6,
+      "reason": "The thread offers an accurate hook and clear stakes, encouraging readers to learn more about the study. However, the thread could benefit from more specific takeaways and a more detailed discussion of the implications of the results. The thread avoids clickbait and exaggerated effects but could provide more context and analysis to enhance engagement.",
+      "chunk_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8",
+        "P9",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16"
+      ]
+    },
+    "evidence_limitations": "The thread explicitly defers independent factual verification to manual review, which is a workflow limitation, not a confirmed factual error. The thread provides a general overview of the study but lacks detailed verification of the actual primary results and effect measures. The thread does not discuss the specific measurements and thresholds used in the CRT-PHR algorithm, which are crucial for understanding the methodology.",
+    "uncapped_scores": {
+      "results_relevance": {
+        "score": 5,
+        "reason": "The thread focuses on the primary findings and secondary results but lacks detailed verification of the actual primary results and effect measures. The claim about a 48.9% win ratio is supported, but the thread does not provide the full context of the composite outcome or the individual components, which are critical for a complete understanding. The thread also does not discuss the secondary outcomes in detail, which are important for a comprehensive analysis of the study's relevance.",
+        "chunk_ids": [
+          "P7",
+          "P12"
+        ]
+      },
+      "paper_methodology": {
+        "score": 5,
+        "reason": "The thread provides a general overview of the study design, randomization, and outcomes but lacks specific details about the randomization process, such as the exact allocation concealment methods. The thread also does not mention the interim enrollment or final sample size, which are important for understanding the study's methodology. The thread does not discuss the specific measurements and thresholds used in the CRT-PHR algorithm, which are crucial for understanding the methodology.",
+        "chunk_ids": [
+          "P7",
+          "P10"
+        ]
+      },
+      "thread_organization": {
+        "score": 7,
+        "reason": "The thread progresses coherently from the introduction of the study to the results and conclusions, with a clear structure. However, the thread could benefit from a more detailed explanation of the methodology and a more thorough discussion of the results. The thread is well-organized but could be improved with additional context and analysis.",
+        "chunk_ids": [
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6",
+          "P7",
+          "P8",
+          "P9",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16"
+        ]
+      },
+      "clarity": {
+        "score": 8,
+        "reason": "The text is generally clear and precise, with explained terminology and complete sentences. The thread uses clear group and outcome labels, and the language is appropriate for scientifically literate readers. However, the thread could benefit from more detailed explanations of the CRT-PHR algorithm and the specific measurements used in the study.",
+        "chunk_ids": [
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6",
+          "P7",
+          "P8",
+          "P9",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16"
+        ]
+      },
+      "engagement": {
+        "score": 6,
+        "reason": "The thread offers an accurate hook and clear stakes, encouraging readers to learn more about the study. However, the thread could benefit from more specific takeaways and a more detailed discussion of the implications of the results. The thread avoids clickbait and exaggerated effects but could provide more context and analysis to enhance engagement.",
+        "chunk_ids": [
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6",
+          "P7",
+          "P8",
+          "P9",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16"
+        ]
+      },
+      "evidence_limitations": "The thread explicitly defers independent factual verification to manual review, which is a workflow limitation, not a confirmed factual error. The thread provides a general overview of the study but lacks detailed verification of the actual primary results and effect measures. The thread does not discuss the specific measurements and thresholds used in the CRT-PHR algorithm, which are crucial for understanding the methodology."
+    },
+    "factuality_audit": {
+      "posts": [
+        {
+          "post_number": 1,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "(1/x) Andromeda-Shock 2 was just published in JAMA and is the most important septic shock trial in the past DECADE.\nThey found that phenotyped resuscitation improves the composite outcome of mortality, vital support, and hospital LOS.\nHere's how you can apply this protocol to your practice 👇",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            },
+            {
+              "claim": "(1/x) Andromeda-Shock 2 was just published in JAMA and is the most important septic shock trial in the past DECADE.\nThey found that phenotyped resuscitation improves the composite outcome of mortality, vital support, and hospital LOS.\nHere's how you can apply this protocol to your practice 👇",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "paper_methodology",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 2,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "(2/x) At the core of AS2 is the concept of ‘microcirculation’ or that hemodynamic interventions we perform should improve tissue level perfusion.\nTo assess this, we can use the validated surrogate capillary refill time that helps approximate what is happening in the microcirculation.\nFull article is here: jamanetwork.com/journals/jama/…",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 3,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "(3/x) Andromeda-Shock 2 RCT used a tiered approach to guide resuscitation, all centered around cap refill time.\nTier 1:\nCheck Cap Refill - if normal, periodic monitoring (you can't be better than normal!!)\nIf abnormal, first check pulse pressure (PP), a surrogate for stroke volume.\nIf narrow PP, check for fluid responsive.\nIf wide PP, check diastolic blood pressure and if <50mmHg, augment with norepinephrine.\nRepeat cap refill serially.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 4,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "(4/x) If after Tier 1 the Cap Refill Time is still abnormal move on to Tier 2 which is echo driven:\n1.  Cardiac dysfunction on echo? Inotropes.\n2.  Fluid responsive? Consider fluid bolus.\n3.  Still hypoperfused despite this? Consider MAP augmentation challenge.\nThe key here is that interventions are performed and then their impact on microcirculation assessed through cap refill time.\nNO empiric 30ml/kg boluses.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 5,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "(5/x) So what did the primary outcome show?\nA reduction in composite of mortality, vital support, and hospital LOS (driven primarily by  vital support)\nDirectly from the abstract: “There were 131 131 wins (48.9%) in the CRT-PHR group vs 112 787 (42.1%) in the usual care group for the hierarchical composite primary outcome, with a win ratio of 1.16 (95%CI, 1.02-1.33; P = .04).”",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 6,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "(6/x) What about secondary outcomes and other key takehomes?\nCRT guided resus patients received less fluid (595 mL vs 847 mL;)\nCRT guided resus patients received more dobutamine (84/684 [12.3%] vs 37/694 [5.3%])\nCRT guided patients had lower CVP and lactate\nCRT guided patients had less FR assessments and received less resuscitative IV fluids\nCRT guided patients had greater improvement in SOFA score over 7 days\nAcross subgroups with greater acuity (high SOFA & lactate) seems to be more of an effect",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 7,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "(7/x) What does this mean for both the management and research of septic shock?\nDespite decades of negative trials, we don’t have to be nihilistic. We CAN improve outcomes, but the key is in phenotyping our interventions to the patient in front of us.\nWe need to STOP performing ‘one-size-fits-all’ trials for a syndrome like sepsis that is so heterogenous.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 8,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "(8/x) How do the results of AS-2 change my practice?\n1.  Assess cap refill time  - if normal, monitor periodically.\n2.  If abnormal, think about SV (e.g. narrow pulse pressure is a low SV surrogate) and if low, consider fluids if fluids responsive. If high pulse pressure and a low diastolic, augment the MAP.\nREPEAT THE CRT SERIALLY.\n3.  If this isn’t working and still abnormal CRT, we need to echo the patient as cardiac dysfunction (and congestion) prevalent. This is a echo (+ VeXUS - our Andromeda-VEXUS paper will help color this in a bit more) and then treat the underlying cardiac dysfunction.\nEmpiric fluid loading (30ml/kg), one-size fits all resuscitation is not the answer in 2025.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 9,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "(9/x) A huge shoutout is needed for all the AS2 investigators, particularly @AndromedaShock @edu_kattan Jan Bakker, Nico Orozco but so many more.\nThey started this study without funding, and with sheer passion managed to get hundreds of centers worldwide to recruit 1500 patients with phenotyped resuscitation. With this passion, funding, support, and collaborators came to support this vision.\nFor my friends and colleagues here on X, please read this study and share broadly as I think it has the potential to change how we resuscitate septic shock!!\nFull article: (the supplement has a ton of incredible stuff too!) jamanetwork.com/journals/jama/…\nSuper excited to start analyzing our Andromeda-VEXUS data not that the embargo is lifted, stay tuned!\n@NephroP @ArgaizR @ThinkingCC @katiewiskar @KiranRikhraj @nickmmark @TheSGEM @emcrit @PulmCrit @john_basmaji @MaratSlessarev @HoosierPocus @Bram_Rochwerg",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 10,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "@AndromedaShock @edu_kattan Pinging a few more to join in the discussion here!!\n@icmteaching @DrAkhilX @cardiacACCP @cliffreid @CharlesLutzMD @FH_Verbrugge @jeffgadsden @CriticalCareNow",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        }
+      ],
+      "major_contradictions": 0,
+      "unsupported_claims": 11,
+      "verification_version": "manual-review-deferred-v1",
+      "verification_deferred": true
+    },
+    "score_caps": [],
+    "review_metadata": {
+      "status": "provisional",
+      "manual_review_required": true,
+      "verification_policy": "manual-review-one-pass-v1"
+    }
+  },
+  "average": 6.2,
+  "elapsed_seconds": 344.2751548999222
+}

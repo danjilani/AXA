@@ -1,0 +1,13 @@
+{
+  "case": "preoxi",
+  "system": "axa_no_critic",
+  "attempt": 2,
+  "generation_status": "finished",
+  "candidate_average": 6.2,
+  "available_draft_average": 6.2,
+  "artifact_status": "valid_final",
+  "reference_average": 6.2,
+  "status": "scored",
+  "win": true,
+  "delta": 0.0
+}

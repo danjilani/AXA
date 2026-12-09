@@ -1,0 +1,335 @@
+{
+  "key": "830a6ed4fcfd8cdf1912b9f2569407b3eb03e4a926b524b885d4e075d239f2fd",
+  "status": "scored",
+  "score": {
+    "results_relevance": {
+      "score": 5,
+      "reason": "The thread focuses on the primary and secondary outcomes of the study, but lacks detailed verification of the actual findings and statistical significance. The thread does not explicitly mention the sample size or power analysis, which are critical for understanding the relevance of the results. The thread also does not discuss the limitations of the study, which are important for assessing the relevance of the findings.",
+      "chunk_ids": [
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8",
+        "P9",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16"
+      ]
+    },
+    "paper_methodology": {
+      "score": 5,
+      "reason": "The thread provides a basic overview of the study design, randomization, and outcomes, but lacks detailed information on the specific methods used, such as the exact preoxygenation protocols and the criteria for patient exclusion. The thread also does not discuss the randomization process in detail, which is important for understanding the methodology.",
+      "chunk_ids": [
+        "P3",
+        "P6",
+        "P12"
+      ]
+    },
+    "thread_organization": {
+      "score": 7,
+      "reason": "The thread progresses coherently from the question to the results and interpretation, but it could benefit from a more structured format, such as clear headings or subheadings. The thread avoids repetition and abrupt sentence splits, but it could improve by providing a more detailed introduction and conclusion.",
+      "chunk_ids": [
+        "P1",
+        "P2",
+        "P16"
+      ]
+    },
+    "clarity": {
+      "score": 8,
+      "reason": "The text is generally readable and precise, with clear group and outcome labels. However, some sentences are somewhat fragmented, and the thread could benefit from more complete sentences and better explanation of technical terms. The thread avoids unnecessary hashtags and unsupported clinical advice.",
+      "chunk_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8",
+        "P9",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16"
+      ]
+    },
+    "engagement": {
+      "score": 6,
+      "reason": "The thread offers an accurate hook and clear stakes, but it could benefit from a more engaging opening that provides context and relevance. The thread avoids clickbait and exaggerated effects, but it could improve by offering more useful takeaways that encourage further reading. The thread does not repeat power/method details excessively.",
+      "chunk_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8",
+        "P9",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16"
+      ]
+    },
+    "evidence_limitations": "The thread explicitly defers to manual verification for several key aspects of the study, including the actual primary findings, sample size, and power analysis. This is a workflow limitation, not a confirmed factual error. The thread does not provide detailed information on the randomization process, preoxygenation protocols, and patient exclusion criteria, which are important for a comprehensive understanding of the methodology.",
+    "uncapped_scores": {
+      "results_relevance": {
+        "score": 5,
+        "reason": "The thread focuses on the primary and secondary outcomes of the study, but lacks detailed verification of the actual findings and statistical significance. The thread does not explicitly mention the sample size or power analysis, which are critical for understanding the relevance of the results. The thread also does not discuss the limitations of the study, which are important for assessing the relevance of the findings.",
+        "chunk_ids": [
+          "P4",
+          "P5",
+          "P6",
+          "P7",
+          "P8",
+          "P9",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16"
+        ]
+      },
+      "paper_methodology": {
+        "score": 5,
+        "reason": "The thread provides a basic overview of the study design, randomization, and outcomes, but lacks detailed information on the specific methods used, such as the exact preoxygenation protocols and the criteria for patient exclusion. The thread also does not discuss the randomization process in detail, which is important for understanding the methodology.",
+        "chunk_ids": [
+          "P3",
+          "P6",
+          "P12"
+        ]
+      },
+      "thread_organization": {
+        "score": 7,
+        "reason": "The thread progresses coherently from the question to the results and interpretation, but it could benefit from a more structured format, such as clear headings or subheadings. The thread avoids repetition and abrupt sentence splits, but it could improve by providing a more detailed introduction and conclusion.",
+        "chunk_ids": [
+          "P1",
+          "P2",
+          "P16"
+        ]
+      },
+      "clarity": {
+        "score": 8,
+        "reason": "The text is generally readable and precise, with clear group and outcome labels. However, some sentences are somewhat fragmented, and the thread could benefit from more complete sentences and better explanation of technical terms. The thread avoids unnecessary hashtags and unsupported clinical advice.",
+        "chunk_ids": [
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6",
+          "P7",
+          "P8",
+          "P9",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16"
+        ]
+      },
+      "engagement": {
+        "score": 6,
+        "reason": "The thread offers an accurate hook and clear stakes, but it could benefit from a more engaging opening that provides context and relevance. The thread avoids clickbait and exaggerated effects, but it could improve by offering more useful takeaways that encourage further reading. The thread does not repeat power/method details excessively.",
+        "chunk_ids": [
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6",
+          "P7",
+          "P8",
+          "P9",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16"
+        ]
+      },
+      "evidence_limitations": "The thread explicitly defers to manual verification for several key aspects of the study, including the actual primary findings, sample size, and power analysis. This is a workflow limitation, not a confirmed factual error. The thread does not provide detailed information on the randomization process, preoxygenation protocols, and patient exclusion criteria, which are important for a comprehensive understanding of the methodology."
+    },
+    "factuality_audit": {
+      "posts": [
+        {
+          "post_number": 1,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "A new study compared noninvasive ventilation vs. oxygen mask during intubation in critically ill patients. What were the key findings?",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            },
+            {
+              "claim": "A new study compared noninvasive ventilation vs. oxygen mask during intubation in critically ill patients. What were the key findings?",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "paper_methodology",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 2,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "The primary outcome was hypoxemia (oxygen saturation <85%) during intubation. Noninvasive ventilation had a 2% higher success rate (99% vs. 97%).",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 3,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Secondary outcomes included the lowest oxygen saturation during intubation. Noninvasive ventilation reduced it by 6.9 percentage points (6.2% vs. 13.2%).",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 4,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Subgroup analysis showed the benefit was greater in patients with higher body mass index. Other factors like age, sex, or chronic conditions didn't significantly affect the outcome.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 5,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "The study included 1,299 patients across two groups. Demographics like age, sex, and race were well-balanced.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 6,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "While the primary outcome was clear, the secondary outcomes and subgroup analysis provide more nuanced insights into the effectiveness of noninvasive ventilation.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 7,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Despite the positive results, the study has limitations. The use of discretion in providing supplemental oxygen could introduce bias.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 8,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "In conclusion, noninvasive ventilation appears effective in reducing hypoxemia during intubation in critically ill patients, but more research is needed to confirm these findings.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        }
+      ],
+      "major_contradictions": 0,
+      "unsupported_claims": 9,
+      "verification_version": "manual-review-deferred-v1",
+      "verification_deferred": true
+    },
+    "score_caps": [],
+    "review_metadata": {
+      "status": "provisional",
+      "manual_review_required": true,
+      "verification_policy": "manual-review-one-pass-v1"
+    }
+  },
+  "average": 6.2,
+  "elapsed_seconds": 285.9714424998965
+}

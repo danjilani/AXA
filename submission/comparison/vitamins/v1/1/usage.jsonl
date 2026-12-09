@@ -1,0 +1,6 @@
+{"usage": [{"input_tokens": 385, "output_tokens": 47, "total_tokens": 432, "input_token_details": {"cache_read": 384}, "output_token_details": {}}]}
+{"usage": [{"input_tokens": 1495, "output_tokens": 329, "total_tokens": 1824, "input_token_details": {"cache_read": 553}, "output_token_details": {}}]}
+{"usage": [{"input_tokens": 1317, "output_tokens": 44, "total_tokens": 1361, "input_token_details": {"cache_read": 358}, "output_token_details": {}}]}
+{"usage": [{"input_tokens": 3102, "output_tokens": 147, "total_tokens": 3249, "input_token_details": {"cache_read": 504}, "output_token_details": {}}]}
+{"usage": [{"input_tokens": 2339, "output_tokens": 40, "total_tokens": 2379, "input_token_details": {"cache_read": 454}, "output_token_details": {}}]}
+{"usage": [{"input_tokens": 3248, "output_tokens": 180, "total_tokens": 3428, "input_token_details": {"cache_read": 4}, "output_token_details": {}}]}

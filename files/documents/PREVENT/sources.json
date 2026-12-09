@@ -1,0 +1,103 @@
+{
+  "paper": "prevent",
+  "title": "Bag-Mask Ventilation during Tracheal Intubation of Critically Ill Adults",
+  "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6423976/",
+  "version": "Published NEJM article (2019); public Broome Docs clinical-education mirror",
+  "selection_note": "Clinical replacement for Hydroclimate Volatility. Full trial-specific thread covers ventilation during induction, oxygenation results, aspiration and interpretation.",
+  "retrieved_at_utc": "2026-11-26T20:24:24.530430+00:00",
+  "paper_info": {
+    "pages": 11,
+    "text_characters": 49164,
+    "extraction_note": "Text extracted from paper.pdf."
+  },
+  "thread": {
+    "author": "IMCrit",
+    "handle": "IM_Crit_",
+    "original_url": "https://x.com/IM_Crit_/status/1961881424908198132",
+    "archive_url": "https://threadreaderapp.com/thread/1961881424908198132.html",
+    "expected_posts": 11,
+    "posts_downloaded": 11,
+    "coverage_status": "complete_archived_thread"
+  },
+  "missing": [
+    {
+      "component": "supplement",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/6423976/bin/NIHMS1523729-supplement-Supplement1.pdf",
+      "reason": "Source returned a non-PDF response: https://pmc.ncbi.nlm.nih.gov/articles/instance/6423976/bin/NIHMS1523729-supplement-Supplement1.pdf"
+    }
+  ],
+  "files": [
+    {
+      "file": "PREVENT/paper/paper.pdf",
+      "source_url": "https://broomedocs.com/wp-content/uploads/2019/03/PreVent.pdf",
+      "bytes": 344888,
+      "sha256": "ac30da6260b1e81b4daaa440fae79e497c9d9002c55102dd6bb98d4564415132"
+    },
+    {
+      "file": "PREVENT/paper/paper.txt",
+      "source_url": "https://broomedocs.com/wp-content/uploads/2019/03/PreVent.pdf",
+      "bytes": 50661,
+      "sha256": "5052f2cedfed67b17c7f51f77377c2faf73ddd93536bb9ee46fa8c2f3e00c940"
+    },
+    {
+      "file": "PREVENT/paper/landing_page.html",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6423976/",
+      "bytes": 241557,
+      "sha256": "ef42726981b9c875caee573a3ce17093efac1cf0ad8615a21cbd6ea53b6c5d27"
+    },
+    {
+      "file": "PREVENT/tweets/thread.html",
+      "source_url": "https://threadreaderapp.com/thread/1961881424908198132.html",
+      "bytes": 50961,
+      "sha256": "154931c7291345e7f5e4f464869726c8558b9c262579fd8181d162410075aa4b"
+    },
+    {
+      "file": "PREVENT/tweets/media/01.jpg",
+      "source_url": "https://pbs.twimg.com/media/GznjDFuXoAAEgvq.jpg",
+      "bytes": 63583,
+      "sha256": "bf028b598a17d4ea6b178c0362edf254d48b87d6ec00e70eee20335dc1b7c5d7"
+    },
+    {
+      "file": "PREVENT/tweets/media/02.jpg",
+      "source_url": "https://pbs.twimg.com/media/GznjDFtXEAAIJeG.jpg",
+      "bytes": 59602,
+      "sha256": "b69c1e1b42484df9632f0453bbff174bf697c778e47eee41c544eed3d2075048"
+    },
+    {
+      "file": "PREVENT/tweets/media/03.jpg",
+      "source_url": "https://pbs.twimg.com/media/Gzn-Hv1WUAA7W3d.jpg",
+      "bytes": 100639,
+      "sha256": "bd81ebc8c96c4bdd9c4e3c21824eab163612aed04e5bca1070529d62b9c309eb"
+    },
+    {
+      "file": "PREVENT/tweets/media/04.jpg",
+      "source_url": "https://pbs.twimg.com/media/Gzn1Fh5W8AACVjE.jpg",
+      "bytes": 86662,
+      "sha256": "6b9904a39bceac41ea97b48b696eda5663094f42d66275230d0adb942d06e87c"
+    },
+    {
+      "file": "PREVENT/README.md",
+      "source_url": null,
+      "bytes": 1203,
+      "sha256": "4c4fb3d0f8443cfa921881fd67cf18e8fd8ed80793e90f78c85ada3dc048a9d8"
+    },
+    {
+      "file": "PREVENT/supplementary/README.md",
+      "source_url": null,
+      "bytes": 137,
+      "sha256": "361cbbdad74b7cbb47ca4ded3cb6e7095dc1e08ced95fa3909985fa054141656"
+    },
+    {
+      "file": "PREVENT/tweets/thread.md",
+      "source_url": null,
+      "bytes": 3290,
+      "sha256": "9870160160bf019035f355598e459fd0b717df40605581518dbe15594eeeb96d"
+    },
+    {
+      "file": "PREVENT/tweets/tweets.json",
+      "source_url": null,
+      "bytes": 5131,
+      "sha256": "3777db584e6907fe45c29bec86761d414c46f88c5ddcc45c2c93a2e2cf9fe38b"
+    }
+  ]
+}

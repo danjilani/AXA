@@ -1,0 +1,13 @@
+{
+  "case": "vitamins",
+  "system": "v1",
+  "attempt": 1,
+  "generation_status": "generation_failed",
+  "candidate_average": null,
+  "available_draft_average": null,
+  "artifact_status": "unscored_or_unavailable",
+  "reference_average": 5.8,
+  "status": "generation_failed",
+  "win": false,
+  "delta": null
+}

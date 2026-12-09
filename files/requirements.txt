@@ -43,3 +43,8 @@ langsmith>=0.4,<1.0
 
 # Offline tests for tools, routing, error handling, and evaluation helpers.
 pytest>=8.3,<10.0
+
+# Local browser UI (no JavaScript build step).
+starlette>=0.49,<2.0
+uvicorn>=0.35,<1.0
+python-multipart>=0.0.20,<1.0

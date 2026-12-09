@@ -1,0 +1,1950 @@
+{
+  "source": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\evaluation_results\\comparison-full-manual-review",
+  "trials": [
+    {
+      "paper": "peptic",
+      "system": "axa_final",
+      "trial": 1,
+      "generation_status": "finished",
+      "generation_seconds": 336.22175140003674,
+      "authoring_seconds": null,
+      "evaluation_seconds": 260.3605945999734,
+      "input_tokens": 11871,
+      "input_tokens_calls": 3,
+      "output_tokens": 1259,
+      "output_tokens_calls": 3,
+      "total_tokens": 13130,
+      "total_tokens_calls": 3,
+      "recorded_calls": 3
+    },
+    {
+      "paper": "peptic",
+      "system": "axa_final",
+      "trial": 2,
+      "generation_status": "finished",
+      "generation_seconds": 257.63598799996544,
+      "authoring_seconds": null,
+      "evaluation_seconds": 274.8428056000266,
+      "input_tokens": 11835,
+      "input_tokens_calls": 3,
+      "output_tokens": 1287,
+      "output_tokens_calls": 3,
+      "total_tokens": 13122,
+      "total_tokens_calls": 3,
+      "recorded_calls": 3
+    },
+    {
+      "paper": "peptic",
+      "system": "axa_final",
+      "trial": 3,
+      "generation_status": "finished",
+      "generation_seconds": 177.41785950004123,
+      "authoring_seconds": null,
+      "evaluation_seconds": 73.17375670000911,
+      "input_tokens": 11835,
+      "input_tokens_calls": 3,
+      "output_tokens": 1295,
+      "output_tokens_calls": 3,
+      "total_tokens": 13130,
+      "total_tokens_calls": 3,
+      "recorded_calls": 3
+    },
+    {
+      "paper": "peptic",
+      "system": "v1",
+      "trial": 1,
+      "generation_status": "finished",
+      "generation_seconds": 77.48557559994515,
+      "authoring_seconds": null,
+      "evaluation_seconds": 269.52936819999013,
+      "input_tokens": 2206,
+      "input_tokens_calls": 2,
+      "output_tokens": 418,
+      "output_tokens_calls": 2,
+      "total_tokens": 2624,
+      "total_tokens_calls": 2,
+      "recorded_calls": 2
+    },
+    {
+      "paper": "peptic",
+      "system": "v1",
+      "trial": 2,
+      "generation_status": "finished",
+      "generation_seconds": 71.66265880002175,
+      "authoring_seconds": null,
+      "evaluation_seconds": 248.79589200008195,
+      "input_tokens": 1977,
+      "input_tokens_calls": 2,
+      "output_tokens": 492,
+      "output_tokens_calls": 2,
+      "total_tokens": 2469,
+      "total_tokens_calls": 2,
+      "recorded_calls": 2
+    },
+    {
+      "paper": "peptic",
+      "system": "v1",
+      "trial": 3,
+      "generation_status": "error",
+      "generation_seconds": 55.18582660006359,
+      "authoring_seconds": null,
+      "evaluation_seconds": null,
+      "input_tokens": 1977,
+      "input_tokens_calls": 2,
+      "output_tokens": 438,
+      "output_tokens_calls": 2,
+      "total_tokens": 2415,
+      "total_tokens_calls": 2,
+      "recorded_calls": 2
+    },
+    {
+      "paper": "peptic",
+      "system": "codex_fullpaper",
+      "trial": 1,
+      "generation_status": "finished",
+      "generation_seconds": null,
+      "authoring_seconds": 70.0,
+      "evaluation_seconds": 226.99018580000848,
+      "input_tokens": null,
+      "input_tokens_calls": 0,
+      "output_tokens": null,
+      "output_tokens_calls": 0,
+      "total_tokens": null,
+      "total_tokens_calls": 0,
+      "recorded_calls": 0
+    },
+    {
+      "paper": "peptic",
+      "system": "axa_no_critic",
+      "trial": 1,
+      "generation_status": "finished",
+      "generation_seconds": 69.07586460001767,
+      "authoring_seconds": null,
+      "evaluation_seconds": 73.3066145000048,
+      "input_tokens": 4091,
+      "input_tokens_calls": 2,
+      "output_tokens": 517,
+      "output_tokens_calls": 2,
+      "total_tokens": 4608,
+      "total_tokens_calls": 2,
+      "recorded_calls": 2
+    },
+    {
+      "paper": "peptic",
+      "system": "axa_no_critic",
+      "trial": 2,
+      "generation_status": "finished",
+      "generation_seconds": 69.35180870001204,
+      "authoring_seconds": null,
+      "evaluation_seconds": 73.12738730001729,
+      "input_tokens": 4091,
+      "input_tokens_calls": 2,
+      "output_tokens": 517,
+      "output_tokens_calls": 2,
+      "total_tokens": 4608,
+      "total_tokens_calls": 2,
+      "recorded_calls": 2
+    },
+    {
+      "paper": "peptic",
+      "system": "axa_no_critic",
+      "trial": 3,
+      "generation_status": "finished",
+      "generation_seconds": 69.15834349999204,
+      "authoring_seconds": null,
+      "evaluation_seconds": 73.21752119995654,
+      "input_tokens": 4091,
+      "input_tokens_calls": 2,
+      "output_tokens": 517,
+      "output_tokens_calls": 2,
+      "total_tokens": 4608,
+      "total_tokens_calls": 2,
+      "recorded_calls": 2
+    },
+    {
+      "paper": "vitamins",
+      "system": "axa_final",
+      "trial": 1,
+      "generation_status": "error",
+      "generation_seconds": 414.5010364999762,
+      "authoring_seconds": null,
+      "evaluation_seconds": null,
+      "input_tokens": 20632,
+      "input_tokens_calls": 9,
+      "output_tokens": 2527,
+      "output_tokens_calls": 9,
+      "total_tokens": 23159,
+      "total_tokens_calls": 9,
+      "recorded_calls": 9
+    },
+    {
+      "paper": "vitamins",
+      "system": "axa_final",
+      "trial": 2,
+      "generation_status": "error",
+      "generation_seconds": 384.30453940003645,
+      "authoring_seconds": null,
+      "evaluation_seconds": null,
+      "input_tokens": 20947,
+      "input_tokens_calls": 9,
+      "output_tokens": 2490,
+      "output_tokens_calls": 9,
+      "total_tokens": 23437,
+      "total_tokens_calls": 9,
+      "recorded_calls": 9
+    },
+    {
+      "paper": "vitamins",
+      "system": "axa_final",
+      "trial": 3,
+      "generation_status": "error",
+      "generation_seconds": 384.6125833999831,
+      "authoring_seconds": null,
+      "evaluation_seconds": null,
+      "input_tokens": 20947,
+      "input_tokens_calls": 9,
+      "output_tokens": 2490,
+      "output_tokens_calls": 9,
+      "total_tokens": 23437,
+      "total_tokens_calls": 9,
+      "recorded_calls": 9
+    },
+    {
+      "paper": "vitamins",
+      "system": "v1",
+      "trial": 1,
+      "generation_status": "generation_failed",
+      "generation_seconds": 207.4238284000894,
+      "authoring_seconds": null,
+      "evaluation_seconds": null,
+      "input_tokens": 11886,
+      "input_tokens_calls": 6,
+      "output_tokens": 787,
+      "output_tokens_calls": 6,
+      "total_tokens": 12673,
+      "total_tokens_calls": 6,
+      "recorded_calls": 6
+    },
+    {
+      "paper": "vitamins",
+      "system": "v1",
+      "trial": 2,
+      "generation_status": "generation_failed",
+      "generation_seconds": 314.42239409999456,
+      "authoring_seconds": null,
+      "evaluation_seconds": null,
+      "input_tokens": 12580,
+      "input_tokens_calls": 6,
+      "output_tokens": 1477,
+      "output_tokens_calls": 6,
+      "total_tokens": 14057,
+      "total_tokens_calls": 6,
+      "recorded_calls": 6
+    },
+    {
+      "paper": "vitamins",
+      "system": "v1",
+      "trial": 3,
+      "generation_status": "generation_failed",
+      "generation_seconds": 253.08420319994912,
+      "authoring_seconds": null,
+      "evaluation_seconds": null,
+      "input_tokens": 13114,
+      "input_tokens_calls": 6,
+      "output_tokens": 1098,
+      "output_tokens_calls": 6,
+      "total_tokens": 14212,
+      "total_tokens_calls": 6,
+      "recorded_calls": 6
+    },
+    {
+      "paper": "vitamins",
+      "system": "codex_fullpaper",
+      "trial": 1,
+      "generation_status": "finished",
+      "generation_seconds": null,
+      "authoring_seconds": 85.168635,
+      "evaluation_seconds": 293.7185952999862,
+      "input_tokens": null,
+      "input_tokens_calls": 0,
+      "output_tokens": null,
+      "output_tokens_calls": 0,
+      "total_tokens": null,
+      "total_tokens_calls": 0,
+      "recorded_calls": 0
+    },
+    {
+      "paper": "vitamins",
+      "system": "axa_no_critic",
+      "trial": 1,
+      "generation_status": "error",
+      "generation_seconds": 383.8780089999782,
+      "authoring_seconds": null,
+      "evaluation_seconds": null,
+      "input_tokens": 20947,
+      "input_tokens_calls": 9,
+      "output_tokens": 2490,
+      "output_tokens_calls": 9,
+      "total_tokens": 23437,
+      "total_tokens_calls": 9,
+      "recorded_calls": 9
+    },
+    {
+      "paper": "vitamins",
+      "system": "axa_no_critic",
+      "trial": 2,
+      "generation_status": "error",
+      "generation_seconds": 386.77492170000914,
+      "authoring_seconds": null,
+      "evaluation_seconds": null,
+      "input_tokens": 20947,
+      "input_tokens_calls": 9,
+      "output_tokens": 2490,
+      "output_tokens_calls": 9,
+      "total_tokens": 23437,
+      "total_tokens_calls": 9,
+      "recorded_calls": 9
+    },
+    {
+      "paper": "vitamins",
+      "system": "axa_no_critic",
+      "trial": 3,
+      "generation_status": "error",
+      "generation_seconds": 384.6605874999659,
+      "authoring_seconds": null,
+      "evaluation_seconds": null,
+      "input_tokens": 20947,
+      "input_tokens_calls": 9,
+      "output_tokens": 2490,
+      "output_tokens_calls": 9,
+      "total_tokens": 23437,
+      "total_tokens_calls": 9,
+      "recorded_calls": 9
+    },
+    {
+      "paper": "andromeda",
+      "system": "axa_final",
+      "trial": 1,
+      "generation_status": "finished",
+      "generation_seconds": 286.2282930999063,
+      "authoring_seconds": null,
+      "evaluation_seconds": 317.48947130003944,
+      "input_tokens": 12479,
+      "input_tokens_calls": 4,
+      "output_tokens": 1301,
+      "output_tokens_calls": 4,
+      "total_tokens": 13780,
+      "total_tokens_calls": 4,
+      "recorded_calls": 4
+    },
+    {
+      "paper": "andromeda",
+      "system": "axa_final",
+      "trial": 2,
+      "generation_status": "finished",
+      "generation_seconds": 271.4194174000295,
+      "authoring_seconds": null,
+      "evaluation_seconds": 308.1922985999845,
+      "input_tokens": 12495,
+      "input_tokens_calls": 4,
+      "output_tokens": 1343,
+      "output_tokens_calls": 4,
+      "total_tokens": 13838,
+      "total_tokens_calls": 4,
+      "recorded_calls": 4
+    },
+    {
+      "paper": "andromeda",
+      "system": "axa_final",
+      "trial": 3,
+      "generation_status": "finished",
+      "generation_seconds": 206.85825800010934,
+      "authoring_seconds": null,
+      "evaluation_seconds": 116.58431089995429,
+      "input_tokens": 12495,
+      "input_tokens_calls": 4,
+      "output_tokens": 1485,
+      "output_tokens_calls": 4,
+      "total_tokens": 13980,
+      "total_tokens_calls": 4,
+      "recorded_calls": 4
+    },
+    {
+      "paper": "andromeda",
+      "system": "v1",
+      "trial": 1,
+      "generation_status": "finished",
+      "generation_seconds": 233.7084638000233,
+      "authoring_seconds": null,
+      "evaluation_seconds": 312.5041301000165,
+      "input_tokens": 10176,
+      "input_tokens_calls": 6,
+      "output_tokens": 1127,
+      "output_tokens_calls": 6,
+      "total_tokens": 11303,
+      "total_tokens_calls": 6,
+      "recorded_calls": 6
+    },
+    {
+      "paper": "andromeda",
+      "system": "v1",
+      "trial": 2,
+      "generation_status": "generation_failed",
+      "generation_seconds": 180.6290469999658,
+      "authoring_seconds": null,
+      "evaluation_seconds": null,
+      "input_tokens": 10138,
+      "input_tokens_calls": 6,
+      "output_tokens": 863,
+      "output_tokens_calls": 6,
+      "total_tokens": 11001,
+      "total_tokens_calls": 6,
+      "recorded_calls": 6
+    },
+    {
+      "paper": "andromeda",
+      "system": "v1",
+      "trial": 3,
+      "generation_status": "generation_failed",
+      "generation_seconds": 140.99920810002368,
+      "authoring_seconds": null,
+      "evaluation_seconds": null,
+      "input_tokens": 10138,
+      "input_tokens_calls": 6,
+      "output_tokens": 862,
+      "output_tokens_calls": 6,
+      "total_tokens": 11000,
+      "total_tokens_calls": 6,
+      "recorded_calls": 6
+    },
+    {
+      "paper": "andromeda",
+      "system": "codex_fullpaper",
+      "trial": 1,
+      "generation_status": "finished",
+      "generation_seconds": null,
+      "authoring_seconds": 35.448856,
+      "evaluation_seconds": 295.55724069999997,
+      "input_tokens": null,
+      "input_tokens_calls": 0,
+      "output_tokens": null,
+      "output_tokens_calls": 0,
+      "total_tokens": null,
+      "total_tokens_calls": 0,
+      "recorded_calls": 0
+    },
+    {
+      "paper": "andromeda",
+      "system": "axa_no_critic",
+      "trial": 1,
+      "generation_status": "finished",
+      "generation_seconds": 76.94815870001912,
+      "authoring_seconds": null,
+      "evaluation_seconds": 116.58608230005484,
+      "input_tokens": 4482,
+      "input_tokens_calls": 3,
+      "output_tokens": 564,
+      "output_tokens_calls": 3,
+      "total_tokens": 5046,
+      "total_tokens_calls": 3,
+      "recorded_calls": 3
+    },
+    {
+      "paper": "andromeda",
+      "system": "axa_no_critic",
+      "trial": 2,
+      "generation_status": "finished",
+      "generation_seconds": 76.82752990000881,
+      "authoring_seconds": null,
+      "evaluation_seconds": 116.50895359995775,
+      "input_tokens": 4482,
+      "input_tokens_calls": 3,
+      "output_tokens": 564,
+      "output_tokens_calls": 3,
+      "total_tokens": 5046,
+      "total_tokens_calls": 3,
+      "recorded_calls": 3
+    },
+    {
+      "paper": "andromeda",
+      "system": "axa_no_critic",
+      "trial": 3,
+      "generation_status": "finished",
+      "generation_seconds": 77.0464093000628,
+      "authoring_seconds": null,
+      "evaluation_seconds": 116.45606759993825,
+      "input_tokens": 4482,
+      "input_tokens_calls": 3,
+      "output_tokens": 564,
+      "output_tokens_calls": 3,
+      "total_tokens": 5046,
+      "total_tokens_calls": 3,
+      "recorded_calls": 3
+    },
+    {
+      "paper": "preoxi",
+      "system": "axa_final",
+      "trial": 1,
+      "generation_status": "finished",
+      "generation_seconds": 299.05000599997584,
+      "authoring_seconds": null,
+      "evaluation_seconds": 285.9714424998965,
+      "input_tokens": 13548,
+      "input_tokens_calls": 3,
+      "output_tokens": 1216,
+      "output_tokens_calls": 3,
+      "total_tokens": 14764,
+      "total_tokens_calls": 3,
+      "recorded_calls": 3
+    },
+    {
+      "paper": "preoxi",
+      "system": "axa_final",
+      "trial": 2,
+      "generation_status": "finished",
+      "generation_seconds": 279.3070594999008,
+      "authoring_seconds": null,
+      "evaluation_seconds": 284.8743522000732,
+      "input_tokens": 13656,
+      "input_tokens_calls": 3,
+      "output_tokens": 1257,
+      "output_tokens_calls": 3,
+      "total_tokens": 14913,
+      "total_tokens_calls": 3,
+      "recorded_calls": 3
+    },
+    {
+      "paper": "preoxi",
+      "system": "axa_final",
+      "trial": 3,
+      "generation_status": "finished",
+      "generation_seconds": 180.31661930005066,
+      "authoring_seconds": null,
+      "evaluation_seconds": 119.46173209999688,
+      "input_tokens": 13656,
+      "input_tokens_calls": 3,
+      "output_tokens": 1262,
+      "output_tokens_calls": 3,
+      "total_tokens": 14918,
+      "total_tokens_calls": 3,
+      "recorded_calls": 3
+    },
+    {
+      "paper": "preoxi",
+      "system": "v1",
+      "trial": 1,
+      "generation_status": "finished",
+      "generation_seconds": 262.6869067000225,
+      "authoring_seconds": null,
+      "evaluation_seconds": 271.10302489995956,
+      "input_tokens": 14913,
+      "input_tokens_calls": 6,
+      "output_tokens": 788,
+      "output_tokens_calls": 6,
+      "total_tokens": 15701,
+      "total_tokens_calls": 6,
+      "recorded_calls": 6
+    },
+    {
+      "paper": "preoxi",
+      "system": "v1",
+      "trial": 2,
+      "generation_status": "finished",
+      "generation_seconds": 61.92475249990821,
+      "authoring_seconds": null,
+      "evaluation_seconds": 309.52585490001366,
+      "input_tokens": 2505,
+      "input_tokens_calls": 2,
+      "output_tokens": 459,
+      "output_tokens_calls": 2,
+      "total_tokens": 2964,
+      "total_tokens_calls": 2,
+      "recorded_calls": 2
+    },
+    {
+      "paper": "preoxi",
+      "system": "v1",
+      "trial": 3,
+      "generation_status": "generation_failed",
+      "generation_seconds": 270.9154376999941,
+      "authoring_seconds": null,
+      "evaluation_seconds": null,
+      "input_tokens": 16708,
+      "input_tokens_calls": 6,
+      "output_tokens": 691,
+      "output_tokens_calls": 6,
+      "total_tokens": 17399,
+      "total_tokens_calls": 6,
+      "recorded_calls": 6
+    },
+    {
+      "paper": "preoxi",
+      "system": "codex_fullpaper",
+      "trial": 1,
+      "generation_status": "finished",
+      "generation_seconds": null,
+      "authoring_seconds": 31.863467,
+      "evaluation_seconds": 294.21525500004645,
+      "input_tokens": null,
+      "input_tokens_calls": 0,
+      "output_tokens": null,
+      "output_tokens_calls": 0,
+      "total_tokens": null,
+      "total_tokens_calls": 0,
+      "recorded_calls": 0
+    },
+    {
+      "paper": "preoxi",
+      "system": "axa_no_critic",
+      "trial": 1,
+      "generation_status": "finished",
+      "generation_seconds": 70.59680619998835,
+      "authoring_seconds": null,
+      "evaluation_seconds": 119.9659947999753,
+      "input_tokens": 4887,
+      "input_tokens_calls": 2,
+      "output_tokens": 490,
+      "output_tokens_calls": 2,
+      "total_tokens": 5377,
+      "total_tokens_calls": 2,
+      "recorded_calls": 2
+    },
+    {
+      "paper": "preoxi",
+      "system": "axa_no_critic",
+      "trial": 2,
+      "generation_status": "finished",
+      "generation_seconds": 68.44393499998841,
+      "authoring_seconds": null,
+      "evaluation_seconds": 119.31965850002598,
+      "input_tokens": 4887,
+      "input_tokens_calls": 2,
+      "output_tokens": 490,
+      "output_tokens_calls": 2,
+      "total_tokens": 5377,
+      "total_tokens_calls": 2,
+      "recorded_calls": 2
+    },
+    {
+      "paper": "preoxi",
+      "system": "axa_no_critic",
+      "trial": 3,
+      "generation_status": "finished",
+      "generation_seconds": 68.99051839997992,
+      "authoring_seconds": null,
+      "evaluation_seconds": 119.4534760999959,
+      "input_tokens": 4887,
+      "input_tokens_calls": 2,
+      "output_tokens": 490,
+      "output_tokens_calls": 2,
+      "total_tokens": 5377,
+      "total_tokens_calls": 2,
+      "recorded_calls": 2
+    },
+    {
+      "paper": "prevent",
+      "system": "axa_final",
+      "trial": 1,
+      "generation_status": "finished",
+      "generation_seconds": 332.07776549994014,
+      "authoring_seconds": null,
+      "evaluation_seconds": 339.4448714000173,
+      "input_tokens": 13138,
+      "input_tokens_calls": 3,
+      "output_tokens": 1329,
+      "output_tokens_calls": 3,
+      "total_tokens": 14467,
+      "total_tokens_calls": 3,
+      "recorded_calls": 3
+    },
+    {
+      "paper": "prevent",
+      "system": "axa_final",
+      "trial": 2,
+      "generation_status": "finished",
+      "generation_seconds": 282.9773187999381,
+      "authoring_seconds": null,
+      "evaluation_seconds": 295.9042872999562,
+      "input_tokens": 13165,
+      "input_tokens_calls": 3,
+      "output_tokens": 1320,
+      "output_tokens_calls": 3,
+      "total_tokens": 14485,
+      "total_tokens_calls": 3,
+      "recorded_calls": 3
+    },
+    {
+      "paper": "prevent",
+      "system": "axa_final",
+      "trial": 3,
+      "generation_status": "finished",
+      "generation_seconds": 195.6980434000725,
+      "authoring_seconds": null,
+      "evaluation_seconds": 105.02482049993705,
+      "input_tokens": 13165,
+      "input_tokens_calls": 3,
+      "output_tokens": 1389,
+      "output_tokens_calls": 3,
+      "total_tokens": 14554,
+      "total_tokens_calls": 3,
+      "recorded_calls": 3
+    },
+    {
+      "paper": "prevent",
+      "system": "v1",
+      "trial": 1,
+      "generation_status": "finished",
+      "generation_seconds": 87.40673469996545,
+      "authoring_seconds": null,
+      "evaluation_seconds": 305.64540100004524,
+      "input_tokens": 2429,
+      "input_tokens_calls": 2,
+      "output_tokens": 499,
+      "output_tokens_calls": 2,
+      "total_tokens": 2928,
+      "total_tokens_calls": 2,
+      "recorded_calls": 2
+    },
+    {
+      "paper": "prevent",
+      "system": "v1",
+      "trial": 2,
+      "generation_status": "generation_failed",
+      "generation_seconds": 238.59064930002205,
+      "authoring_seconds": null,
+      "evaluation_seconds": null,
+      "input_tokens": 13232,
+      "input_tokens_calls": 6,
+      "output_tokens": 780,
+      "output_tokens_calls": 6,
+      "total_tokens": 14012,
+      "total_tokens_calls": 6,
+      "recorded_calls": 6
+    },
+    {
+      "paper": "prevent",
+      "system": "v1",
+      "trial": 3,
+      "generation_status": "finished",
+      "generation_seconds": 72.98448310000822,
+      "authoring_seconds": null,
+      "evaluation_seconds": 323.06220409995876,
+      "input_tokens": 2429,
+      "input_tokens_calls": 2,
+      "output_tokens": 580,
+      "output_tokens_calls": 2,
+      "total_tokens": 3009,
+      "total_tokens_calls": 2,
+      "recorded_calls": 2
+    },
+    {
+      "paper": "prevent",
+      "system": "codex_fullpaper",
+      "trial": 1,
+      "generation_status": "finished",
+      "generation_seconds": null,
+      "authoring_seconds": 103.877821,
+      "evaluation_seconds": 362.7877740999684,
+      "input_tokens": null,
+      "input_tokens_calls": 0,
+      "output_tokens": null,
+      "output_tokens_calls": 0,
+      "total_tokens": null,
+      "total_tokens_calls": 0,
+      "recorded_calls": 0
+    },
+    {
+      "paper": "prevent",
+      "system": "axa_no_critic",
+      "trial": 1,
+      "generation_status": "finished",
+      "generation_seconds": 70.78175050008576,
+      "authoring_seconds": null,
+      "evaluation_seconds": 105.45776650006883,
+      "input_tokens": 4511,
+      "input_tokens_calls": 2,
+      "output_tokens": 527,
+      "output_tokens_calls": 2,
+      "total_tokens": 5038,
+      "total_tokens_calls": 2,
+      "recorded_calls": 2
+    },
+    {
+      "paper": "prevent",
+      "system": "axa_no_critic",
+      "trial": 2,
+      "generation_status": "finished",
+      "generation_seconds": 70.48294339992572,
+      "authoring_seconds": null,
+      "evaluation_seconds": 105.03763869998511,
+      "input_tokens": 4511,
+      "input_tokens_calls": 2,
+      "output_tokens": 527,
+      "output_tokens_calls": 2,
+      "total_tokens": 5038,
+      "total_tokens_calls": 2,
+      "recorded_calls": 2
+    },
+    {
+      "paper": "prevent",
+      "system": "axa_no_critic",
+      "trial": 3,
+      "generation_status": "finished",
+      "generation_seconds": 70.60167849995196,
+      "authoring_seconds": null,
+      "evaluation_seconds": 104.85398179991171,
+      "input_tokens": 4511,
+      "input_tokens_calls": 2,
+      "output_tokens": 527,
+      "output_tokens_calls": 2,
+      "total_tokens": 5038,
+      "total_tokens_calls": 2,
+      "recorded_calls": 2
+    },
+    {
+      "paper": "challenge",
+      "system": "axa_final",
+      "trial": 1,
+      "generation_status": "finished",
+      "generation_seconds": 266.8488184999442,
+      "authoring_seconds": null,
+      "evaluation_seconds": 271.1743365000002,
+      "input_tokens": 12523,
+      "input_tokens_calls": 3,
+      "output_tokens": 1138,
+      "output_tokens_calls": 3,
+      "total_tokens": 13661,
+      "total_tokens_calls": 3,
+      "recorded_calls": 3
+    },
+    {
+      "paper": "challenge",
+      "system": "axa_final",
+      "trial": 2,
+      "generation_status": "finished",
+      "generation_seconds": 249.3912532000104,
+      "authoring_seconds": null,
+      "evaluation_seconds": 312.8189543999033,
+      "input_tokens": 12581,
+      "input_tokens_calls": 3,
+      "output_tokens": 1184,
+      "output_tokens_calls": 3,
+      "total_tokens": 13765,
+      "total_tokens_calls": 3,
+      "recorded_calls": 3
+    },
+    {
+      "paper": "challenge",
+      "system": "axa_final",
+      "trial": 3,
+      "generation_status": "finished",
+      "generation_seconds": 199.14194390003104,
+      "authoring_seconds": null,
+      "evaluation_seconds": 160.09734430001117,
+      "input_tokens": 12581,
+      "input_tokens_calls": 3,
+      "output_tokens": 1417,
+      "output_tokens_calls": 3,
+      "total_tokens": 13998,
+      "total_tokens_calls": 3,
+      "recorded_calls": 3
+    },
+    {
+      "paper": "challenge",
+      "system": "v1",
+      "trial": 1,
+      "generation_status": "generation_failed",
+      "generation_seconds": 265.6558914000634,
+      "authoring_seconds": null,
+      "evaluation_seconds": null,
+      "input_tokens": 16282,
+      "input_tokens_calls": 6,
+      "output_tokens": 606,
+      "output_tokens_calls": 6,
+      "total_tokens": 16888,
+      "total_tokens_calls": 6,
+      "recorded_calls": 6
+    },
+    {
+      "paper": "challenge",
+      "system": "v1",
+      "trial": 2,
+      "generation_status": "generation_failed",
+      "generation_seconds": 312.31925890001,
+      "authoring_seconds": null,
+      "evaluation_seconds": null,
+      "input_tokens": 16932,
+      "input_tokens_calls": 6,
+      "output_tokens": 1020,
+      "output_tokens_calls": 6,
+      "total_tokens": 17952,
+      "total_tokens_calls": 6,
+      "recorded_calls": 6
+    },
+    {
+      "paper": "challenge",
+      "system": "v1",
+      "trial": 3,
+      "generation_status": "generation_failed",
+      "generation_seconds": 336.73357080004644,
+      "authoring_seconds": null,
+      "evaluation_seconds": null,
+      "input_tokens": 16758,
+      "input_tokens_calls": 6,
+      "output_tokens": 1407,
+      "output_tokens_calls": 6,
+      "total_tokens": 18165,
+      "total_tokens_calls": 6,
+      "recorded_calls": 6
+    },
+    {
+      "paper": "challenge",
+      "system": "codex_fullpaper",
+      "trial": 1,
+      "generation_status": "finished",
+      "generation_seconds": null,
+      "authoring_seconds": 29.605911,
+      "evaluation_seconds": 365.4109259999823,
+      "input_tokens": null,
+      "input_tokens_calls": 0,
+      "output_tokens": null,
+      "output_tokens_calls": 0,
+      "total_tokens": null,
+      "total_tokens_calls": 0,
+      "recorded_calls": 0
+    },
+    {
+      "paper": "challenge",
+      "system": "axa_no_critic",
+      "trial": 1,
+      "generation_status": "finished",
+      "generation_seconds": 63.11943770002108,
+      "authoring_seconds": null,
+      "evaluation_seconds": 160.83394309994765,
+      "input_tokens": 4632,
+      "input_tokens_calls": 2,
+      "output_tokens": 449,
+      "output_tokens_calls": 2,
+      "total_tokens": 5081,
+      "total_tokens_calls": 2,
+      "recorded_calls": 2
+    },
+    {
+      "paper": "challenge",
+      "system": "axa_no_critic",
+      "trial": 2,
+      "generation_status": "finished",
+      "generation_seconds": 62.77913969999645,
+      "authoring_seconds": null,
+      "evaluation_seconds": 160.56370820000302,
+      "input_tokens": 4632,
+      "input_tokens_calls": 2,
+      "output_tokens": 449,
+      "output_tokens_calls": 2,
+      "total_tokens": 5081,
+      "total_tokens_calls": 2,
+      "recorded_calls": 2
+    },
+    {
+      "paper": "challenge",
+      "system": "axa_no_critic",
+      "trial": 3,
+      "generation_status": "finished",
+      "generation_seconds": 63.42685990000609,
+      "authoring_seconds": null,
+      "evaluation_seconds": 160.32338080008049,
+      "input_tokens": 4632,
+      "input_tokens_calls": 2,
+      "output_tokens": 449,
+      "output_tokens_calls": 2,
+      "total_tokens": 5081,
+      "total_tokens_calls": 2,
+      "recorded_calls": 2
+    }
+  ],
+  "by_system": {
+    "axa_final": {
+      "trials": 18,
+      "finished_trials": 15,
+      "generation_seconds": {
+        "total": 5004.008554799948,
+        "mean": 278.0004752666638,
+        "observations": 18
+      },
+      "authoring_seconds": {
+        "total": null,
+        "mean": null,
+        "observations": 0
+      },
+      "evaluation_seconds": {
+        "total": 3525.415378899779,
+        "mean": 235.02769192665195,
+        "observations": 15
+      },
+      "input_tokens": {
+        "total": 253549,
+        "mean": 14086.055555555555,
+        "observations": 18
+      },
+      "output_tokens": {
+        "total": 26989,
+        "mean": 1499.388888888889,
+        "observations": 18
+      },
+      "total_tokens": {
+        "total": 280538,
+        "mean": 15585.444444444445,
+        "observations": 18
+      }
+    },
+    "v1": {
+      "trials": 18,
+      "finished_trials": 7,
+      "generation_seconds": {
+        "total": 3443.8188907001168,
+        "mean": 191.32327170556204,
+        "observations": 18
+      },
+      "authoring_seconds": {
+        "total": null,
+        "mean": null,
+        "observations": 0
+      },
+      "evaluation_seconds": {
+        "total": 2040.1658752000658,
+        "mean": 291.4522678857237,
+        "observations": 7
+      },
+      "input_tokens": {
+        "total": 176380,
+        "mean": 9798.888888888889,
+        "observations": 18
+      },
+      "output_tokens": {
+        "total": 14392,
+        "mean": 799.5555555555555,
+        "observations": 18
+      },
+      "total_tokens": {
+        "total": 190772,
+        "mean": 10598.444444444445,
+        "observations": 18
+      }
+    },
+    "codex_fullpaper": {
+      "trials": 6,
+      "finished_trials": 6,
+      "generation_seconds": {
+        "total": null,
+        "mean": null,
+        "observations": 0
+      },
+      "authoring_seconds": {
+        "total": 355.96469,
+        "mean": 59.32744833333334,
+        "observations": 6
+      },
+      "evaluation_seconds": {
+        "total": 1838.6799768999917,
+        "mean": 306.4466628166653,
+        "observations": 6
+      },
+      "input_tokens": {
+        "total": null,
+        "mean": null,
+        "observations": 0
+      },
+      "output_tokens": {
+        "total": null,
+        "mean": null,
+        "observations": 0
+      },
+      "total_tokens": {
+        "total": null,
+        "mean": null,
+        "observations": 0
+      }
+    },
+    "axa_no_critic": {
+      "trials": 18,
+      "finished_trials": 15,
+      "generation_seconds": {
+        "total": 2202.9447022000095,
+        "mean": 122.38581678888941,
+        "observations": 18
+      },
+      "authoring_seconds": {
+        "total": null,
+        "mean": null,
+        "observations": 0
+      },
+      "evaluation_seconds": {
+        "total": 1725.0121749999234,
+        "mean": 115.00081166666156,
+        "observations": 15
+      },
+      "input_tokens": {
+        "total": 130650,
+        "mean": 7258.333333333333,
+        "observations": 18
+      },
+      "output_tokens": {
+        "total": 15111,
+        "mean": 839.5,
+        "observations": 18
+      },
+      "total_tokens": {
+        "total": 145761,
+        "mean": 8097.833333333333,
+        "observations": 18
+      }
+    }
+  },
+  "by_paper_and_system": {
+    "peptic": {
+      "axa_final": {
+        "trials": 3,
+        "finished_trials": 3,
+        "generation_seconds": {
+          "total": 771.2755989000434,
+          "mean": 257.0918663000145,
+          "observations": 3
+        },
+        "authoring_seconds": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        },
+        "evaluation_seconds": {
+          "total": 608.3771569000091,
+          "mean": 202.79238563333638,
+          "observations": 3
+        },
+        "input_tokens": {
+          "total": 35541,
+          "mean": 11847.0,
+          "observations": 3
+        },
+        "output_tokens": {
+          "total": 3841,
+          "mean": 1280.3333333333333,
+          "observations": 3
+        },
+        "total_tokens": {
+          "total": 39382,
+          "mean": 13127.333333333334,
+          "observations": 3
+        }
+      },
+      "v1": {
+        "trials": 3,
+        "finished_trials": 2,
+        "generation_seconds": {
+          "total": 204.3340610000305,
+          "mean": 68.11135366667683,
+          "observations": 3
+        },
+        "authoring_seconds": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        },
+        "evaluation_seconds": {
+          "total": 518.3252602000721,
+          "mean": 259.16263010003604,
+          "observations": 2
+        },
+        "input_tokens": {
+          "total": 6160,
+          "mean": 2053.3333333333335,
+          "observations": 3
+        },
+        "output_tokens": {
+          "total": 1348,
+          "mean": 449.3333333333333,
+          "observations": 3
+        },
+        "total_tokens": {
+          "total": 7508,
+          "mean": 2502.6666666666665,
+          "observations": 3
+        }
+      },
+      "codex_fullpaper": {
+        "trials": 1,
+        "finished_trials": 1,
+        "generation_seconds": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        },
+        "authoring_seconds": {
+          "total": 70.0,
+          "mean": 70.0,
+          "observations": 1
+        },
+        "evaluation_seconds": {
+          "total": 226.99018580000848,
+          "mean": 226.99018580000848,
+          "observations": 1
+        },
+        "input_tokens": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        },
+        "output_tokens": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        },
+        "total_tokens": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        }
+      },
+      "axa_no_critic": {
+        "trials": 3,
+        "finished_trials": 3,
+        "generation_seconds": {
+          "total": 207.58601680002175,
+          "mean": 69.19533893334058,
+          "observations": 3
+        },
+        "authoring_seconds": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        },
+        "evaluation_seconds": {
+          "total": 219.65152299997862,
+          "mean": 73.21717433332621,
+          "observations": 3
+        },
+        "input_tokens": {
+          "total": 12273,
+          "mean": 4091.0,
+          "observations": 3
+        },
+        "output_tokens": {
+          "total": 1551,
+          "mean": 517.0,
+          "observations": 3
+        },
+        "total_tokens": {
+          "total": 13824,
+          "mean": 4608.0,
+          "observations": 3
+        }
+      }
+    },
+    "vitamins": {
+      "axa_final": {
+        "trials": 3,
+        "finished_trials": 0,
+        "generation_seconds": {
+          "total": 1183.4181592999958,
+          "mean": 394.47271976666525,
+          "observations": 3
+        },
+        "authoring_seconds": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        },
+        "evaluation_seconds": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        },
+        "input_tokens": {
+          "total": 62526,
+          "mean": 20842.0,
+          "observations": 3
+        },
+        "output_tokens": {
+          "total": 7507,
+          "mean": 2502.3333333333335,
+          "observations": 3
+        },
+        "total_tokens": {
+          "total": 70033,
+          "mean": 23344.333333333332,
+          "observations": 3
+        }
+      },
+      "v1": {
+        "trials": 3,
+        "finished_trials": 0,
+        "generation_seconds": {
+          "total": 774.9304257000331,
+          "mean": 258.31014190001105,
+          "observations": 3
+        },
+        "authoring_seconds": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        },
+        "evaluation_seconds": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        },
+        "input_tokens": {
+          "total": 37580,
+          "mean": 12526.666666666666,
+          "observations": 3
+        },
+        "output_tokens": {
+          "total": 3362,
+          "mean": 1120.6666666666667,
+          "observations": 3
+        },
+        "total_tokens": {
+          "total": 40942,
+          "mean": 13647.333333333334,
+          "observations": 3
+        }
+      },
+      "codex_fullpaper": {
+        "trials": 1,
+        "finished_trials": 1,
+        "generation_seconds": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        },
+        "authoring_seconds": {
+          "total": 85.168635,
+          "mean": 85.168635,
+          "observations": 1
+        },
+        "evaluation_seconds": {
+          "total": 293.7185952999862,
+          "mean": 293.7185952999862,
+          "observations": 1
+        },
+        "input_tokens": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        },
+        "output_tokens": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        },
+        "total_tokens": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        }
+      },
+      "axa_no_critic": {
+        "trials": 3,
+        "finished_trials": 0,
+        "generation_seconds": {
+          "total": 1155.3135181999533,
+          "mean": 385.1045060666511,
+          "observations": 3
+        },
+        "authoring_seconds": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        },
+        "evaluation_seconds": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        },
+        "input_tokens": {
+          "total": 62841,
+          "mean": 20947.0,
+          "observations": 3
+        },
+        "output_tokens": {
+          "total": 7470,
+          "mean": 2490.0,
+          "observations": 3
+        },
+        "total_tokens": {
+          "total": 70311,
+          "mean": 23437.0,
+          "observations": 3
+        }
+      }
+    },
+    "andromeda": {
+      "axa_final": {
+        "trials": 3,
+        "finished_trials": 3,
+        "generation_seconds": {
+          "total": 764.5059685000451,
+          "mean": 254.83532283334839,
+          "observations": 3
+        },
+        "authoring_seconds": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        },
+        "evaluation_seconds": {
+          "total": 742.2660807999782,
+          "mean": 247.42202693332607,
+          "observations": 3
+        },
+        "input_tokens": {
+          "total": 37469,
+          "mean": 12489.666666666666,
+          "observations": 3
+        },
+        "output_tokens": {
+          "total": 4129,
+          "mean": 1376.3333333333333,
+          "observations": 3
+        },
+        "total_tokens": {
+          "total": 41598,
+          "mean": 13866.0,
+          "observations": 3
+        }
+      },
+      "v1": {
+        "trials": 3,
+        "finished_trials": 1,
+        "generation_seconds": {
+          "total": 555.3367189000128,
+          "mean": 185.1122396333376,
+          "observations": 3
+        },
+        "authoring_seconds": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        },
+        "evaluation_seconds": {
+          "total": 312.5041301000165,
+          "mean": 312.5041301000165,
+          "observations": 1
+        },
+        "input_tokens": {
+          "total": 30452,
+          "mean": 10150.666666666666,
+          "observations": 3
+        },
+        "output_tokens": {
+          "total": 2852,
+          "mean": 950.6666666666666,
+          "observations": 3
+        },
+        "total_tokens": {
+          "total": 33304,
+          "mean": 11101.333333333334,
+          "observations": 3
+        }
+      },
+      "codex_fullpaper": {
+        "trials": 1,
+        "finished_trials": 1,
+        "generation_seconds": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        },
+        "authoring_seconds": {
+          "total": 35.448856,
+          "mean": 35.448856,
+          "observations": 1
+        },
+        "evaluation_seconds": {
+          "total": 295.55724069999997,
+          "mean": 295.55724069999997,
+          "observations": 1
+        },
+        "input_tokens": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        },
+        "output_tokens": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        },
+        "total_tokens": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        }
+      },
+      "axa_no_critic": {
+        "trials": 3,
+        "finished_trials": 3,
+        "generation_seconds": {
+          "total": 230.82209790009074,
+          "mean": 76.94069930003025,
+          "observations": 3
+        },
+        "authoring_seconds": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        },
+        "evaluation_seconds": {
+          "total": 349.55110349995084,
+          "mean": 116.51703449998361,
+          "observations": 3
+        },
+        "input_tokens": {
+          "total": 13446,
+          "mean": 4482.0,
+          "observations": 3
+        },
+        "output_tokens": {
+          "total": 1692,
+          "mean": 564.0,
+          "observations": 3
+        },
+        "total_tokens": {
+          "total": 15138,
+          "mean": 5046.0,
+          "observations": 3
+        }
+      }
+    },
+    "preoxi": {
+      "axa_final": {
+        "trials": 3,
+        "finished_trials": 3,
+        "generation_seconds": {
+          "total": 758.6736847999273,
+          "mean": 252.89122826664243,
+          "observations": 3
+        },
+        "authoring_seconds": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        },
+        "evaluation_seconds": {
+          "total": 690.3075267999666,
+          "mean": 230.10250893332218,
+          "observations": 3
+        },
+        "input_tokens": {
+          "total": 40860,
+          "mean": 13620.0,
+          "observations": 3
+        },
+        "output_tokens": {
+          "total": 3735,
+          "mean": 1245.0,
+          "observations": 3
+        },
+        "total_tokens": {
+          "total": 44595,
+          "mean": 14865.0,
+          "observations": 3
+        }
+      },
+      "v1": {
+        "trials": 3,
+        "finished_trials": 2,
+        "generation_seconds": {
+          "total": 595.5270968999248,
+          "mean": 198.50903229997493,
+          "observations": 3
+        },
+        "authoring_seconds": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        },
+        "evaluation_seconds": {
+          "total": 580.6288797999732,
+          "mean": 290.3144398999866,
+          "observations": 2
+        },
+        "input_tokens": {
+          "total": 34126,
+          "mean": 11375.333333333334,
+          "observations": 3
+        },
+        "output_tokens": {
+          "total": 1938,
+          "mean": 646.0,
+          "observations": 3
+        },
+        "total_tokens": {
+          "total": 36064,
+          "mean": 12021.333333333334,
+          "observations": 3
+        }
+      },
+      "codex_fullpaper": {
+        "trials": 1,
+        "finished_trials": 1,
+        "generation_seconds": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        },
+        "authoring_seconds": {
+          "total": 31.863467,
+          "mean": 31.863467,
+          "observations": 1
+        },
+        "evaluation_seconds": {
+          "total": 294.21525500004645,
+          "mean": 294.21525500004645,
+          "observations": 1
+        },
+        "input_tokens": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        },
+        "output_tokens": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        },
+        "total_tokens": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        }
+      },
+      "axa_no_critic": {
+        "trials": 3,
+        "finished_trials": 3,
+        "generation_seconds": {
+          "total": 208.03125959995668,
+          "mean": 69.34375319998556,
+          "observations": 3
+        },
+        "authoring_seconds": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        },
+        "evaluation_seconds": {
+          "total": 358.7391293999972,
+          "mean": 119.57970979999907,
+          "observations": 3
+        },
+        "input_tokens": {
+          "total": 14661,
+          "mean": 4887.0,
+          "observations": 3
+        },
+        "output_tokens": {
+          "total": 1470,
+          "mean": 490.0,
+          "observations": 3
+        },
+        "total_tokens": {
+          "total": 16131,
+          "mean": 5377.0,
+          "observations": 3
+        }
+      }
+    },
+    "prevent": {
+      "axa_final": {
+        "trials": 3,
+        "finished_trials": 3,
+        "generation_seconds": {
+          "total": 810.7531276999507,
+          "mean": 270.25104256665026,
+          "observations": 3
+        },
+        "authoring_seconds": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        },
+        "evaluation_seconds": {
+          "total": 740.3739791999105,
+          "mean": 246.7913263999702,
+          "observations": 3
+        },
+        "input_tokens": {
+          "total": 39468,
+          "mean": 13156.0,
+          "observations": 3
+        },
+        "output_tokens": {
+          "total": 4038,
+          "mean": 1346.0,
+          "observations": 3
+        },
+        "total_tokens": {
+          "total": 43506,
+          "mean": 14502.0,
+          "observations": 3
+        }
+      },
+      "v1": {
+        "trials": 3,
+        "finished_trials": 2,
+        "generation_seconds": {
+          "total": 398.9818670999957,
+          "mean": 132.99395569999857,
+          "observations": 3
+        },
+        "authoring_seconds": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        },
+        "evaluation_seconds": {
+          "total": 628.707605100004,
+          "mean": 314.353802550002,
+          "observations": 2
+        },
+        "input_tokens": {
+          "total": 18090,
+          "mean": 6030.0,
+          "observations": 3
+        },
+        "output_tokens": {
+          "total": 1859,
+          "mean": 619.6666666666666,
+          "observations": 3
+        },
+        "total_tokens": {
+          "total": 19949,
+          "mean": 6649.666666666667,
+          "observations": 3
+        }
+      },
+      "codex_fullpaper": {
+        "trials": 1,
+        "finished_trials": 1,
+        "generation_seconds": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        },
+        "authoring_seconds": {
+          "total": 103.877821,
+          "mean": 103.877821,
+          "observations": 1
+        },
+        "evaluation_seconds": {
+          "total": 362.7877740999684,
+          "mean": 362.7877740999684,
+          "observations": 1
+        },
+        "input_tokens": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        },
+        "output_tokens": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        },
+        "total_tokens": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        }
+      },
+      "axa_no_critic": {
+        "trials": 3,
+        "finished_trials": 3,
+        "generation_seconds": {
+          "total": 211.86637239996344,
+          "mean": 70.62212413332115,
+          "observations": 3
+        },
+        "authoring_seconds": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        },
+        "evaluation_seconds": {
+          "total": 315.34938699996565,
+          "mean": 105.11646233332188,
+          "observations": 3
+        },
+        "input_tokens": {
+          "total": 13533,
+          "mean": 4511.0,
+          "observations": 3
+        },
+        "output_tokens": {
+          "total": 1581,
+          "mean": 527.0,
+          "observations": 3
+        },
+        "total_tokens": {
+          "total": 15114,
+          "mean": 5038.0,
+          "observations": 3
+        }
+      }
+    },
+    "challenge": {
+      "axa_final": {
+        "trials": 3,
+        "finished_trials": 3,
+        "generation_seconds": {
+          "total": 715.3820155999856,
+          "mean": 238.46067186666187,
+          "observations": 3
+        },
+        "authoring_seconds": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        },
+        "evaluation_seconds": {
+          "total": 744.0906351999147,
+          "mean": 248.0302117333049,
+          "observations": 3
+        },
+        "input_tokens": {
+          "total": 37685,
+          "mean": 12561.666666666666,
+          "observations": 3
+        },
+        "output_tokens": {
+          "total": 3739,
+          "mean": 1246.3333333333333,
+          "observations": 3
+        },
+        "total_tokens": {
+          "total": 41424,
+          "mean": 13808.0,
+          "observations": 3
+        }
+      },
+      "v1": {
+        "trials": 3,
+        "finished_trials": 0,
+        "generation_seconds": {
+          "total": 914.7087211001199,
+          "mean": 304.9029070333733,
+          "observations": 3
+        },
+        "authoring_seconds": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        },
+        "evaluation_seconds": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        },
+        "input_tokens": {
+          "total": 49972,
+          "mean": 16657.333333333332,
+          "observations": 3
+        },
+        "output_tokens": {
+          "total": 3033,
+          "mean": 1011.0,
+          "observations": 3
+        },
+        "total_tokens": {
+          "total": 53005,
+          "mean": 17668.333333333332,
+          "observations": 3
+        }
+      },
+      "codex_fullpaper": {
+        "trials": 1,
+        "finished_trials": 1,
+        "generation_seconds": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        },
+        "authoring_seconds": {
+          "total": 29.605911,
+          "mean": 29.605911,
+          "observations": 1
+        },
+        "evaluation_seconds": {
+          "total": 365.4109259999823,
+          "mean": 365.4109259999823,
+          "observations": 1
+        },
+        "input_tokens": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        },
+        "output_tokens": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        },
+        "total_tokens": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        }
+      },
+      "axa_no_critic": {
+        "trials": 3,
+        "finished_trials": 3,
+        "generation_seconds": {
+          "total": 189.32543730002362,
+          "mean": 63.10847910000788,
+          "observations": 3
+        },
+        "authoring_seconds": {
+          "total": null,
+          "mean": null,
+          "observations": 0
+        },
+        "evaluation_seconds": {
+          "total": 481.72103210003115,
+          "mean": 160.57367736667706,
+          "observations": 3
+        },
+        "input_tokens": {
+          "total": 13896,
+          "mean": 4632.0,
+          "observations": 3
+        },
+        "output_tokens": {
+          "total": 1347,
+          "mean": 449.0,
+          "observations": 3
+        },
+        "total_tokens": {
+          "total": 15243,
+          "mean": 5081.0,
+          "observations": 3
+        }
+      }
+    }
+  },
+  "reference_evaluation_seconds": {
+    "peptic": 363.5459686999675,
+    "vitamins": 334.95625310007017,
+    "andromeda": 344.2751548999222,
+    "preoxi": 334.94945920002647,
+    "prevent": 334.591840100009,
+    "challenge": 362.87561769993044
+  },
+  "judge_log_totals": {
+    "input_tokens": 579541,
+    "output_tokens": 35695,
+    "total_tokens": 615236,
+    "recorded_calls": 49
+  },
+  "averaging": "Arithmetic mean across trials with measurements, including failed trials; not paper-weighted.",
+  "token_scope": "Recorded generation model calls, including in-run planning/critic/repair calls; excludes post-hoc judging.",
+  "judge_scope": "Whole judge log, including references and any historical/repeated calls; not attributable to individual trials."
+}

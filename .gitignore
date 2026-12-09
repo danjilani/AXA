@@ -10,6 +10,7 @@ venv/
 __pycache__/
 *.py[cod]
 .pytest_cache/
+.pytest-tmp*/
 .mypy_cache/
 .ruff_cache/
 .coverage
@@ -17,8 +18,43 @@ __pycache__/
 htmlcov/
 coverage.xml
 
-# Downloaded papers, supplements, reference tweets, media, and baseline posts.
-/files/documents/
+# Only the main texts, references and fixed baselines used by the final experiment.
+# Raw downloads, duplicate PDFs/HTML, media and unrelated corpora stay local.
+/files/documents/**
+!/files/documents/**/
+!/files/documents/README.md
+!/files/documents/PEPTIC/README.md
+!/files/documents/PEPTIC/sources.json
+!/files/documents/PEPTIC/paper/paper.txt
+!/files/documents/PEPTIC/tweets/tweets.json
+!/files/documents/VITAMINS/README.md
+!/files/documents/VITAMINS/sources.json
+!/files/documents/VITAMINS/paper/paper.txt
+!/files/documents/VITAMINS/tweets/tweets.json
+!/files/documents/ADROMEDA-SHOCK-2/README.md
+!/files/documents/ADROMEDA-SHOCK-2/sources.json
+!/files/documents/ADROMEDA-SHOCK-2/paper/paper.txt
+!/files/documents/ADROMEDA-SHOCK-2/tweets/tweets.json
+!/files/documents/PREOXI/README.md
+!/files/documents/PREOXI/sources.json
+!/files/documents/PREOXI/paper/paper.txt
+!/files/documents/PREOXI/tweets/tweets.json
+!/files/documents/PREVENT/README.md
+!/files/documents/PREVENT/sources.json
+!/files/documents/PREVENT/paper/paper.txt
+!/files/documents/PREVENT/tweets/tweets.json
+!/files/documents/CHALLENGE/README.md
+!/files/documents/CHALLENGE/sources.json
+!/files/documents/CHALLENGE/paper/paper.txt
+!/files/documents/CHALLENGE/tweets/tweets.json
+!/files/documents/codex_tweets/PEPTIC.md
+!/files/documents/codex_tweets/VITAMINS.md
+!/files/documents/codex_tweets/ANDROMEDA-SHOCK-2.md
+!/files/documents/codex_tweets/BASELINE_METRICS.md
+!/files/documents/codex_tweets/eight_post_threads/README.md
+!/files/documents/codex_tweets/eight_post_threads/*/state.json
+!/files/documents/codex_tweets/eight_post_threads/*/provenance.json
+!/files/documents/codex_tweets/eight_post_threads/*/thread.md
 
 # Generated trials, evaluation reports, traces, and exported chunks.
 results/
@@ -27,6 +63,8 @@ artifacts/
 logs/
 *.log
 *.jsonl
+/.development_archive/
+/output/
 /files/chunks.json
 /files/.axa-run-*/
 /files/.axa-evaluation-*/
@@ -50,3 +88,6 @@ Desktop.ini
 # Keep source prompts, requirements.txt, Modelfiles, and project documentation.
 # Do not blanket-ignore *.txt, *.json, or *.md: these can be required source files.
 # Already tracked files remain tracked until explicitly removed from Git's index.
+
+# Selected grading evidence is versioned; ordinary run output is not.
+!/submission/**

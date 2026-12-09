@@ -1,0 +1,115 @@
+{
+  "paper": "preoxi",
+  "title": "Noninvasive Ventilation for Preoxygenation during Emergency Intubation",
+  "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11282951/",
+  "version": "Published NEJM article (2024); public Mercury Medical-hosted copy",
+  "selection_note": "Clinical replacement for FlashAttention-2. Full thread discusses the randomized comparison, hypoxemia endpoint, safety, limitations and implications.",
+  "retrieved_at_utc": "2026-11-26T20:24:24.530814+00:00",
+  "paper_info": {
+    "pages": 13,
+    "text_characters": 57954,
+    "extraction_note": "Text extracted from paper.pdf."
+  },
+  "thread": {
+    "author": "IMCrit",
+    "handle": "IM_Crit_",
+    "original_url": "https://x.com/IM_Crit_/status/1962990888172585282",
+    "archive_url": "https://threadreaderapp.com/thread/1962990888172585282.html",
+    "expected_posts": 12,
+    "posts_downloaded": 12,
+    "coverage_status": "complete_archived_thread"
+  },
+  "missing": [
+    {
+      "component": "supplement",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11282951/bin/NIHMS2008683-supplement-Supplemental_Appendix.pdf",
+      "reason": "Source returned a non-PDF response: https://pmc.ncbi.nlm.nih.gov/articles/instance/11282951/bin/NIHMS2008683-supplement-Supplemental_Appendix.pdf"
+    }
+  ],
+  "files": [
+    {
+      "file": "PREOXI/paper/paper.pdf",
+      "source_url": "https://www.mercurymed.com/wp-content/uploads/Noninvasive-Ventilation-for-preoxygenation.pdf",
+      "bytes": 642187,
+      "sha256": "2aed84186a25e478b187859618ab91f58aa9721b08e6d5adf440c76f0339e198"
+    },
+    {
+      "file": "PREOXI/paper/paper.txt",
+      "source_url": "https://www.mercurymed.com/wp-content/uploads/Noninvasive-Ventilation-for-preoxygenation.pdf",
+      "bytes": 59600,
+      "sha256": "754255935106f4b27a3653376737dc218fc705e7020a9123827a75e0a6a4ed21"
+    },
+    {
+      "file": "PREOXI/paper/landing_page.html",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11282951/",
+      "bytes": 272351,
+      "sha256": "f97caea575c6bfbd9c31e34a1eb962faf926534c971cd89af669f08ba3fd16a8"
+    },
+    {
+      "file": "PREOXI/tweets/thread.html",
+      "source_url": "https://threadreaderapp.com/thread/1962990888172585282.html",
+      "bytes": 55132,
+      "sha256": "d86003f6a3c12fe5db0e1df5e8759b87b5497f40949c9f8985590c49d94cf3b7"
+    },
+    {
+      "file": "PREOXI/tweets/media/01.jpg",
+      "source_url": "https://pbs.twimg.com/media/Gz3vCCyW8AAAEtV.jpg",
+      "bytes": 157346,
+      "sha256": "bc121beb5c54e8eb24e452f9172fd5f971ef4693f6fc8217c960d90e52ab6e19"
+    },
+    {
+      "file": "PREOXI/tweets/media/02.jpg",
+      "source_url": "https://pbs.twimg.com/media/Gz3vEKYXYAAkTHV.jpg",
+      "bytes": 119384,
+      "sha256": "92606ef06ae39c37e04bd75992a43ad2ee0ed47164fd27e0b4edeb9451b4a353"
+    },
+    {
+      "file": "PREOXI/tweets/media/03.jpg",
+      "source_url": "https://pbs.twimg.com/media/Gz3vJvAW4AAz5Rj.jpg",
+      "bytes": 37357,
+      "sha256": "57cf0dc2fc96b58ca3161b213d4e273bbd60069751f84d313bcc04a6a20626ed"
+    },
+    {
+      "file": "PREOXI/tweets/media/04.jpg",
+      "source_url": "https://pbs.twimg.com/media/Gz3vUpZXkAEYgbo.jpg",
+      "bytes": 197176,
+      "sha256": "37d2dfc9dde515bebc8a229a95677014abd2a7d062c0cd14fd9b2bfd86b65c81"
+    },
+    {
+      "file": "PREOXI/tweets/media/05.jpg",
+      "source_url": "https://pbs.twimg.com/media/Gz3wCKjWwAArUp7.jpg",
+      "bytes": 58602,
+      "sha256": "378200d6fad35180c7b8b2613bd3a729fa8a3f06cb1db0ed1cafc9785b32f6d7"
+    },
+    {
+      "file": "PREOXI/tweets/media/06.jpg",
+      "source_url": "https://pbs.twimg.com/media/Gz3wXwhWIAAyrI8.jpg",
+      "bytes": 70945,
+      "sha256": "f742e6bd77826728bf1d9e885203a1f813058de9ab4ac9ef655f13d0eba1ad82"
+    },
+    {
+      "file": "PREOXI/README.md",
+      "source_url": null,
+      "bytes": 1176,
+      "sha256": "02d648c32ced02e2153eff03dab56b41bc837121f56f02dd4e47ffe6a5ee5f68"
+    },
+    {
+      "file": "PREOXI/supplementary/README.md",
+      "source_url": null,
+      "bytes": 137,
+      "sha256": "361cbbdad74b7cbb47ca4ded3cb6e7095dc1e08ced95fa3909985fa054141656"
+    },
+    {
+      "file": "PREOXI/tweets/thread.md",
+      "source_url": null,
+      "bytes": 4095,
+      "sha256": "3b8b3ff453ffa27ba630f8e3dfe972840a258fbb1078fc44245ad595d5849ae9"
+    },
+    {
+      "file": "PREOXI/tweets/tweets.json",
+      "source_url": null,
+      "bytes": 6347,
+      "sha256": "006d7f2272fd1f85c21a01663ae41778a29d90f68da70d2863cec4a2b6e0787a"
+    }
+  ]
+}

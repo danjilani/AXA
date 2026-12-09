@@ -1,0 +1,293 @@
+{
+  "key": "20bc3ab24b21065d3e95afc9766e0a6f279c68b51f37dfc51a62a2e5aba59ed5",
+  "status": "scored",
+  "score": {
+    "results_relevance": {
+      "score": 5,
+      "reason": "Post 1 factuality cap 5: Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error. The thread accurately describes the primary findings of the study, including the reduction in disease-free survival and overall survival. However, it does not provide detailed information on the statistical significance or the specific groups involved, which are critical for a full understanding of the results.",
+      "chunk_ids": [
+        "P10",
+        "P12"
+      ]
+    },
+    "paper_methodology": {
+      "score": 5,
+      "reason": "The thread outlines the randomized trial design and the primary endpoint, but it does not provide sufficient detail on the randomization process, sample size calculations, or the specific interventions used. The thread also does not mention the follow-up period or the specific subgroups analyzed.",
+      "chunk_ids": [
+        "P4",
+        "P6",
+        "P12"
+      ]
+    },
+    "thread_organization": {
+      "score": 7,
+      "reason": "The thread progresses coherently from the context and question to the results and limitations, with a clear structure. However, it could benefit from a more explicit introduction and conclusion to enhance its overall organization.",
+      "chunk_ids": [
+        "P1",
+        "P12",
+        "P13"
+      ]
+    },
+    "clarity": {
+      "score": 8,
+      "reason": "The text is generally readable and precise, with clear group and outcome labels. However, some sentences are split into multiple posts, which can make the thread less fluid. The thread avoids clickbait and unsupported clinical advice.",
+      "chunk_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8",
+        "P9",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16"
+      ]
+    },
+    "engagement": {
+      "score": 6,
+      "reason": "The thread offers a clear hook and stakes, and it provides useful takeaways. However, it could benefit from a more engaging opening and a stronger conclusion to encourage further reading. The thread avoids exaggeration and unwarranted certainty.",
+      "chunk_ids": [
+        "P1",
+        "P12",
+        "P13"
+      ]
+    },
+    "evidence_limitations": "The thread defers to manual verification for key factual claims, which is noted in the claim verification. However, this deferral does not provide a definitive proof of factual accuracy. The thread avoids unsupported claims and provides useful information, but it lacks detailed methodological and statistical information that would enhance its credibility.",
+    "uncapped_scores": {
+      "results_relevance": {
+        "score": 6,
+        "reason": "The thread accurately describes the primary findings of the study, including the reduction in disease-free survival and overall survival. However, it does not provide detailed information on the statistical significance or the specific groups involved, which are critical for a full understanding of the results.",
+        "chunk_ids": [
+          "P10",
+          "P12"
+        ]
+      },
+      "paper_methodology": {
+        "score": 5,
+        "reason": "The thread outlines the randomized trial design and the primary endpoint, but it does not provide sufficient detail on the randomization process, sample size calculations, or the specific interventions used. The thread also does not mention the follow-up period or the specific subgroups analyzed.",
+        "chunk_ids": [
+          "P4",
+          "P6",
+          "P12"
+        ]
+      },
+      "thread_organization": {
+        "score": 7,
+        "reason": "The thread progresses coherently from the context and question to the results and limitations, with a clear structure. However, it could benefit from a more explicit introduction and conclusion to enhance its overall organization.",
+        "chunk_ids": [
+          "P1",
+          "P12",
+          "P13"
+        ]
+      },
+      "clarity": {
+        "score": 8,
+        "reason": "The text is generally readable and precise, with clear group and outcome labels. However, some sentences are split into multiple posts, which can make the thread less fluid. The thread avoids clickbait and unsupported clinical advice.",
+        "chunk_ids": [
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6",
+          "P7",
+          "P8",
+          "P9",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16"
+        ]
+      },
+      "engagement": {
+        "score": 6,
+        "reason": "The thread offers a clear hook and stakes, and it provides useful takeaways. However, it could benefit from a more engaging opening and a stronger conclusion to encourage further reading. The thread avoids exaggeration and unwarranted certainty.",
+        "chunk_ids": [
+          "P1",
+          "P12",
+          "P13"
+        ]
+      },
+      "evidence_limitations": "The thread defers to manual verification for key factual claims, which is noted in the claim verification. However, this deferral does not provide a definitive proof of factual accuracy. The thread avoids unsupported claims and provides useful information, but it lacks detailed methodological and statistical information that would enhance its credibility."
+    },
+    "factuality_audit": {
+      "posts": [
+        {
+          "post_number": 1,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "A new study compared exercise programs to health education for colon cancer survivors. What did they find?",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            },
+            {
+              "claim": "A new study compared exercise programs to health education for colon cancer survivors. What did they find?",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "paper_methodology",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 2,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "The trial aimed to detect a significant difference in disease-free survival. They used a large sample size to ensure statistical power.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 3,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Key results showed that the exercise group had a 28% lower risk of disease recurrence or death compared to the health-education group. This was statistically significant.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 4,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Exercise also improved physical functioning, with better scores on the SF-36 survey. However, the improvement was not as dramatic as the survival benefit.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 5,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Limitations include the fact that the study only followed participants for 5 years, and some subgroups showed less pronounced benefits.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 6,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Despite these limitations, the results suggest that exercise programs could be a valuable addition to standard care for colon cancer survivors.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 7,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "The study was well-designed, with clear endpoints and a robust statistical analysis. However, longer follow-up might reveal more about the long-term benefits.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 8,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "In conclusion, while the study provides strong evidence for exercise's role in improving survival, more research is needed to fully understand its long-term effects.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        }
+      ],
+      "major_contradictions": 0,
+      "unsupported_claims": 9,
+      "verification_version": "manual-review-deferred-v1",
+      "verification_deferred": true
+    },
+    "score_caps": [
+      {
+        "criterion": "results_relevance",
+        "cap": 5,
+        "post_number": 1
+      }
+    ],
+    "review_metadata": {
+      "status": "provisional",
+      "manual_review_required": true,
+      "verification_policy": "manual-review-one-pass-v1"
+    }
+  },
+  "average": 6.2,
+  "elapsed_seconds": 271.1743365000002
+}

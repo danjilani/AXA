@@ -1,0 +1,3 @@
+{"usage": [{"input_tokens": 474, "output_tokens": 55, "total_tokens": 529, "input_token_details": {"cache_read": 473}, "output_token_details": {}}]}
+{"usage": [{"input_tokens": 4037, "output_tokens": 472, "total_tokens": 4509, "input_token_details": {"cache_read": 4036}, "output_token_details": {}}]}
+{"usage": [{"input_tokens": 8654, "output_tokens": 862, "total_tokens": 9516, "input_token_details": {"cache_read": 8653}, "output_token_details": {}}]}

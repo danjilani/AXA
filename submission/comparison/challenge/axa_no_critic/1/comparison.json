@@ -1,0 +1,13 @@
+{
+  "case": "challenge",
+  "system": "axa_no_critic",
+  "attempt": 1,
+  "generation_status": "finished",
+  "candidate_average": 5.8,
+  "available_draft_average": 5.8,
+  "artifact_status": "valid_final",
+  "reference_average": 6.2,
+  "status": "scored",
+  "win": false,
+  "delta": -0.4
+}

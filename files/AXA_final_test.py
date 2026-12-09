@@ -1,4 +1,4 @@
-"""Twenty development evaluation cases; see FINAL_EVALUATION.md for PASS rules.
+"""Twenty development evaluation cases; see ../docs/EVALUATION_CASES.md for PASS rules.
 
 Default: scripted models, real graph/SQLite/retrieval/MCP. No Ollama required.
 Case 18 can grade an actual saved thread using --axa-peptic-state PATH.

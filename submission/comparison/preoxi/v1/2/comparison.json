@@ -1,0 +1,13 @@
+{
+  "case": "preoxi",
+  "system": "v1",
+  "attempt": 2,
+  "generation_status": "finished",
+  "candidate_average": 5.4,
+  "available_draft_average": 5.4,
+  "artifact_status": "valid_final",
+  "reference_average": 6.2,
+  "status": "scored",
+  "win": false,
+  "delta": -0.8
+}

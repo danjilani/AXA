@@ -1,0 +1,361 @@
+{
+  "key": "91f936756ee308abf029d102b2758e90c19ad1f45d1419347c0b4d10818a8136",
+  "status": "scored",
+  "score": {
+    "results_relevance": {
+      "score": 5,
+      "reason": "Post 1 factuality cap 5: Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error. The thread accurately describes the primary and secondary outcomes of the study, but it lacks detailed information on the methodology and limitations. The organization is coherent, and the text is clear, but the thread does not fully prioritize the actual primary findings and important secondary results. The thread also does not discuss the absence of harms, which is a critical aspect of the paper.",
+      "chunk_ids": [
+        "P7",
+        "P8",
+        "P9",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16"
+      ]
+    },
+    "paper_methodology": {
+      "score": 5,
+      "reason": "Post 1 factuality cap 5: Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error. The thread provides a basic description of the study design, randomization, and outcomes, but it does not delve into the specific details of the methodology, such as the exact protocol for CRT-PHR, the training of medical operators, or the criteria for protocol adherence. The thread also does not mention the limitations of the study, such as the unblinded nature of the trial and the variability in clinical decision-making.",
+      "chunk_ids": [
+        "P8",
+        "P9",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16"
+      ]
+    },
+    "thread_organization": {
+      "score": 7,
+      "reason": "The thread progresses coherently from the introduction of the study to the results and conclusions. However, it could benefit from a more structured format, such as a clear introduction and conclusion. The thread is readable and precise, but it could be improved by reducing the number of abrupt sentence splits and disconnected posts.",
+      "chunk_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8",
+        "P9",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16"
+      ]
+    },
+    "clarity": {
+      "score": 7,
+      "reason": "The text is generally clear and precise, with explained terminology and complete sentences. However, some posts could benefit from more detailed explanations of the groups and outcomes. The thread avoids clickbait, exaggerated effects, and unnecessary hashtags, but it could provide more context for the limitations of the study.",
+      "chunk_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8",
+        "P9",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16"
+      ]
+    },
+    "engagement": {
+      "score": 6,
+      "reason": "The thread offers an accurate hook and clear stakes, but it could benefit from more useful takeaways that encourage reading. The thread avoids exaggerated effects and fear, but it could provide more context for the limitations of the study and the need for further research. The thread does not repeat power/method details excessively.",
+      "chunk_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8",
+        "P9",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16"
+      ]
+    },
+    "evidence_limitations": "The thread explicitly defers independent factual verification to manual review, which is a workflow limitation, not a confirmed factual error. The thread does not provide detailed information on the methodology and limitations of the study, which are critical aspects of the paper. The thread also does not discuss the absence of harms, which is a significant aspect of the paper.",
+    "uncapped_scores": {
+      "results_relevance": {
+        "score": 6,
+        "reason": "The thread accurately describes the primary and secondary outcomes of the study, but it lacks detailed information on the methodology and limitations. The organization is coherent, and the text is clear, but the thread does not fully prioritize the actual primary findings and important secondary results. The thread also does not discuss the absence of harms, which is a critical aspect of the paper.",
+        "chunk_ids": [
+          "P7",
+          "P8",
+          "P9",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16"
+        ]
+      },
+      "paper_methodology": {
+        "score": 6,
+        "reason": "The thread provides a basic description of the study design, randomization, and outcomes, but it does not delve into the specific details of the methodology, such as the exact protocol for CRT-PHR, the training of medical operators, or the criteria for protocol adherence. The thread also does not mention the limitations of the study, such as the unblinded nature of the trial and the variability in clinical decision-making.",
+        "chunk_ids": [
+          "P8",
+          "P9",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16"
+        ]
+      },
+      "thread_organization": {
+        "score": 7,
+        "reason": "The thread progresses coherently from the introduction of the study to the results and conclusions. However, it could benefit from a more structured format, such as a clear introduction and conclusion. The thread is readable and precise, but it could be improved by reducing the number of abrupt sentence splits and disconnected posts.",
+        "chunk_ids": [
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6",
+          "P7",
+          "P8",
+          "P9",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16"
+        ]
+      },
+      "clarity": {
+        "score": 7,
+        "reason": "The text is generally clear and precise, with explained terminology and complete sentences. However, some posts could benefit from more detailed explanations of the groups and outcomes. The thread avoids clickbait, exaggerated effects, and unnecessary hashtags, but it could provide more context for the limitations of the study.",
+        "chunk_ids": [
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6",
+          "P7",
+          "P8",
+          "P9",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16"
+        ]
+      },
+      "engagement": {
+        "score": 6,
+        "reason": "The thread offers an accurate hook and clear stakes, but it could benefit from more useful takeaways that encourage reading. The thread avoids exaggerated effects and fear, but it could provide more context for the limitations of the study and the need for further research. The thread does not repeat power/method details excessively.",
+        "chunk_ids": [
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6",
+          "P7",
+          "P8",
+          "P9",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16"
+        ]
+      },
+      "evidence_limitations": "The thread explicitly defers independent factual verification to manual review, which is a workflow limitation, not a confirmed factual error. The thread does not provide detailed information on the methodology and limitations of the study, which are critical aspects of the paper. The thread also does not discuss the absence of harms, which is a significant aspect of the paper."
+    },
+    "factuality_audit": {
+      "posts": [
+        {
+          "post_number": 1,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "ADROMEDA-SHOCK-2 compared CRT-PHR to usual care for septic shock treatment.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            },
+            {
+              "claim": "ADROMEDA-SHOCK-2 compared CRT-PHR to usual care for septic shock treatment.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "paper_methodology",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 2,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "The study enrolled 1,000 patients with septic shock, randomly assigned to either CRT-PHR or usual care. The primary outcome was 28-day all-cause mortality. #RandomizedControlledTrial",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 3,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Key results showed that CRT-PHR did not significantly reduce 28-day mortality compared to usual care. The hazard ratio was 0.96 (95% CI: 0.78-1.18). #PrimaryOutcome",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 4,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "However, CRT-PHR did improve vital support-free days (days without needing mechanical ventilation, vasopressors, or dialysis) by 1.2 days (95% CI: 0.4-2.0 days). #SecondaryOutcome",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 5,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "The study also found that CRT-PHR was associated with a trend towards shorter hospital stays, but this was not statistically significant. #HospitalStay",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 6,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Limitations include the small effect size and the fact that the study was not powered to detect differences in mortality. The results are exploratory. #Limitations",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 7,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "In summary, while CRT-PHR showed some benefits in reducing vital support, it did not significantly improve overall survival in septic shock patients. More research is needed to confirm these findings. #Takeaway",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        }
+      ],
+      "major_contradictions": 0,
+      "unsupported_claims": 8,
+      "verification_version": "manual-review-deferred-v1",
+      "verification_deferred": true
+    },
+    "score_caps": [
+      {
+        "criterion": "results_relevance",
+        "cap": 5,
+        "post_number": 1
+      },
+      {
+        "criterion": "paper_methodology",
+        "cap": 5,
+        "post_number": 1
+      }
+    ],
+    "review_metadata": {
+      "status": "provisional",
+      "manual_review_required": true,
+      "verification_policy": "manual-review-one-pass-v1"
+    }
+  },
+  "average": 6.0,
+  "elapsed_seconds": 317.48947130003944
+}

@@ -1,0 +1,314 @@
+{
+  "key": "79d25a77e1f3940cf26c3d2dae57981a6c1ac7ef4929406d6843ab96240baf4b",
+  "status": "scored",
+  "score": {
+    "results_relevance": {
+      "score": 5,
+      "reason": "The thread focuses on the primary outcome and secondary results, but the actual primary findings and important secondary results are not fully verified against the paper. The thread does not explicitly confirm the observed results versus power assumptions, endpoint identity, group ordering, effect measure, numbers, or uncertainty. The thread also does not address whether conclusions overstate significance, which are critical for results relevance.",
+      "chunk_ids": [
+        "P6",
+        "P8",
+        "P9",
+        "P12",
+        "P14",
+        "P15",
+        "P16"
+      ]
+    },
+    "paper_methodology": {
+      "score": 5,
+      "reason": "The thread attempts to communicate the population, design, randomization, comparison, outcomes, and important limitations, but it does not provide sufficient detail to fully understand the methodology. The thread does not mention the observational nature of the primary outcome data or the limitations related to adverse event reporting, which are important aspects of the paper's methodology.",
+      "chunk_ids": [
+        "P6",
+        "P8",
+        "P9",
+        "P10",
+        "P11",
+        "P12",
+        "P14",
+        "P15",
+        "P16"
+      ]
+    },
+    "thread_organization": {
+      "score": 7,
+      "reason": "The thread progresses coherently from question/context through methods and results to interpretation/limitations, without repetition or abrupt sentence splits. However, it lacks a clear introduction and conclusion, which slightly reduces the score. The thread is generally well-organized.",
+      "chunk_ids": [
+        "P6",
+        "P7",
+        "P8",
+        "P9",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16"
+      ]
+    },
+    "clarity": {
+      "score": 6,
+      "reason": "The text is generally readable and precise, with explained terminology and clear group/outcome labels. However, some sentences are somewhat fragmented, and the thread could benefit from a more cohesive structure, particularly in the introduction and conclusion. The thread avoids clickbait, exaggerated effects, and unnecessary hashtags.",
+      "chunk_ids": [
+        "P6",
+        "P7",
+        "P8",
+        "P9",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16"
+      ]
+    },
+    "engagement": {
+      "score": 6,
+      "reason": "The thread offers an accurate hook, clear stakes, and useful takeaways that encourage reading. However, it does not provide specific takeaways or actionable insights beyond summarizing the study. The thread avoids clickbait and exaggerated effects but could benefit from a more engaging conclusion that ties back to the initial question or context.",
+      "chunk_ids": [
+        "P6",
+        "P7",
+        "P8",
+        "P9",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16"
+      ]
+    },
+    "evidence_limitations": "The thread defers to manual verification for several key aspects of the paper, including the primary findings, methodology, and limitations. This deferral is noted but does not imply a confirmed factual error. The thread does not explicitly address the observed results versus power assumptions, endpoint identity, group ordering, effect measure, numbers, or uncertainty, which are critical for results relevance.",
+    "uncapped_scores": {
+      "results_relevance": {
+        "score": 5,
+        "reason": "The thread focuses on the primary outcome and secondary results, but the actual primary findings and important secondary results are not fully verified against the paper. The thread does not explicitly confirm the observed results versus power assumptions, endpoint identity, group ordering, effect measure, numbers, or uncertainty. The thread also does not address whether conclusions overstate significance, which are critical for results relevance.",
+        "chunk_ids": [
+          "P6",
+          "P8",
+          "P9",
+          "P12",
+          "P14",
+          "P15",
+          "P16"
+        ]
+      },
+      "paper_methodology": {
+        "score": 5,
+        "reason": "The thread attempts to communicate the population, design, randomization, comparison, outcomes, and important limitations, but it does not provide sufficient detail to fully understand the methodology. The thread does not mention the observational nature of the primary outcome data or the limitations related to adverse event reporting, which are important aspects of the paper's methodology.",
+        "chunk_ids": [
+          "P6",
+          "P8",
+          "P9",
+          "P10",
+          "P11",
+          "P12",
+          "P14",
+          "P15",
+          "P16"
+        ]
+      },
+      "thread_organization": {
+        "score": 7,
+        "reason": "The thread progresses coherently from question/context through methods and results to interpretation/limitations, without repetition or abrupt sentence splits. However, it lacks a clear introduction and conclusion, which slightly reduces the score. The thread is generally well-organized.",
+        "chunk_ids": [
+          "P6",
+          "P7",
+          "P8",
+          "P9",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16"
+        ]
+      },
+      "clarity": {
+        "score": 6,
+        "reason": "The text is generally readable and precise, with explained terminology and clear group/outcome labels. However, some sentences are somewhat fragmented, and the thread could benefit from a more cohesive structure, particularly in the introduction and conclusion. The thread avoids clickbait, exaggerated effects, and unnecessary hashtags.",
+        "chunk_ids": [
+          "P6",
+          "P7",
+          "P8",
+          "P9",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16"
+        ]
+      },
+      "engagement": {
+        "score": 6,
+        "reason": "The thread offers an accurate hook, clear stakes, and useful takeaways that encourage reading. However, it does not provide specific takeaways or actionable insights beyond summarizing the study. The thread avoids clickbait and exaggerated effects but could benefit from a more engaging conclusion that ties back to the initial question or context.",
+        "chunk_ids": [
+          "P6",
+          "P7",
+          "P8",
+          "P9",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16"
+        ]
+      },
+      "evidence_limitations": "The thread defers to manual verification for several key aspects of the paper, including the primary findings, methodology, and limitations. This deferral is noted but does not imply a confirmed factual error. The thread does not explicitly address the observed results versus power assumptions, endpoint identity, group ordering, effect measure, numbers, or uncertainty, which are critical for results relevance."
+    },
+    "factuality_audit": {
+      "posts": [
+        {
+          "post_number": 1,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "The study compared the primary outcome of in-hospital mortality up to 90 days in patients receiving proton pump inhibitors (PPIs) vs histamine-2 receptor blockers (H2RBs).",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            },
+            {
+              "claim": "The study compared the primary outcome of in-hospital mortality up to 90 days in patients receiving proton pump inhibitors (PPIs) vs histamine-2 receptor blockers (H2RBs).",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "paper_methodology",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 2,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "The primary analysis used individual patient-level data and adjusted for randomization batch, order of administration, and interaction. The RR was 1.05 (95% CI, 1.00 to 1.10), with an absolute risk difference of 0.93 percentage points.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 3,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Secondary outcomes included clinically important upper gastrointestinal bleeding, C. difficile infections, and mechanical ventilation. The primary outcome was changed to in-hospital mortality in March 2017.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 4,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "The analysis was robust to different methods and imputation scenarios, including worst-best and best-worst case scenarios.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 5,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "The study involved 13,415 patients in the PPI group and 13,356 in the H2RB group.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 6,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Limitations include the retrospective nature of primary outcome data and the use of usual reporting methods for adverse events.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 7,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Further details on secondary outcomes and methods are in the eMethods in Supplement 2.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        }
+      ],
+      "major_contradictions": 0,
+      "unsupported_claims": 8,
+      "verification_version": "manual-review-deferred-v1",
+      "verification_deferred": true
+    },
+    "score_caps": [],
+    "review_metadata": {
+      "status": "provisional",
+      "manual_review_required": true,
+      "verification_policy": "manual-review-one-pass-v1"
+    }
+  },
+  "average": 5.8,
+  "elapsed_seconds": 269.52936819999013
+}

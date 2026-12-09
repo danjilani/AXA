@@ -1,0 +1,33 @@
+{
+  "author": "Codex assistant in this conversation",
+  "model": null,
+  "mode": "fixed_authored",
+  "paper": "ADROMEDA-SHOCK-2",
+  "source": "documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+  "paper_hash": "9e51a3ce7ed729842f9007a7816c0acbad718e4c4058c5efa7814ad4cb51fcb6",
+  "state_hash": "37fe16c4ac244927e47b9e7d32031db4b113845a65c6e7e04cef1f534078e7ed",
+  "prior_conversation_exposure": true,
+  "blind_independent_trial": false,
+  "reference_opened_during_authoring": false,
+  "main_paper_read_in_full": true,
+  "supplements_read": false,
+  "rag": false,
+  "automated_critic": false,
+  "human_review": false,
+  "authoring_started_at_utc": "2026-11-28T01:33:11.176228+00:00",
+  "authoring_completed_at_utc": "2026-11-28T01:33:46.625084+00:00",
+  "wall_clock_seconds": 35.448856,
+  "input_tokens": null,
+  "output_tokens": null,
+  "timing_scope": "Reading/drafting wall-clock including reasoning and tools; not inference-only",
+  "numbered_character_counts": [
+    232,
+    227,
+    245,
+    232,
+    204,
+    217,
+    222,
+    246
+  ]
+}

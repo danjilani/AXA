@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="518.4" height="119" preserveAspectRatio="xMinYMin meet" viewBox="0 0 518 119" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="518.4" height="119"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-119)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="65" width="101" height="47" rx="4" ry="4" style="stroke: rgb(72%,78%,74%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(94%,95%,94%); fill-rule: evenodd;"/>
+			<text x="7.048850000000002" y="93" style="font-family: Times-Bold; font-size: 9.7px;fill: rgb(12%,20%,17%); stroke:none;" transform="translate(0,186) scale(1,-1)">Paper + supplements</text>
+			<text x="15.505599999999994" y="78" style="font-family: Times-Roman; font-size: 8.4px;fill: rgb(39%,43%,41%); stroke:none;" transform="translate(0,156) scale(1,-1)">untrusted source text</text>
+			<rect x="119" y="65" width="135" height="47" rx="4" ry="4" style="stroke: rgb(72%,78%,74%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(94%,95%,94%); fill-rule: evenodd;"/>
+			<text x="149.446" y="93" style="font-family: Times-Bold; font-size: 9.7px;fill: rgb(12%,20%,17%); stroke:none;" transform="translate(0,186) scale(1,-1)">LangGraph agent</text>
+			<text x="141.1232" y="78" style="font-family: Times-Roman; font-size: 8.4px;fill: rgb(39%,43%,41%); stroke:none;" transform="translate(0,156) scale(1,-1)">query / MCP search / write</text>
+			<rect x="272" y="65" width="112" height="47" rx="4" ry="4" style="stroke: rgb(72%,78%,74%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(94%,95%,94%); fill-rule: evenodd;"/>
+			<text x="296.9503" y="93" style="font-family: Times-Bold; font-size: 9.7px;fill: rgb(12%,20%,17%); stroke:none;" transform="translate(0,186) scale(1,-1)">Checks + critic</text>
+			<text x="296.1598" y="78" style="font-family: Times-Roman; font-size: 8.4px;fill: rgb(39%,43%,41%); stroke:none;" transform="translate(0,156) scale(1,-1)">source-linked draft</text>
+			<rect x="402" y="65" width="116.39999999999998" height="47" rx="4" ry="4" style="stroke: rgb(72%,78%,74%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(94%,95%,94%); fill-rule: evenodd;"/>
+			<text x="429.62075" y="93" style="font-family: Times-Bold; font-size: 9.7px;fill: rgb(12%,20%,17%); stroke:none;" transform="translate(0,186) scale(1,-1)">Human review</text>
+			<text x="433.84499999999997" y="78" style="font-family: Times-Roman; font-size: 8.4px;fill: rgb(39%,43%,41%); stroke:none;" transform="translate(0,156) scale(1,-1)">accept and save</text>
+			<path d="M 103,88 L 117,88 Z" style="stroke: rgb(39%,43%,41%); stroke-linecap: butt; stroke-width: 0.75;"/>
+			<polygon points="117 88, 113 85.6, 113 90.4" style="stroke: rgb(39%,43%,41%); stroke-linecap: butt; stroke-width: 0.4; fill: rgb(39%,43%,41%); fill-rule: evenodd;"/>
+			<path d="M 256,88 L 270,88 Z" style="stroke: rgb(39%,43%,41%); stroke-linecap: butt; stroke-width: 0.75;"/>
+			<polygon points="270 88, 266 85.6, 266 90.4" style="stroke: rgb(39%,43%,41%); stroke-linecap: butt; stroke-width: 0.4; fill: rgb(39%,43%,41%); fill-rule: evenodd;"/>
+			<path d="M 386,88 L 400,88 Z" style="stroke: rgb(39%,43%,41%); stroke-linecap: butt; stroke-width: 0.75;"/>
+			<polygon points="400 88, 396 85.6, 396 90.4" style="stroke: rgb(39%,43%,41%); stroke-linecap: butt; stroke-width: 0.4; fill: rgb(39%,43%,41%); fill-rule: evenodd;"/>
+			<path d="M 328,64 L 328,46 Z" style="stroke: rgb(39%,43%,41%); stroke-linecap: butt; stroke-width: 0.75; stroke-dasharray: 3, 2;"/>
+			<polygon points="328 46, 325.6 50, 330.4 50" style="stroke: rgb(39%,43%,41%); stroke-linecap: butt; stroke-width: 0.4; fill: rgb(39%,43%,41%); fill-rule: evenodd;"/>
+			<path d="M 328,46 L 204,46 Z" style="stroke: rgb(39%,43%,41%); stroke-linecap: butt; stroke-width: 0.75; stroke-dasharray: 3, 2;"/>
+			<polygon points="204 46, 208 43.6, 208 48.4" style="stroke: rgb(39%,43%,41%); stroke-linecap: butt; stroke-width: 0.4; fill: rgb(39%,43%,41%); fill-rule: evenodd;"/>
+			<path d="M 204,46 L 204,64 Z" style="stroke: rgb(39%,43%,41%); stroke-linecap: butt; stroke-width: 0.75; stroke-dasharray: 3, 2;"/>
+			<polygon points="204 64, 201.6 60, 206.4 60" style="stroke: rgb(39%,43%,41%); stroke-linecap: butt; stroke-width: 0.4; fill: rgb(39%,43%,41%); fill-rule: evenodd;"/>
+			<text x="213.35525" y="33" style="font-family: Times-Roman; font-size: 8.5px;fill: rgb(39%,43%,41%); stroke:none;" transform="translate(0,66) scale(1,-1)">Optional automatic corrections</text>
+			<path d="M 460,64 L 460,13 Z" style="stroke: rgb(39%,43%,41%); stroke-linecap: butt; stroke-width: 0.75;"/>
+			<polygon points="460 13, 457.6 17, 462.4 17" style="stroke: rgb(39%,43%,41%); stroke-linecap: butt; stroke-width: 0.4; fill: rgb(39%,43%,41%); fill-rule: evenodd;"/>
+			<path d="M 460,13 L 155,13 Z" style="stroke: rgb(39%,43%,41%); stroke-linecap: butt; stroke-width: 0.75;"/>
+			<polygon points="155 13, 159 10.6, 159 15.4" style="stroke: rgb(39%,43%,41%); stroke-linecap: butt; stroke-width: 0.4; fill: rgb(39%,43%,41%); fill-rule: evenodd;"/>
+			<path d="M 155,13 L 155,64 Z" style="stroke: rgb(39%,43%,41%); stroke-linecap: butt; stroke-width: 0.75;"/>
+			<polygon points="155 64, 152.6 60, 157.4 60" style="stroke: rgb(39%,43%,41%); stroke-linecap: butt; stroke-width: 0.4; fill: rgb(39%,43%,41%); fill-rule: evenodd;"/>
+			<rect x="215" y="7" width="184" height="12" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="231.31175" y="10" style="font-family: Times-Roman; font-size: 8.5px;fill: rgb(39%,43%,41%); stroke:none;" transform="translate(0,20) scale(1,-1)">Feedback: revise + verify, then review again</text>
+			<text x="0" y="44" style="font-family: Times-Roman; font-size: 8.3px;fill: rgb(39%,43%,41%); stroke:none;" transform="translate(0,88) scale(1,-1)">SQLite checkpoints;</text>
+			<text x="0" y="32" style="font-family: Times-Roman; font-size: 8.3px;fill: rgb(39%,43%,41%); stroke:none;" transform="translate(0,64) scale(1,-1)">separate preference memory</text>
+		</g>
+	</g>
+</svg>

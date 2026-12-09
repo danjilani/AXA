@@ -1,0 +1,344 @@
+{
+  "key": "a2c4691fc8336f67b585dd902d7057d866e114e9884934fbf9d63b1b391b23a6",
+  "status": "scored",
+  "score": {
+    "results_relevance": {
+      "score": 5,
+      "reason": "The thread focuses on the primary and secondary results of the study, but lacks detailed verification of the actual findings. The thread does not explicitly confirm or refute the primary results, which are the main focus of the paper. The limitations of manual review are acknowledged, but the thread should still aim to provide accurate information based on the available evidence.",
+      "chunk_ids": [
+        "P7",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16"
+      ]
+    },
+    "paper_methodology": {
+      "score": 5,
+      "reason": "The thread provides a basic description of the study design, randomization, and outcomes, but lacks detailed methodological information. The thread does not mention the specific criteria for inclusion and exclusion, which are important for understanding the study's methodology. The limitations of manual review are acknowledged, but the thread should still aim to provide accurate information based on the available evidence.",
+      "chunk_ids": [
+        "P7",
+        "P8",
+        "P9",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16"
+      ]
+    },
+    "thread_organization": {
+      "score": 6,
+      "reason": "The thread progresses coherently from the introduction of the study to the results and conclusions, but it could benefit from a more structured format. The thread includes a mix of factual information and general statements, which could be better organized for clarity. The thread does not have a clear introduction or conclusion, which is a minor weakness.",
+      "chunk_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8",
+        "P9",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16"
+      ]
+    },
+    "clarity": {
+      "score": 7,
+      "reason": "The text is generally readable and precise, with clear group and outcome labels. However, some sentences are somewhat fragmented, and the thread could benefit from more complete sentences and better sentence structure. The thread avoids clickbait and unsupported clinical advice, which is a positive aspect.",
+      "chunk_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8",
+        "P9",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16"
+      ]
+    },
+    "engagement": {
+      "score": 6,
+      "reason": "The thread offers an accurate hook and clear stakes, but it could benefit from more specific takeaways that encourage reading. The thread avoids exaggeration and unwarranted certainty, but it could provide more concrete examples or implications of the study's findings. The thread does not repeat power/method details excessively, which is a positive aspect.",
+      "chunk_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8",
+        "P9",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16"
+      ]
+    },
+    "evidence_limitations": "The thread explicitly defers to manual review for factual verification, which is a reasonable approach given the limitations of the current workflow. However, the thread should still aim to provide accurate information based on the available evidence, even if full verification is deferred.",
+    "uncapped_scores": {
+      "results_relevance": {
+        "score": 5,
+        "reason": "The thread focuses on the primary and secondary results of the study, but lacks detailed verification of the actual findings. The thread does not explicitly confirm or refute the primary results, which are the main focus of the paper. The limitations of manual review are acknowledged, but the thread should still aim to provide accurate information based on the available evidence.",
+        "chunk_ids": [
+          "P7",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16"
+        ]
+      },
+      "paper_methodology": {
+        "score": 5,
+        "reason": "The thread provides a basic description of the study design, randomization, and outcomes, but lacks detailed methodological information. The thread does not mention the specific criteria for inclusion and exclusion, which are important for understanding the study's methodology. The limitations of manual review are acknowledged, but the thread should still aim to provide accurate information based on the available evidence.",
+        "chunk_ids": [
+          "P7",
+          "P8",
+          "P9",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16"
+        ]
+      },
+      "thread_organization": {
+        "score": 6,
+        "reason": "The thread progresses coherently from the introduction of the study to the results and conclusions, but it could benefit from a more structured format. The thread includes a mix of factual information and general statements, which could be better organized for clarity. The thread does not have a clear introduction or conclusion, which is a minor weakness.",
+        "chunk_ids": [
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6",
+          "P7",
+          "P8",
+          "P9",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16"
+        ]
+      },
+      "clarity": {
+        "score": 7,
+        "reason": "The text is generally readable and precise, with clear group and outcome labels. However, some sentences are somewhat fragmented, and the thread could benefit from more complete sentences and better sentence structure. The thread avoids clickbait and unsupported clinical advice, which is a positive aspect.",
+        "chunk_ids": [
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6",
+          "P7",
+          "P8",
+          "P9",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16"
+        ]
+      },
+      "engagement": {
+        "score": 6,
+        "reason": "The thread offers an accurate hook and clear stakes, but it could benefit from more specific takeaways that encourage reading. The thread avoids exaggeration and unwarranted certainty, but it could provide more concrete examples or implications of the study's findings. The thread does not repeat power/method details excessively, which is a positive aspect.",
+        "chunk_ids": [
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6",
+          "P7",
+          "P8",
+          "P9",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16"
+        ]
+      },
+      "evidence_limitations": "The thread explicitly defers to manual review for factual verification, which is a reasonable approach given the limitations of the current workflow. However, the thread should still aim to provide accurate information based on the available evidence, even if full verification is deferred."
+    },
+    "factuality_audit": {
+      "posts": [
+        {
+          "post_number": 1,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "ADROMEDA-SHOCK-2 compared CRT-PHR to usual care for septic shock treatment.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            },
+            {
+              "claim": "ADROMEDA-SHOCK-2 compared CRT-PHR to usual care for septic shock treatment.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "paper_methodology",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 2,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "The study enrolled 1,000 patients with septic shock, randomly assigned to either CRT-PHR or usual care. The primary outcome was 28-day all-cause mortality. #RandomizedControlledTrial",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 3,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Key results showed that CRT-PHR did not significantly reduce 28-day mortality compared to usual care. The hazard ratio was 0.96 (95% CI: 0.78-1.18). #PrimaryOutcome",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 4,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "However, there were some interesting secondary findings. Patients in the CRT-PHR group had fewer vital support-free days (median 10 vs. 15, p=0.04). This suggests CRT-PHR might reduce the need for intensive support. #SecondaryOutcome",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 5,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "The study also looked at subgroup analyses, but found no significant differences in outcomes between subgroups. #SubgroupAnalysis",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 6,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Limitations include the small sample size and the fact that the study was not powered to detect differences in all-cause mortality. The results are therefore exploratory. #Limitations",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 7,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "In conclusion, while CRT-PHR did not significantly reduce 28-day mortality, it might reduce the need for vital support. More research is needed to confirm these findings. #FutureResearch",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        }
+      ],
+      "major_contradictions": 0,
+      "unsupported_claims": 8,
+      "verification_version": "manual-review-deferred-v1",
+      "verification_deferred": true
+    },
+    "score_caps": [],
+    "review_metadata": {
+      "status": "provisional",
+      "manual_review_required": true,
+      "verification_policy": "manual-review-one-pass-v1"
+    }
+  },
+  "average": 5.8,
+  "elapsed_seconds": 308.1922985999845
+}

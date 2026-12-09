@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f6f7f3"><title>AXA — From paper to conversation</title><link rel="stylesheet" href="/static/style.css"><script defer src="/static/app.js"></script></head>
+<body>
+<svg class="svg-defs" aria-hidden="true"><defs>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-5-5 5 5-5 5"/></symbol>
+<symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8zM14 3v5h5M8 12h8M8 16h6"/></symbol>
+<symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7V5h7l2 3h9v12H3z"/></symbol>
+<symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M4 15v6h16v-6"/></symbol>
+<symbol id="i-settings" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16M8 3v6m8 0v6m-6 0v6"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M12 5v16M3 3l9 2 9-2v16l-9 2-9-2z"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 15a3 3 0 0 1-3 3H8l-5 4V5a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3zM7 8h10M7 12h6"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+<symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3 3 6 6 3-6 3-3 6-3-6-6-3 6-3z"/></symbol>
+<symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 17v4h16v-4"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 8V3H3v13h5"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></symbol>
+</defs></svg>
+<header class="topbar">
+  <a href="/" class="brand" aria-label="AXA home"><span class="brand-mark">a<span>×</span>a</span><span class="brand-divider"></span><span class="brand-description">The research thread studio</span></a>
+  <div class="top-actions"><span class="local-badge"><i></i> Local workspace</span><button class="button quiet mobile-new" id="mobile-new-thread" aria-label="New thread"><svg><use href="#i-plus"/></svg></button><button class="button quiet" id="settings-open"><svg><use href="#i-settings"/></svg>Settings</button></div>
+</header>
+<div class="app-layout">
+ <aside class="sidebar">
+  <button class="button primary full" id="new-thread"><svg><use href="#i-plus"/></svg>New thread</button>
+  <div class="sidebar-heading">YOUR WORKSPACE</div>
+  <div class="nav-current"><svg><use href="#i-file"/></svg>Thread studio<span class="small-dot"></span></div>
+  <div class="sidebar-heading recent-heading">RECENT THREADS <button class="icon-button" id="refresh-runs" aria-label="Refresh recent threads">↻</button></div>
+  <div id="recent-runs" class="recent-runs"><p class="muted small">Your threads will live here.</p></div>
+  <div class="sidebar-bottom"><span class="version-label">AXA / RESEARCH → REACH</span><p>Keep the science.<br>Find the story.</p><span class="small muted">Evidence at every step.</span></div>
+ </aside>
+ <main class="main-workspace">
+  <div class="workspace-top"><div class="breadcrumb">Workspace <span>/</span> <strong id="breadcrumb-title">New thread</strong></div><div class="eyebrow">PAPER TO POST, WITH PROOF.</div></div>
+  <section class="intro" id="intro"><div><div class="eyebrow green">A LITTLE LESS JARGON. A LOT MORE IMPACT.</div><h1>Good science.<br>A great conversation.</h1><p>Turn your paper into a thoughtful X thread.<br>Explore the evidence. Make it sound like you.</p></div><div class="intro-art" aria-hidden="true"><div class="art-orbit"></div><div class="art-paper"><span class="art-label">RESEARCH</span><div class="art-title">An idea worth<br>sharing.</div><i></i><i></i><i></i><div class="art-chart"><b></b><b></b><b></b><b></b><b></b></div></div><div class="art-spark">✳</div><div class="art-tag"><svg><use href="#i-check"/></svg>Backed by evidence</div></div></section>
+  <section id="setup" class="setup-card">
+   <div class="section-title"><span class="step-number">01</span><div><h2>Start with your paper</h2><p>One main paper. Add supplements for the full picture.</p></div></div>
+   <div class="dropzone" id="dropzone" tabindex="0" role="button" aria-label="Choose paper files or drop them here"><div class="upload-icon"><svg><use href="#i-upload"/></svg></div><strong>Drop your research here</strong><span>PDF, DOCX, TXT, Markdown or HTML · up to 64 MB</span><div class="upload-buttons"><button class="button white" id="browse-files" type="button"><svg><use href="#i-file"/></svg>Browse files</button><button class="button quiet" id="browse-folder" type="button"><svg><use href="#i-folder"/></svg>Choose folder</button></div></div>
+   <input type="file" id="file-input" multiple accept=".pdf,.txt,.md,.docx,.html,.htm" hidden><input type="file" id="folder-input" webkitdirectory multiple hidden>
+   <div id="file-list" class="file-list"></div>
+   <div class="library-line"><span>OR USE A LOCAL PAPER</span><div id="library-options" class="library-options"></div></div>
+   <label class="field task-field">What should readers take away?<span class="optional">Optional direction</span><textarea id="task-direction" rows="2" placeholder="e.g. Write for ICU clinicians. Lead with the clinical question and close with what changes in practice."></textarea></label>
+   <div class="setup-footer"><span class="muted small"><svg><use href="#i-spark"/></svg><span id="settings-summary">Hybrid search · 8 posts · Human review</span></span><button class="button primary" id="generate">Create thread<svg><use href="#i-arrow"/></svg></button></div>
+  </section>
+  <section id="draft-workspace" hidden>
+   <div class="draft-heading"><div><div class="eyebrow green" id="draft-kicker">YOUR RESEARCH, REFRAMED</div><h1 id="draft-title">Thread draft</h1><p id="draft-subtitle">A draft you can trace back to the source.</p></div><span class="status-pill" id="run-status">Draft</span></div>
+   <div class="progress-card" id="progress"><div class="progress-top"><span class="pulse-dot"></span><strong id="run-stage">Preparing your paper</strong><button class="text-button" id="pause-run">Pause</button></div><div class="pipeline"><span data-step="read">Read</span><i></i><span data-step="search">Retrieve</span><i></i><span data-step="write">Write</span><i></i><span data-step="review">Review</span></div><div class="run-metrics"><span id="run-time">0s active</span><span id="run-tokens">0 tokens</span><span id="run-calls">0 model calls</span></div></div>
+   <div id="run-error" class="notice error" role="alert" hidden></div>
+   <div id="demo-notice" class="notice" hidden>You're exploring a saved PEPTIC example. Evidence and scores are real saved output; no new model calls have been made. Start a new thread to request revisions.</div>
+   <div class="thread-toolbar"><span><strong id="post-count">0 posts</strong><span class="muted" id="char-note"> · Numbering included in the 280-character limit</span></span><button class="button quiet compact" id="copy-thread"><svg><use href="#i-copy"/></svg>Copy thread</button></div>
+   <div id="thread-posts" class="thread-posts" aria-live="polite"></div>
+   <div class="empty-draft" id="empty-draft"><span class="loader"></span><h3>Following the evidence.</h3><p>Your thread will appear here as AXA works.<br>Local models may take a few minutes per step.</p></div>
+   <div class="thread-end" id="thread-end" hidden><span>✳</span> A conversation starts here.</div>
+   <div class="draft-actions"><button class="button white" id="resume-run" hidden>Resume checkpoint<svg><use href="#i-arrow"/></svg></button><button class="button primary" id="accept-thread" disabled><svg><use href="#i-check"/></svg>Accept & save thread</button><a class="button primary" id="download-thread" hidden><svg><use href="#i-download"/></svg>Download thread</a></div>
+   <details class="activity"><summary>Run activity <span class="muted">Model & tool updates</span></summary><div id="activity-log"></div></details>
+  </section>
+  <footer class="workspace-footer"><span>Built for careful science. Written for curious people.</span><span>AXA STUDIO <span class="footer-spark">✳</span></span></footer>
+ </main>
+ <aside class="inspector">
+  <div class="inspector-header"><h2>A closer look</h2><span class="inspector-mark">↗</span></div>
+  <div class="inspector-tabs" role="tablist"><button id="tab-evidence" role="tab" aria-selected="true" aria-controls="evidence-panel" class="active"><svg><use href="#i-book"/></svg>Evidence<span id="evidence-count">0</span></button><button id="tab-review" role="tab" aria-selected="false" aria-controls="review-panel"><svg><use href="#i-chat"/></svg>Review</button></div>
+  <section id="evidence-panel" role="tabpanel" aria-labelledby="tab-evidence"><div id="evidence-context" class="inspector-context">Every claim has a starting point.</div><div class="search-field" id="evidence-search-wrap" hidden><svg><use href="#i-search"/></svg><input id="evidence-search" placeholder="Find in evidence…" aria-label="Search evidence"></div><button class="text-button clear-filter" id="clear-evidence" hidden>Show all evidence</button><div id="evidence-list"><div class="inspector-empty"><div class="empty-icon"><svg><use href="#i-book"/></svg></div><h3>Not just a citation.<br>The actual evidence.</h3><p>Select a post or source tag to see the passages behind it, right here.</p><div class="evidence-skeleton"><span class="skeleton-tag">M12</span><i></i><i></i><i></i></div></div></div></section>
+  <section id="review-panel" role="tabpanel" aria-labelledby="tab-review" hidden><div class="inspector-context">Your perspective makes the difference.</div><div id="critic-card" class="critic-card"><div class="eyebrow">QUALITY REVIEW</div><h3>A second pair of eyes.</h3><p>Critic scores and specific feedback appear after the draft is assessed.</p></div><div class="revision-compose"><label for="revision-text" class="field-label">What would you change?<span class="selection-label" id="revision-anchor">Whole thread</span></label><textarea id="revision-text" rows="5" maxlength="5500" placeholder="e.g. Give the introduction a stronger hook, explain the absolute difference in post 3, and end with a clear takeaway."></textarea><button class="text-button" id="clear-anchor" hidden>Apply to the whole thread</button><p class="small muted">AXA applies your feedback, then checks whether the revision meets your request.</p><button class="button primary full" id="request-revision" disabled><svg><use href="#i-spark"/></svg>Request revision</button><div id="revision-hint" class="small muted">Create a thread to start reviewing.</div></div><div id="verification-result"></div><div id="comments-list"></div></section>
+  <section id="memory-review" class="memory-review" aria-live="polite" hidden></section>
+  <div class="inspector-bottom"><span class="small-tag">IN THE LOOP</span><p>You have the final word.</p><span>Check the evidence before sharing.<br>Nothing is published automatically.</span></div>
+ </aside>
+</div>
+<dialog id="settings-dialog" aria-labelledby="settings-title"><form id="settings-form"><div class="dialog-heading"><div><div class="eyebrow green">MAKE IT YOURS</div><h2 id="settings-title">Workspace settings</h2></div><button class="icon-button" type="button" id="settings-close" aria-label="Close settings"><svg><use href="#i-close"/></svg></button></div><p class="dialog-description">Applied to new threads. Existing runs keep their original configuration.</p><div class="settings-scroll">
+ <fieldset><legend>Model connection</legend><label class="field">Chat model<input name="model" required placeholder="axa-local"></label><label class="field">OpenAI-compatible endpoint<input name="endpoint" type="url" required placeholder="http://localhost:11434/v1"></label><label class="field">Embedding model<input name="embedding_model" required placeholder="embeddinggemma"></label><p class="small muted">Ollama: start it locally and pull your models first. API keys are read from the server's .env file and never stored in the browser. Selected papers are sent to the configured model provider.</p></fieldset>
+ <fieldset><legend>Retrieval & writing</legend><div class="field-grid"><label class="field">Search strategy<select name="mode"><option value="hybrid">Hybrid · semantic + BM25</option><option value="keyword">Keyword · BM25 only</option><option value="semantic">Semantic · embeddings</option></select></label><label class="field">Chunks per search<input name="k" type="number" min="1" max="20" required></label><label class="field">Retrieval rounds<input name="iterations" type="number" min="1" max="20" required></label><label class="field">Target posts<input name="target_posts" type="number" min="5" max="10" required></label><label class="field">Chunk characters<input name="chunk_size" type="number" min="200" max="5000" required></label><label class="field">Overlap characters<input name="overlap" type="number" min="0" max="2000" required></label></div></fieldset>
+ <fieldset><legend>Critic & human review</legend><label class="switch-row"><span><strong>Critic assessment</strong><small>Score the draft across five quality criteria.</small></span><input name="critic_enabled" type="checkbox" role="switch"></label><label class="switch-row"><span><strong>Manual-review mode</strong><small>Score once. Defer verification and automatic critic corrections; scientific scores are capped at 5.</small></span><input name="manual_review" type="checkbox" role="switch"></label><div class="field-grid"><label class="field">Max critic corrections<input name="critic_iterations" type="number" min="0" max="20" required></label><label class="field">Target critic score<input name="critic_target" type="number" min="1" max="10" step="0.1" required></label><label class="field">Max human revisions<input name="max_revisions" type="number" min="0" max="20" required></label><label class="field">Model timeout (s)<input name="timeout" type="number" min="10" max="3600" required></label><label class="field">Critic timeout (s)<input name="critic_timeout" type="number" min="10" max="3600" required></label></div><p class="small muted">Human revisions use the existing verification loop. Writing memory has a separate approval step below. Accepted threads are saved locally; nothing is posted to X.</p></fieldset>
+ <fieldset><legend>Writing memory</legend><label class="switch-row"><span><strong>Use writing preferences</strong><small>Use approved preferences when starting new threads. After an accepted, verified revision, ask separately before saving new preferences.</small></span><input name="memory_enabled" type="checkbox" role="switch"></label><p class="small muted">Edit or delete approved preferences below. Changes apply to future runs; existing checkpoints and historical traces retain their saved state.</p><div id="saved-preferences"></div></fieldset>
+ </div><div class="dialog-footer"><button type="button" class="button quiet" id="settings-reset">Reset defaults</button><button type="submit" class="button primary">Save settings<svg><use href="#i-check"/></svg></button></div></form></dialog>
+<div id="toast" class="toast" role="status" hidden></div>
+</body></html>

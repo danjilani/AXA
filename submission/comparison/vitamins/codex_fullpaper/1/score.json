@@ -1,0 +1,355 @@
+{
+  "key": "b4d6713e738f53315af829c4733de238f73e34e39920d1e63e61f95454272d6d",
+  "status": "scored",
+  "score": {
+    "results_relevance": {
+      "score": 5,
+      "reason": "The thread discusses the primary findings of the VITAMINS trial, but the actual primary results are not fully verified. The thread does not explicitly state the primary endpoint results, which are crucial for understanding the trial's main outcome. The thread also does not mention the lack of statistical significance in the primary endpoint, which is a key finding. The thread does not explicitly state the sample size or power calculations, which are important for understanding the study's design. The thread does not discuss the secondary outcomes, which are relevant for a full understanding of the trial's results.",
+      "chunk_ids": [
+        "P5",
+        "P8",
+        "P9",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16"
+      ]
+    },
+    "paper_methodology": {
+      "score": 5,
+      "reason": "The thread provides a general overview of the study design, randomization, and treatment, but it does not go into sufficient detail to fully communicate the methodology. The thread does not mention the specific randomization sequence or the allocation concealment process, which are important aspects of the study design. The thread does not discuss the blinding of outcome assessment, which is a key aspect of the methodology. The thread does not provide information on the statistical analysis plan, which is important for understanding the methodology.",
+      "chunk_ids": [
+        "P7",
+        "P8",
+        "P13"
+      ]
+    },
+    "thread_organization": {
+      "score": 7,
+      "reason": "The thread progresses coherently from the introduction of the study to the results and conclusions. However, it could benefit from a more structured format, such as a clear introduction and conclusion. The thread is generally well-organized, but it could be improved by adding a brief introduction and a conclusion that summarizes the key findings and limitations.",
+      "chunk_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8",
+        "P9",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16"
+      ]
+    },
+    "clarity": {
+      "score": 8,
+      "reason": "The thread is generally clear and precise, with complete sentences and clear group/outcome labels. However, some sentences are somewhat fragmented, and there could be more explanation of technical terms for readers who are not familiar with the field. The thread could benefit from a few more transitions between posts to improve readability.",
+      "chunk_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8",
+        "P9",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16"
+      ]
+    },
+    "engagement": {
+      "score": 6,
+      "reason": "The thread offers an accurate hook and clear stakes, but it does not provide specific takeaways that would encourage readers to engage with the full paper. The thread could benefit from a more engaging opening and a stronger conclusion that summarizes the key findings and limitations. The thread does not repeat power/method details, which is a positive aspect, but it could provide more context and implications of the results.",
+      "chunk_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8",
+        "P9",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16"
+      ]
+    },
+    "evidence_limitations": "The thread explicitly defers to manual review for factual verification, which is a workflow limitation, not a confirmed factual error. However, the thread does not provide enough detail to fully assess the results and methodology, which limits its usefulness as a standalone summary.",
+    "uncapped_scores": {
+      "results_relevance": {
+        "score": 5,
+        "reason": "The thread discusses the primary findings of the VITAMINS trial, but the actual primary results are not fully verified. The thread does not explicitly state the primary endpoint results, which are crucial for understanding the trial's main outcome. The thread also does not mention the lack of statistical significance in the primary endpoint, which is a key finding. The thread does not explicitly state the sample size or power calculations, which are important for understanding the study's design. The thread does not discuss the secondary outcomes, which are relevant for a full understanding of the trial's results.",
+        "chunk_ids": [
+          "P5",
+          "P8",
+          "P9",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16"
+        ]
+      },
+      "paper_methodology": {
+        "score": 5,
+        "reason": "The thread provides a general overview of the study design, randomization, and treatment, but it does not go into sufficient detail to fully communicate the methodology. The thread does not mention the specific randomization sequence or the allocation concealment process, which are important aspects of the study design. The thread does not discuss the blinding of outcome assessment, which is a key aspect of the methodology. The thread does not provide information on the statistical analysis plan, which is important for understanding the methodology.",
+        "chunk_ids": [
+          "P7",
+          "P8",
+          "P13"
+        ]
+      },
+      "thread_organization": {
+        "score": 7,
+        "reason": "The thread progresses coherently from the introduction of the study to the results and conclusions. However, it could benefit from a more structured format, such as a clear introduction and conclusion. The thread is generally well-organized, but it could be improved by adding a brief introduction and a conclusion that summarizes the key findings and limitations.",
+        "chunk_ids": [
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6",
+          "P7",
+          "P8",
+          "P9",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16"
+        ]
+      },
+      "clarity": {
+        "score": 8,
+        "reason": "The thread is generally clear and precise, with complete sentences and clear group/outcome labels. However, some sentences are somewhat fragmented, and there could be more explanation of technical terms for readers who are not familiar with the field. The thread could benefit from a few more transitions between posts to improve readability.",
+        "chunk_ids": [
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6",
+          "P7",
+          "P8",
+          "P9",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16"
+        ]
+      },
+      "engagement": {
+        "score": 6,
+        "reason": "The thread offers an accurate hook and clear stakes, but it does not provide specific takeaways that would encourage readers to engage with the full paper. The thread could benefit from a more engaging opening and a stronger conclusion that summarizes the key findings and limitations. The thread does not repeat power/method details, which is a positive aspect, but it could provide more context and implications of the results.",
+        "chunk_ids": [
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6",
+          "P7",
+          "P8",
+          "P9",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16"
+        ]
+      },
+      "evidence_limitations": "The thread explicitly defers to manual review for factual verification, which is a workflow limitation, not a confirmed factual error. However, the thread does not provide enough detail to fully assess the results and methodology, which limits its usefulness as a standalone summary."
+    },
+    "factuality_audit": {
+      "posts": [
+        {
+          "post_number": 1,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "A sepsis vitamin cocktail sounds like a low-cost breakthrough. But do vitamin C and thiamine actually add anything to hydrocortisone? VITAMINS put that claim to a randomized test.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            },
+            {
+              "claim": "A sepsis vitamin cocktail sounds like a low-cost breakthrough. But do vitamin C and thiamine actually add anything to hydrocortisone? VITAMINS put that claim to a randomized test.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "paper_methodology",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 2,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Across 10 ICUs in Australia, New Zealand and Brazil, 216 adults with septic shock were randomized; 211 contributed primary-outcome data. The trial was open-label: care teams knew the assigned treatment.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 3,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "The cocktail: IV vitamin C 1.5 g every 6 h, thiamine 200 mg every 12 h, and hydrocortisone 50 mg every 6 h. Control: hydrocortisone alone. Thiamine was allowed in controls; this was not steroids versus no steroids.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 4,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Primary endpoint: time alive and free of vasopressors through day 7. Medians were 122.1 h with the cocktail versus 124.6 h with hydrocortisone. Estimated difference: -0.6 h (95% CI -8.3 to 7.2; P=.83).",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 5,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Mortality was not improved either: 90-day deaths were 28.6% versus 24.5% (cocktail versus control; HR 1.18, 95% CI 0.69-2.00). That is uncertain evidence, not proof of harm: the trial was not powered for mortality.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 6,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "One secondary signal favored the cocktail: greater SOFA score improvement by day 3. But this was one of 10 secondary outcomes, without multiplicity adjustment, assessed only in patients still alive in the ICU. Caution beats cherry-picking.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 7,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Limits matter: open-label care, variable treatment timing, and no clean separation of vitamin C from thiamine effects. No serious adverse events were reported, but safety surveillance was not systematic enough to exclude all harms.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 8,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "My takeaway: VITAMINS did not show that adding vitamin C and thiamine to hydrocortisone sped shock resolution. It challenged this cocktail's promise without proving every vitamin strategy futile. Plausible biology needed this randomized check.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        }
+      ],
+      "major_contradictions": 0,
+      "unsupported_claims": 9,
+      "verification_version": "manual-review-deferred-v1",
+      "verification_deferred": true
+    },
+    "score_caps": [],
+    "review_metadata": {
+      "status": "provisional",
+      "manual_review_required": true,
+      "verification_policy": "manual-review-one-pass-v1"
+    }
+  },
+  "average": 6.2,
+  "elapsed_seconds": 293.7185952999862
+}

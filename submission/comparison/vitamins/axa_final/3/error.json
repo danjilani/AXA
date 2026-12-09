@@ -1,0 +1,92 @@
+{
+  "exceptions": [
+    {
+      "type": "DraftValidationError",
+      "message": "Post 2 has 324 characters including its prefix; final limit is 280 and body limit is 274. Targeted length correction failed: Length repair for post 2 changed numeric claims Post 3 has 286 characters including its prefix; final limit is 280 and body limit is 274. Targeted length correction failed: Length repair for post 2 changed numeric claims Post 4 has 291 characters including its prefix; final limit is 280 and body limit is 274. Targeted length correction failed: Length repair for post 2 changed numeric claims Post 6 has 306 characters including its prefix; final limit is 280 and body limit is 274. Targeted length correction failed: Length repair for post 2 changed numeric claims",
+      "correction": {
+        "issues": [
+          {
+            "field": "posts.1.text",
+            "problem": "Post 2 has 324 characters including its prefix; final limit is 280 and body limit is 274. Targeted length correction failed: Length repair for post 2 changed numeric claims",
+            "rejected_text": "The primary outcome was the duration of time patients were alive and free of vasopressors up to day 7. In the intervention group, patients spent 122.1 hours (IQR 76.3-145.4) without vasopressors, compared to 124.6 hours (IQR 82.1-147.0) in the control group. The difference was not statistically significant (P = .83)."
+          },
+          {
+            "field": "posts.2.text",
+            "problem": "Post 3 has 286 characters including its prefix; final limit is 280 and body limit is 274. Targeted length correction failed: Length repair for post 2 changed numeric claims",
+            "rejected_text": "Secondary outcomes included 90-day mortality, ICU and hospital mortality, and various measures of organ function. Of the 10 secondary outcomes, 9 showed no statistically significant differences. Only 90-day mortality was slightly higher in the intervention group (28.6% vs 24.5%)."
+          },
+          {
+            "field": "posts.3.text",
+            "problem": "Post 4 has 291 characters including its prefix; final limit is 280 and body limit is 274. Targeted length correction failed: Length repair for post 2 changed numeric claims",
+            "rejected_text": "Despite the lack of significant primary and secondary outcomes, the study did provide valuable feasibility data. Post hoc analyses were conducted to better understand the results, but the overall findings should not be overinterpreted due to the small sample size and multiple testing."
+          },
+          {
+            "field": "posts.5.text",
+            "problem": "Post 6 has 306 characters including its prefix; final limit is 280 and body limit is 274. Targeted length correction failed: Length repair for post 2 changed numeric claims",
+            "rejected_text": "Given the lack of significant results, the study suggests that further research is needed to determine if the intervention could be beneficial. The primary outcome and some secondary outcomes were not statistically significant, but the feasibility data will help design a larger, more powerful trial."
+          }
+        ],
+        "previous_output": {
+          "posts": [
+            {
+              "text": "Today, we'll discuss a recent study comparing a new treatment for sepsis with standard care. The question is: can this new intervention improve patient outcomes?",
+              "chunk_ids": [
+                "M23"
+              ]
+            },
+            {
+              "text": "The primary outcome was the duration of time patients were alive and free of vasopressors up to day 7. In the intervention group, patients spent 122.1 hours (IQR 76.3-145.4) without vasopressors, compared to 124.6 hours (IQR 82.1-147.0) in the control group. The difference was not statistically significant (P = .83).",
+              "chunk_ids": [
+                "M23",
+                "M40"
+              ]
+            },
+            {
+              "text": "Secondary outcomes included 90-day mortality, ICU and hospital mortality, and various measures of organ function. Of the 10 secondary outcomes, 9 showed no statistically significant differences. Only 90-day mortality was slightly higher in the intervention group (28.6% vs 24.5%).",
+              "chunk_ids": [
+                "M35",
+                "M62"
+              ]
+            },
+            {
+              "text": "Despite the lack of significant primary and secondary outcomes, the study did provide valuable feasibility data. Post hoc analyses were conducted to better understand the results, but the overall findings should not be overinterpreted due to the small sample size and multiple testing.",
+              "chunk_ids": [
+                "M36",
+                "M62"
+              ]
+            },
+            {
+              "text": "The study involved 216 patients, with 211 providing complete data. No serious adverse events were reported, but the sample size was too small to detect meaningful differences in mortality or other outcomes.",
+              "chunk_ids": [
+                "M23"
+              ]
+            },
+            {
+              "text": "Given the lack of significant results, the study suggests that further research is needed to determine if the intervention could be beneficial. The primary outcome and some secondary outcomes were not statistically significant, but the feasibility data will help design a larger, more powerful trial.",
+              "chunk_ids": [
+                "M23",
+                "M62"
+              ]
+            },
+            {
+              "text": "In summary, while this trial did not show a clear benefit for the new intervention, it provides important insights for future research. The next steps should focus on larger, better-powered studies to confirm these findings.",
+              "chunk_ids": [
+                "M62"
+              ]
+            }
+          ],
+          "complete": true,
+          "reason": "All key points covered with supporting evidence."
+        }
+      },
+      "rejected_output": null
+    },
+    {
+      "type": "ValueError",
+      "message": "Length repair for post 2 changed numeric claims",
+      "correction": null,
+      "rejected_output": null
+    }
+  ],
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\AXA.py\", line 483, in generate_draft\n    output = await repair_overlong_posts(output, evidence, llm)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\utils\\length_repair_utils.py\", line 53, in repair_overlong_posts\n    raise ValueError(f'Length repair for post {index + 1} changed numeric claims')\nValueError: Length repair for post 2 changed numeric claims\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\comparison_worker.py\", line 99, in main\n    result = asyncio.run(axa.run_axa(state, **options))\n  File \"C:\\Users\\Daniel\\miniconda3\\Lib\\asyncio\\runners.py\", line 195, in run\n    return runner.run(main)\n           ~~~~~~~~~~^^^^^^\n  File \"C:\\Users\\Daniel\\miniconda3\\Lib\\asyncio\\runners.py\", line 118, in run\n    return self._loop.run_until_complete(task)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^\n  File \"C:\\Users\\Daniel\\miniconda3\\Lib\\asyncio\\base_events.py\", line 725, in run_until_complete\n    return future.result()\n           ~~~~~~~~~~~~~^^\n  File \"C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\AXA.py\", line 736, in run_axa\n    return await graph.ainvoke(None if checkpoint is not None else initial_state,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n                               context=context, config=config, durability='sync')\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\.venv\\Lib\\site-packages\\langgraph\\pregel\\main.py\", line 4178, in ainvoke\n    async for chunk in self.astream(\n    ...<30 lines>...\n            chunks.append(chunk)\n  File \"C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\.venv\\Lib\\site-packages\\langgraph\\pregel\\main.py\", line 3529, in astream\n    async for _ in runner.atick(\n    ...<16 lines>...\n            yield o\n  File \"C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\.venv\\Lib\\site-packages\\langgraph\\pregel\\_runner.py\", line 395, in atick\n    await arun_with_retry(\n    ...<15 lines>...\n    )\n  File \"C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\.venv\\Lib\\site-packages\\langgraph\\pregel\\_retry.py\", line 737, in arun_with_retry\n    return await task.proc.ainvoke(task.input, config)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\.venv\\Lib\\site-packages\\langgraph\\_internal\\_runnable.py\", line 756, in ainvoke\n    input = await asyncio.create_task(\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^\n        step.ainvoke(input, config, **kwargs), context=context\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\.venv\\Lib\\site-packages\\langgraph\\_internal\\_runnable.py\", line 522, in ainvoke\n    ret = await self.afunc(*args, **kwargs)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\AXA.py\", line 413, in gen_thread\n    update = await generate_draft(state, runtime.context.llm, correction=correction)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\AXA.py\", line 492, in generate_draft\n    raise DraftValidationError(' '.join(issue['problem'] for issue in issues),\n                               issues=issues, previous_output=rejected) from error\nAXA.DraftValidationError: Post 2 has 324 characters including its prefix; final limit is 280 and body limit is 274. Targeted length correction failed: Length repair for post 2 changed numeric claims Post 3 has 286 characters including its prefix; final limit is 280 and body limit is 274. Targeted length correction failed: Length repair for post 2 changed numeric claims Post 4 has 291 characters including its prefix; final limit is 280 and body limit is 274. Targeted length correction failed: Length repair for post 2 changed numeric claims Post 6 has 306 characters including its prefix; final limit is 280 and body limit is 274. Targeted length correction failed: Length repair for post 2 changed numeric claims\nDuring task with name 'gen_thread' and id '1724aa8c-f4bd-1e03-17c3-b0552085b71f'\n"
+}

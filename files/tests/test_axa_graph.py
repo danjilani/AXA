@@ -180,6 +180,24 @@ def test_feedback_invokes_revision_tool_and_returns_to_review(initial_state, mon
     assert any(e['event'] == 'tool_end' and 'current_thread' in e['result'] for e in events)
 
 
+def test_async_browser_review_uses_verified_revision_graph(initial_state, monkeypatch):
+    monkeypatch.setattr('builtins.input', lambda *args: pytest.fail('Browser graph attempted terminal input'))
+    seen = []
+    async def review(state):
+        seen.append(state['current_thread'])
+        if len(seen) == 1:
+            return {'review_decision': 'revise', 'human_feedback': 'Use simpler wording.'}
+        return {'human_approved': True, 'review_decision': 'approve', 'stop_reason': 'human_approved'}
+    tool, calls = search_tool()
+    result = asyncio.run(run_axa(initial_state, llm=RevisionLLM(), search_tool=tool, review=True,
+                                 review_handler=review, memory_enabled=False))
+    assert result['human_approved'] is True
+    assert result['human_revision_status'] == 'verified'
+    assert result['human_revision_verification']['passed'] is True
+    assert seen == ['The study measured mortality.', 'Mortality was an outcome assessed by the study.']
+    assert result['revision_count'] == 1 and len(calls) == 1
+
+
 def test_review_acceptance_preserves_incomplete_evidence_status(initial_state, monkeypatch):
     initial_state['max_iterations'] = 1
     monkeypatch.setattr('builtins.input', lambda _: 'y')

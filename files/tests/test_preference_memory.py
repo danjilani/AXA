@@ -15,7 +15,7 @@ pytestmark = pytest.mark.usefixtures('scripted_critic_audit')
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import AXA
 from utils.preference_utils import (list_preferences, save_preference, change_preference,
-    clear_preferences, infer_preferences, confirm_preferences)
+    clear_preferences, infer_preferences, confirm_preferences, apply_preference_choices)
 from revision_test_helpers import revision_response
 
 
@@ -104,6 +104,96 @@ def test_approved_save_is_idempotent_on_resume_and_deduplicates(memory_path, mon
     duplicate = proposal(proposal_id='p2', preference='  USE simpler language.  ')
     assert confirm_preferences([duplicate], memory_path)[0]['id'] == 'p1'
     assert len(list_preferences(memory_path)) == 1
+
+
+def test_browser_choices_require_explicit_save_and_keep_trusted_metadata(memory_path):
+    proposals = [proposal(), proposal(proposal_id='p2', category='structure', preference='End with a takeaway.')]
+    assert all(d['decision'] == 'declined' for d in apply_preference_choices(proposals, [], memory_path))
+    assert not memory_path.exists()
+    choices = [{'proposal_id': 'p1', 'action': 'save', 'preference': 'Explain jargon in plain language.'}]
+    decisions = apply_preference_choices(proposals, choices, memory_path)
+    assert [d['decision'] for d in decisions] == ['saved', 'declined']
+    saved = list_preferences(memory_path)
+    assert len(saved) == 1 and saved[0]['preference'] == 'Explain jargon in plain language.'
+    assert saved[0]['feedback_quote'] == proposal()['feedback_quote']
+    assert apply_preference_choices(proposals, choices, memory_path)[0]['decision'] == 'already_saved'
+    assert len(list_preferences(memory_path)) == 1
+
+
+@pytest.mark.parametrize('bad', [
+    {'proposal_id': 'invented', 'action': 'save'},
+    {'proposal_id': 'p2', 'action': 'save', 'category': 'tone'},
+    {'proposal_id': 'p2', 'action': 'yes'},
+    {'proposal_id': 'p2', 'action': 'save', 'preference': ' '},
+    {'proposal_id': 'p2', 'action': 'save', 'preference': 'x' * 301},
+    {'proposal_id': 'p1', 'action': 'save'},
+])
+def test_browser_validates_all_choices_before_any_write(memory_path, bad):
+    proposals = [proposal(), proposal(proposal_id='p2')]
+    with pytest.raises(ValueError):
+        apply_preference_choices(proposals, [{'proposal_id': 'p1', 'action': 'save'}, bad], memory_path)
+    assert not memory_path.exists()
+
+
+def test_async_browser_memory_consent_is_used_in_real_graph(memory_path, monkeypatch):
+    initial = initial_state(memory_path, monkeypatch)
+    monkeypatch.setattr('builtins.input', lambda *args: pytest.fail('Browser memory attempted terminal consent'))
+    reviews = []
+    async def review(state):
+        reviews.append(state)
+        if len(reviews) == 1:
+            return {'review_decision': 'revise', 'human_feedback': 'Use simpler wording.'}
+        return {'review_decision': 'approve', 'human_approved': True, 'stop_reason': 'human_approved'}
+    async def approve(state):
+        assert state['human_revision_status'] == 'verified' and state['human_approved']
+        assert not memory_path.exists()  # Inference never saves automatically.
+        choices = [{'proposal_id': state['preference_proposals'][0]['proposal_id'], 'action': 'save',
+                    'preference': 'Use accessible language.'}]
+        return {'preference_decisions': apply_preference_choices(state['preference_proposals'], choices, memory_path),
+                'preference_memory_status': 'saved'}
+    result = asyncio.run(AXA.run_axa(initial, llm=Model(), search_tool=search(), review=True,
+                        critic_enabled=False, review_handler=review, preference_handler=approve))
+    assert result['preference_memory_status'] == 'saved'
+    assert list_preferences(memory_path)[0]['preference'] == 'Use accessible language.'
+    next_model = Model()
+    next_run = asyncio.run(AXA.run_axa(deepcopy(initial), llm=next_model, search_tool=search(),
+                          thread_id='browser-memory-next', critic_enabled=False))
+    assert next_run['writing_preferences'][0]['preference'] == 'Use accessible language.'
+
+
+def test_browser_memory_approval_resumes_without_inference_or_implicit_save(memory_path, monkeypatch):
+    initial = initial_state(memory_path, monkeypatch)
+    monkeypatch.setattr('builtins.input', lambda *args: pytest.fail('Browser resume attempted terminal input'))
+    async def scenario():
+        reached = asyncio.Event()
+        proposed_ids = []
+        async def review(state):
+            return ({'review_decision': 'revise', 'human_feedback': 'Use simpler wording.'}
+                    if not state.get('revision_count') else
+                    {'review_decision': 'approve', 'human_approved': True})
+        async def wait_for_consent(state):
+            proposed_ids.extend(p['proposal_id'] for p in state['preference_proposals'])
+            reached.set()
+            await asyncio.Event().wait()
+        task = asyncio.create_task(AXA.run_axa(initial, llm=Model(), search_tool=search(),
+            review=True, critic_enabled=False, review_handler=review,
+            preference_handler=wait_for_consent, thread_id='browser-pending-memory'))
+        await asyncio.wait_for(reached.wait(), timeout=10)
+        assert not memory_path.exists()
+        task.cancel()
+        with pytest.raises(asyncio.CancelledError):
+            await task
+        async def decline(state):
+            assert proposed_ids == [p['proposal_id'] for p in state['preference_proposals']]
+            assert not memory_path.exists()
+            return {'preference_decisions': apply_preference_choices(state['preference_proposals'], [], memory_path),
+                    'preference_memory_status': 'declined'}
+        resumed_model = Model()
+        result = await AXA.run_axa(None, llm=resumed_model, critic_enabled=False,
+            preference_handler=decline, thread_id='browser-pending-memory')
+        assert result['human_approved'] and result['preference_memory_status'] == 'declined'
+        assert not resumed_model.inputs and not memory_path.exists()
+    asyncio.run(scenario())
 
 
 def test_correction_deletion_and_clear_affect_future_reads(memory_path):

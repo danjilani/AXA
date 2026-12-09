@@ -166,6 +166,49 @@ def confirm_preferences(proposals, path):
     return decisions
 
 
+def validate_preference_choices(proposals, choices):
+    """Validate all browser choices without making database writes."""
+    known = {p['proposal_id']: p for p in proposals}
+    if not isinstance(choices, list) or len(choices) > len(known):
+        raise ValueError('Send one choice at most per proposed preference.')
+    selected = {}
+    for choice in choices:
+        if not isinstance(choice, dict) or set(choice) - {'proposal_id', 'action', 'preference'}:
+            raise ValueError('Invalid preference choice.')
+        proposal_id = choice.get('proposal_id')
+        if not isinstance(proposal_id, str) or proposal_id not in known or proposal_id in selected:
+            raise ValueError('Preference IDs must match unique proposals shown for this run.')
+        if choice.get('action') not in ('save', 'skip'):
+            raise ValueError('Choose save or skip for each preference.')
+        text = choice.get('preference', known[proposal_id]['preference'])
+        if not isinstance(text, str) or not 1 <= len(text.strip()) <= 300:
+            raise ValueError('Preference must contain 1–300 characters.')
+        selected[proposal_id] = {**choice, 'preference': text.strip()}
+    return selected
+
+
+def apply_preference_choices(proposals, choices, path):
+    """Save only explicitly selected, trusted proposals; omitted items decline.
+
+    Validate the entire request before writing anything. Metadata comes from
+    checkpointed proposals, never from client-supplied quotes or categories.
+    """
+    selected = validate_preference_choices(proposals, choices)
+    decisions = []
+    for proposal in proposals:
+        choice = selected.get(proposal['proposal_id'])
+        if not choice or choice['action'] == 'skip':
+            decisions.append({'proposal_id': proposal['proposal_id'], 'decision': 'declined'})
+            continue
+        existing = next((p for p in list_preferences(path) if p['id'] == proposal['proposal_id'] or
+                         normalize(p['preference']) == normalize(choice['preference'])), None)
+        preference_id = existing['id'] if existing else save_preference(path, {**proposal,
+            'preference': choice['preference']})
+        decisions.append({'proposal_id': proposal['proposal_id'],
+                          'decision': 'already_saved' if existing else 'saved', 'id': preference_id})
+    return decisions
+
+
 def main():
     parser = argparse.ArgumentParser(description='Inspect, correct, or delete explicitly approved writing preferences.')
     parser.add_argument('--path', type=Path, default=DEFAULT_MEMORY_PATH)

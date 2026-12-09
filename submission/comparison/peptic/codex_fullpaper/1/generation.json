@@ -1,0 +1,9 @@
+{
+  "status": "finished",
+  "backend": "Fixed Codex authored baseline",
+  "independent_generation_trials": 1,
+  "usage": null,
+  "human_review": false,
+  "memory": false,
+  "provenance": "provenance.json"
+}

@@ -1,0 +1,33 @@
+{
+  "author": "Codex assistant in this conversation",
+  "model": null,
+  "mode": "fixed_authored",
+  "paper": "VITAMINS",
+  "source": "documents\\VITAMINS\\paper\\paper.txt",
+  "paper_hash": "3216ef664d155a12e7961545c4eb0bc75e770b4f7eb4aa78456fa158622623ef",
+  "state_hash": "7ad0c32028e48b54b3acdc9d8864a8e5984e61c1f5a942a1f4132456b5d420f0",
+  "prior_conversation_exposure": true,
+  "blind_independent_trial": false,
+  "reference_opened_during_authoring": false,
+  "main_paper_read_in_full": true,
+  "supplements_read": false,
+  "rag": false,
+  "automated_critic": false,
+  "human_review": false,
+  "authoring_started_at_utc": "2026-11-28T01:31:46.007206+00:00",
+  "authoring_completed_at_utc": "2026-11-28T01:33:11.175841+00:00",
+  "wall_clock_seconds": 85.168635,
+  "input_tokens": null,
+  "output_tokens": null,
+  "timing_scope": "Reading/drafting wall-clock including reasoning and tools; not inference-only",
+  "numbered_character_counts": [
+    185,
+    208,
+    220,
+    207,
+    220,
+    245,
+    237,
+    249
+  ]
+}

@@ -1,0 +1,369 @@
+{
+  "key": "eef4634a7b309ac8240ef3828ae22454ef745bb95831b32a6f3af48eb92a4ea1",
+  "status": "scored",
+  "score": {
+    "results_relevance": {
+      "score": 5,
+      "reason": "The thread focuses on the primary and secondary outcomes of the study, but lacks detailed verification of the results and their statistical significance. The thread does not explicitly confirm or refute the primary findings, leading to a score of 5. Independent factual verification was deferred to manual review.",
+      "chunk_ids": [
+        "P7",
+        "P8",
+        "P9",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16"
+      ]
+    },
+    "paper_methodology": {
+      "score": 5,
+      "reason": "The thread provides a general overview of the study design, randomization, and outcomes, but lacks detailed descriptions of the methodology. The thread does not explicitly confirm or refute the methodology, leading to a score of 5. Independent factual verification was deferred to manual review.",
+      "chunk_ids": [
+        "P7",
+        "P8",
+        "P9",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16"
+      ]
+    },
+    "thread_organization": {
+      "score": 7,
+      "reason": "The thread progresses coherently from the introduction of the study to the discussion of results and limitations. However, it could benefit from a more structured format, such as clear headings or paragraphs, to enhance readability. The thread avoids repetition and abrupt sentence splits, but a missing introduction or conclusion would prevent a higher score.",
+      "chunk_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8",
+        "P9",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16"
+      ]
+    },
+    "clarity": {
+      "score": 6,
+      "reason": "The text is generally readable and precise, with clear group and outcome labels. However, some sentences are fragmented, and the thread could benefit from more complete sentences and better sentence structure. The thread avoids clickbait and unsupported clinical advice, but a generic study-summary opening or vague 'future research' ending should score at most 6.",
+      "chunk_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8",
+        "P9",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16"
+      ]
+    },
+    "engagement": {
+      "score": 6,
+      "reason": "The thread offers an accurate hook and clear stakes, but the takeaways are somewhat generic and could be more specific. The thread avoids clickbait, exaggerated effects, and unwarranted certainty, but a generic study-summary opening or vague 'future research' ending should score at most 6. The thread avoids unnecessary hashtags and unsupported clinical advice.",
+      "chunk_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8",
+        "P9",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16"
+      ]
+    },
+    "evidence_limitations": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error.",
+    "uncapped_scores": {
+      "results_relevance": {
+        "score": 5,
+        "reason": "The thread focuses on the primary and secondary outcomes of the study, but lacks detailed verification of the results and their statistical significance. The thread does not explicitly confirm or refute the primary findings, leading to a score of 5. Independent factual verification was deferred to manual review.",
+        "chunk_ids": [
+          "P7",
+          "P8",
+          "P9",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16"
+        ]
+      },
+      "paper_methodology": {
+        "score": 5,
+        "reason": "The thread provides a general overview of the study design, randomization, and outcomes, but lacks detailed descriptions of the methodology. The thread does not explicitly confirm or refute the methodology, leading to a score of 5. Independent factual verification was deferred to manual review.",
+        "chunk_ids": [
+          "P7",
+          "P8",
+          "P9",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16"
+        ]
+      },
+      "thread_organization": {
+        "score": 7,
+        "reason": "The thread progresses coherently from the introduction of the study to the discussion of results and limitations. However, it could benefit from a more structured format, such as clear headings or paragraphs, to enhance readability. The thread avoids repetition and abrupt sentence splits, but a missing introduction or conclusion would prevent a higher score.",
+        "chunk_ids": [
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6",
+          "P7",
+          "P8",
+          "P9",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16"
+        ]
+      },
+      "clarity": {
+        "score": 6,
+        "reason": "The text is generally readable and precise, with clear group and outcome labels. However, some sentences are fragmented, and the thread could benefit from more complete sentences and better sentence structure. The thread avoids clickbait and unsupported clinical advice, but a generic study-summary opening or vague 'future research' ending should score at most 6.",
+        "chunk_ids": [
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6",
+          "P7",
+          "P8",
+          "P9",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16"
+        ]
+      },
+      "engagement": {
+        "score": 6,
+        "reason": "The thread offers an accurate hook and clear stakes, but the takeaways are somewhat generic and could be more specific. The thread avoids clickbait, exaggerated effects, and unwarranted certainty, but a generic study-summary opening or vague 'future research' ending should score at most 6. The thread avoids unnecessary hashtags and unsupported clinical advice.",
+        "chunk_ids": [
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6",
+          "P7",
+          "P8",
+          "P9",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16"
+        ]
+      },
+      "evidence_limitations": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+    },
+    "factuality_audit": {
+      "posts": [
+        {
+          "post_number": 1,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "The study aimed to evaluate the primary outcome of 28-day all-cause mortality in patients with septic shock. Secondary outcomes included vital support-free days and hospital length of stay. #ADROMEDA-SHOCK-2",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            },
+            {
+              "claim": "The study aimed to evaluate the primary outcome of 28-day all-cause mortality in patients with septic shock. Secondary outcomes included vital support-free days and hospital length of stay. #ADROMEDA-SHOCK-2",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "paper_methodology",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 2,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Statistical analysis used a gatekeeping procedure to control type I error for secondary outcomes. The primary outcome analysis is shown in Figure 3. #ADROMEDA-SHOCK-2",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 3,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "HR was calculated with Cox proportional hazards, adjusted for baseline APACHE II score. The primary outcome analysis is shown in Figure 3. #ADROMEDA-SHOCK-2",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 4,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "The primary outcome analysis in Figure 3 shows a hazard ratio (HR) of 0.94 (95% CI 0.83-1.07, p=0.26) indicating no significant difference in 28-day mortality between CRT-PHR and usual care groups. #ADROMEDA-SHOCK-2",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 5,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Limitations include potential contamination of the usual care group, variability in standard care practices, and heterogeneity across centers. However, these reflect real-world conditions and enhance external validity. #ADROMEDA-SHOCK-2",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 6,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "The study design aimed to compare a personalized hemodynamic resuscitation protocol vs usual care in septic shock patients. #ADROMEDA-SHOCK-2",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 7,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "The primary outcome analysis in Figure 3 shows no significant difference in 28-day mortality between CRT-PHR and usual care groups (HR 0.94, p=0.26). Secondary outcomes and subgroup analyses are discussed in the next post. #ADROMEDA-SHOCK-2",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 8,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Complete: True",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        }
+      ],
+      "major_contradictions": 0,
+      "unsupported_claims": 9,
+      "verification_version": "manual-review-deferred-v1",
+      "verification_deferred": true
+    },
+    "score_caps": [],
+    "review_metadata": {
+      "status": "provisional",
+      "manual_review_required": true,
+      "verification_policy": "manual-review-one-pass-v1"
+    }
+  },
+  "average": 5.8,
+  "elapsed_seconds": 312.5041301000165
+}

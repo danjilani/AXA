@@ -1,0 +1,326 @@
+{
+  "key": "aa70e437105988e57d067257f493f99bea2a956f1330715e033eb8c904c4ce0f",
+  "status": "scored",
+  "score": {
+    "results_relevance": {
+      "score": 5,
+      "reason": "The thread discusses the primary findings of the PreVent trial, including the effect of bag-mask ventilation on oxygen saturation and aspiration. However, the thread does not explicitly state the primary results, such as the difference in the lowest oxygen saturation between the groups, which is a critical part of the trial's main finding. The thread also does not discuss the statistical significance of the results, which is important for understanding the relevance of the findings. The thread also lacks a clear statement of the primary hypothesis being tested, which is a key aspect of the trial's relevance.",
+      "chunk_ids": [
+        "P10",
+        "P12",
+        "P13"
+      ]
+    },
+    "paper_methodology": {
+      "score": 5,
+      "reason": "The thread provides some details about the trial design, such as the randomization, sample size, and outcomes. However, it does not provide a clear description of the randomization process, the specific groups being compared, or the methods used to measure outcomes. The thread also does not discuss the blinding of the trial, which is a critical aspect of the methodology. The thread also does not mention the interim analysis or the stopping rule, which are important for understanding the trial's methodology.",
+      "chunk_ids": [
+        "P3",
+        "P5",
+        "P13"
+      ]
+    },
+    "thread_organization": {
+      "score": 7,
+      "reason": "The thread progresses coherently from the question of whether to provide bag-mask ventilation between induction and laryngoscopy, through the methods and results, to the interpretation and limitations. However, the thread could benefit from a more structured format, such as a clear introduction and conclusion. The thread also includes some tangential information, such as the use of non-invasive ventilation, which may distract from the main findings.",
+      "chunk_ids": [
+        "P1",
+        "P2",
+        "P10",
+        "P12",
+        "P13"
+      ]
+    },
+    "clarity": {
+      "score": 8,
+      "reason": "The thread is generally clear and precise, with complete sentences and clear group/outcome labels. However, some technical terms, such as 'relative risk' and '95% CI', are used without explanation, which may be confusing for readers who are not familiar with these terms. The thread also includes some tangential information, such as the use of non-invasive ventilation, which may distract from the main findings.",
+      "chunk_ids": [
+        "P1",
+        "P2",
+        "P10",
+        "P12",
+        "P13"
+      ]
+    },
+    "engagement": {
+      "score": 6,
+      "reason": "The thread offers an accurate hook and clear stakes, but the takeaways are somewhat vague. The thread does not provide specific recommendations or actionable advice, which may limit its usefulness. The thread also includes some tangential information, such as the use of non-invasive ventilation, which may distract from the main findings. The thread does not use unnecessary hashtags or clinical advice, which is a positive aspect.",
+      "chunk_ids": [
+        "P1",
+        "P2",
+        "P10",
+        "P12",
+        "P13"
+      ]
+    },
+    "evidence_limitations": "The thread explicitly defers independent factual verification to manual review, which is a workflow limitation, not a confirmed factual error. The thread does not provide enough detail to fully assess the accuracy of the claims, and some claims are not supported by the evidence provided.",
+    "uncapped_scores": {
+      "results_relevance": {
+        "score": 5,
+        "reason": "The thread discusses the primary findings of the PreVent trial, including the effect of bag-mask ventilation on oxygen saturation and aspiration. However, the thread does not explicitly state the primary results, such as the difference in the lowest oxygen saturation between the groups, which is a critical part of the trial's main finding. The thread also does not discuss the statistical significance of the results, which is important for understanding the relevance of the findings. The thread also lacks a clear statement of the primary hypothesis being tested, which is a key aspect of the trial's relevance.",
+        "chunk_ids": [
+          "P10",
+          "P12",
+          "P13"
+        ]
+      },
+      "paper_methodology": {
+        "score": 5,
+        "reason": "The thread provides some details about the trial design, such as the randomization, sample size, and outcomes. However, it does not provide a clear description of the randomization process, the specific groups being compared, or the methods used to measure outcomes. The thread also does not discuss the blinding of the trial, which is a critical aspect of the methodology. The thread also does not mention the interim analysis or the stopping rule, which are important for understanding the trial's methodology.",
+        "chunk_ids": [
+          "P3",
+          "P5",
+          "P13"
+        ]
+      },
+      "thread_organization": {
+        "score": 7,
+        "reason": "The thread progresses coherently from the question of whether to provide bag-mask ventilation between induction and laryngoscopy, through the methods and results, to the interpretation and limitations. However, the thread could benefit from a more structured format, such as a clear introduction and conclusion. The thread also includes some tangential information, such as the use of non-invasive ventilation, which may distract from the main findings.",
+        "chunk_ids": [
+          "P1",
+          "P2",
+          "P10",
+          "P12",
+          "P13"
+        ]
+      },
+      "clarity": {
+        "score": 8,
+        "reason": "The thread is generally clear and precise, with complete sentences and clear group/outcome labels. However, some technical terms, such as 'relative risk' and '95% CI', are used without explanation, which may be confusing for readers who are not familiar with these terms. The thread also includes some tangential information, such as the use of non-invasive ventilation, which may distract from the main findings.",
+        "chunk_ids": [
+          "P1",
+          "P2",
+          "P10",
+          "P12",
+          "P13"
+        ]
+      },
+      "engagement": {
+        "score": 6,
+        "reason": "The thread offers an accurate hook and clear stakes, but the takeaways are somewhat vague. The thread does not provide specific recommendations or actionable advice, which may limit its usefulness. The thread also includes some tangential information, such as the use of non-invasive ventilation, which may distract from the main findings. The thread does not use unnecessary hashtags or clinical advice, which is a positive aspect.",
+        "chunk_ids": [
+          "P1",
+          "P2",
+          "P10",
+          "P12",
+          "P13"
+        ]
+      },
+      "evidence_limitations": "The thread explicitly defers independent factual verification to manual review, which is a workflow limitation, not a confirmed factual error. The thread does not provide enough detail to fully assess the accuracy of the claims, and some claims are not supported by the evidence provided."
+    },
+    "factuality_audit": {
+      "posts": [
+        {
+          "post_number": 1,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "ICU Practice - Return to Basics: For the average RSI - rapid sequence intubation (no cardiac arrest, no active emesis), do you provide bag-mask ventilation between induction and laryngoscopy (I & L)?",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            },
+            {
+              "claim": "ICU Practice - Return to Basics: For the average RSI - rapid sequence intubation (no cardiac arrest, no active emesis), do you provide bag-mask ventilation between induction and laryngoscopy (I & L)?",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "paper_methodology",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 2,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "RSI flow(s):",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 3,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "In PreVent, a multicenter, randomized trial conducted in 7 academic 🇺🇸 ICUs and published in 2019, 401 critically ill adults were randomly assigned to receive either ventilation with a bag-mask device (BMV) or no ventilation (NoV) between I & L",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 4,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "The median lowest O2 saturation was 96% in the bag-mask ventilation group and 93% in the no-ventilation group (P=0.01). In addition, 10.9% in the bag-mask ventilation group had severe hypoxemia (O2 sat < 80%) versus 22.8% in the no-ventilation group",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 5,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Of interest, the incidence of operator-reported aspiration was numerically lower in the bag-mask ventilation group than in the no-ventilation group (2.5% versus 4.0%; P=0.41)",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 6,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "There is so much interesting information in this 11-pages manuscript & its companions, the 96-pages protocol and 44-pages addendum: For example:",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 7,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "1. preoxygenation with a bag-mask device before induction was more common in the BVM group (39.7% vs 10.9%; RR, 3.65; 95% CI, 2.37-5.60). Conversely, preoxygenation with NIV or HFNC was less common in the BVM group (27.6% vs 44.1%; RR 0.63; 95% CI, 0.48-0.82)",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 8,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "2. the time from induction to laryngoscopy during which bag-mask ventilation could be provided was 98 sec in the BMV group and 72 sec in the NoV group (mean difference, 13.8 sec; 95% CI, −1.1 to 28.6)",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 9,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "3. ~20% in the NoV group received NO supplemental oxygen between induction and laryngoscopy but ~20% in the NoV did require bag-mask ventilation between I & L",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 10,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "4. Virtual laryngoscope was used in (only) ~35% of intubations as the initial device 5. Median time from induction to intubation was ~ 2 min and 30 sec 6. No LMA was used in any intubation and many other interesting data points...",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 11,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Huge respect for the Pragmatic Critical Care Research Group and their contributions! #foamed #foamcc #meded #MedTwitter",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        }
+      ],
+      "major_contradictions": 0,
+      "unsupported_claims": 12,
+      "verification_version": "manual-review-deferred-v1",
+      "verification_deferred": true
+    },
+    "score_caps": [],
+    "review_metadata": {
+      "status": "provisional",
+      "manual_review_required": true,
+      "verification_policy": "manual-review-one-pass-v1"
+    }
+  },
+  "average": 6.2,
+  "elapsed_seconds": 334.591840100009
+}

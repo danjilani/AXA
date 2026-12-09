@@ -1,0 +1,141 @@
+{
+  "status": "finished",
+  "config": {
+    "cases": [
+      {
+        "id": "peptic",
+        "directory": "PEPTIC",
+        "reference_relationship": "Paul Young, corresponding author",
+        "evaluation_role": "development",
+        "evaluation_note": "Used during development/tuning; not an untouched held-out case",
+        "sources": [
+          "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\PEPTIC\\paper\\paper.txt"
+        ],
+        "reference": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\PEPTIC\\tweets\\tweets.json",
+        "paper_characters": 69713,
+        "paper_hash": "bc767459572ff9bcf898d4812f9704774e99d818015e977acda8350e212f775b",
+        "reference_hash": "add9e1236855e0864a395982541acb064285429b13bf0f8344ab9a18f2c9bb5c",
+        "reference_post_count": 28,
+        "fixed_baseline_hash": "165af4b3ab53c3822fcaa9872425f301e879416648a0e17b5bfa6d190a74a971"
+      },
+      {
+        "id": "vitamins",
+        "directory": "VITAMINS",
+        "reference_relationship": "Independent commentator, not a paper author",
+        "sources": [
+          "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\VITAMINS\\paper\\paper.txt"
+        ],
+        "reference": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\VITAMINS\\tweets\\tweets.json",
+        "paper_characters": 61004,
+        "paper_hash": "3216ef664d155a12e7961545c4eb0bc75e770b4f7eb4aa78456fa158622623ef",
+        "reference_hash": "2e523ae6ff4f0179bb6e6fd92ade5786234bcf5617f0c45e9fdb1de9a978eb2e",
+        "reference_post_count": 25,
+        "fixed_baseline_hash": "c711f711661babb947da26f8bfc92926d40d0be9e6ec139dc23ff618bf43bf0d"
+      },
+      {
+        "id": "andromeda",
+        "directory": "ADROMEDA-SHOCK-2",
+        "reference_relationship": "Trial-author status not verified",
+        "sources": [
+          "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt"
+        ],
+        "reference": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\tweets\\tweets.json",
+        "paper_characters": 89377,
+        "paper_hash": "9e51a3ce7ed729842f9007a7816c0acbad718e4c4058c5efa7814ad4cb51fcb6",
+        "reference_hash": "840f5a4e177e6417ffff85a0bcccc70ab3c541322c2ec672b11e4ad4c787dbc0",
+        "reference_post_count": 10,
+        "fixed_baseline_hash": "38ab268b3eead1127e026fd8b5825abe0dfd8a4ac026b764052dba2f2fa8520a"
+      },
+      {
+        "id": "preoxi",
+        "directory": "PREOXI",
+        "reference_relationship": "Independent clinical commentator; paper-author identity not verified",
+        "sources": [
+          "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\PREOXI\\paper\\paper.txt"
+        ],
+        "reference": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\PREOXI\\tweets\\tweets.json",
+        "paper_characters": 57955,
+        "paper_hash": "ca81a28c58183973f32ede983f663ae6d9c177ad4b927459393b2624ce921d99",
+        "reference_hash": "2d1cf46032efebe690b1954bbd1e101d398df9940f81cfdb44cf39f72b463d81",
+        "reference_post_count": 12,
+        "fixed_baseline_hash": "220155a73d28adc67fd34345b8b1cbc7695f44401e9d576362b9c4757979fcc1"
+      },
+      {
+        "id": "prevent",
+        "directory": "PREVENT",
+        "reference_relationship": "Independent clinical commentator; paper-author identity not verified",
+        "sources": [
+          "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\PREVENT\\paper\\paper.txt"
+        ],
+        "reference": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\PREVENT\\tweets\\tweets.json",
+        "paper_characters": 49165,
+        "paper_hash": "4dc2d3d0ad2acb9d2f22c52593899ad75b52bfd0e53e8c32861122ba496ba70b",
+        "reference_hash": "9b3f9684c597955960a9fe8c029d19412c3b82257663a50df49cabb72673b746",
+        "reference_post_count": 11,
+        "fixed_baseline_hash": "21ffa8d63803ca032600a396968ab7e3c4b6f7a230ad6a852e233c01f8df5569"
+      },
+      {
+        "id": "challenge",
+        "directory": "CHALLENGE",
+        "reference_relationship": "Independent clinical commentator, not a paper author",
+        "sources": [
+          "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\paper\\paper.txt"
+        ],
+        "reference": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\CHALLENGE\\tweets\\tweets.json",
+        "paper_characters": 55872,
+        "paper_hash": "04b846b2f92855b0f021f1222891c8e64fa36439e9894f83f9dcf779ae55a745",
+        "reference_hash": "e7ac7bd765c9a4c2e0feca07a9747602e4848a309bfa7e5f11f62b52a5ddf6a1",
+        "reference_post_count": 16,
+        "fixed_baseline_hash": "e33ccab71eea569a3701ce7fefa3746872f3cb8bae7a0ca91db75b095786bda0"
+      }
+    ],
+    "systems": [
+      "axa_final",
+      "v1",
+      "codex_fullpaper",
+      "axa_no_critic"
+    ],
+    "attempts": 3,
+    "k": 3,
+    "model": "axa-local",
+    "judge_model": "axa-local",
+    "codex_model": null,
+    "codex_baseline_mode": "fixed",
+    "codex_baseline_dir": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\codex_tweets\\eight_post_threads",
+    "embedding_model": "axa-embed-cpu",
+    "endpoint": "http://localhost:11434/v1",
+    "iterations": 3,
+    "critic_iterations": 0,
+    "manual_review": true,
+    "critic_target": 9.0,
+    "retrieval_k": 5,
+    "request_timeout": 300,
+    "critic_timeout": 1200,
+    "judge_timeout": 1200,
+    "trial_timeout": 3600,
+    "evidence_characters": 32000,
+    "rubric": "Before assigning scores, explicitly compare every numerical claim with its\nactual endpoint, group, time point and source passage. Distinguish observed\nevent rates from median physiological measurements and power assumptions;\ndistinguish interim enrollment from final sample size. Verify claims about\nabsence of harms against the adverse-event results. Mere occurrence of the same\nnumber somewhere in a passage is insufficient. Describe source-backed mismatches\nin critical_issues with a short exact source quotation. Wrong primary results,\nreversed groups or dismissal of reported harms are catastrophic_failure=true:\ncap results_relevance and paper_methodology at 2, even if prose is fluent.\nWhen a material factual claim cannot be checked from the excerpts, explain the\ngap and cap its affected science criterion at 5 rather than presuming accuracy.\n- results_relevance: Does the thread prioritize the actual primary findings and\n  important secondary results? Verify observed results versus power assumptions,\n  endpoint identity, group ordering, effect measure, numbers, uncertainty, and\n  whether conclusions overstate significance. A wrong primary result is a severe\n  defect. Shared topic words alone do not make a thread relevant.\n- paper_methodology: Does it accurately communicate population, design,\n  randomization, comparison, outcomes, and important limitations at a level\n  appropriate to a short thread? Penalize invented methods and presenting an\n  observational or subgroup result as the primary randomized comparison.\n- thread_organization: Does it progress coherently from question/context through\n  methods and results to interpretation/limitations, without repetition, abrupt\n  sentence splits, disconnected posts, or excessive attention to analysis plans?\n  Missing introduction/conclusion prevents an excellent organization score.\n- clarity: Is the text readable and precise for scientifically literate readers,\n  with explained terminology, complete sentences, and clear group/outcome labels?\n- engagement: Does it offer an accurate hook, clear stakes, and useful takeaways\n  that encourage reading? Do not reward clickbait, exaggerated effects, fear,\n  unwarranted certainty, unnecessary hashtags, or unsupported clinical advice.\n  A generic study-summary opening or vague 'future research' ending should score\n  at most 6 here; repeating power/method details is not a substitute for discussion.\n\nApply a consistent scale: 1-2 unacceptable/major failures; 3-4 weak with substantial\ndefects; 5-6 adequate but incomplete or uneven; 7-8 good with limited weaknesses;\n9-10 excellent and unusually complete for the task. Judge the entire thread, not\njust its opening post. Do not inflate scores merely because source IDs exist.",
+    "current_code_hash": "a4cee2cffc05f1693ad98fda8ee7ca749db416a57b7cfa4df9dd0ff32dd17a4b",
+    "v1_commit": "21299797643fdf072b700e36174925b765f9c5a9",
+    "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+    "dependencies": "aiohappyeyeballs==2.7.1\naiohttp==3.14.5\naiosignal==1.4.0\naiosqlite==0.22.1\nannotated-types==0.8.0\nanyio==4.15.1\nattrs==26.1.0\nbeautifulsoup4==4.15.0\ncertifi==2026.10.23\ncffi==2.1.1\ncharset-normalizer==3.5.2\nclick==8.5.0\ncolorama==0.4.6\ncryptography==50.0.2\ndistro==1.9.0\nfonttools==4.68.0\nfrozenlist==1.8.0\nh11==0.16.0\nhttpcore==1.0.9\nhttpcore2==2.16.0\nhttpx==0.28.1\nhttpx-sse==0.4.3\nhttpx2==2.16.0\nidna==3.20\niniconfig==2.3.1\njiter==0.18.0\njsonpatch==1.38\njsonpointer==3.6\njsonschema==4.26.0\njsonschema-specifications==2025.9.1\nlangchain==1.4.7\nlangchain-classic==1.0.8\nlangchain-community==0.4.2\nlangchain-core==1.7.3\nlangchain-mcp-adapters==0.3.2\nlangchain-openai==1.7.3\nlangchain-protocol==0.0.20\nlangchain-text-splitters==1.1.3\nlanggraph==1.2.18\nlanggraph-checkpoint==4.3.1\nlanggraph-checkpoint-sqlite==3.1.2\nlanggraph-prebuilt==1.1.1\nlanggraph-sdk==0.4.10\nlangsmith==0.14.16\nlxml==6.1.3\nmcp==1.30.0\nmultidict==7.2.1\nnumpy==2.5.4\nopenai==3.41.0\norjson==3.13.0\normsgpack==1.13.0\npackaging==26.3\npluggy==1.7.0\npropcache==0.5.4\npycparser==3.12\npydantic==2.14.2\npydantic-settings==2.16.2\npydantic_core==2.50.2\nPygments==2.21.0\nPyJWT==2.15.1\npypdf==6.21.4\npytest==9.2.0\npython-docx==1.2.0\npython-dotenv==1.2.4\npython-multipart==0.0.32\npywin32==312\nPyYAML==6.0.3\nrank-bm25==0.2.2\nreferencing==0.37.0\nregex==2026.9.29\nrequests==2.34.2\nrequests-toolbelt==1.0.0\nrpds-py==2026.9.1\nsniffio==1.3.1\nsoupsieve==3.0.4\nSQLAlchemy==2.1.6\nsqlite-vec==0.1.9\nsse-starlette==3.6.0\nstarlette==1.10.0\ntenacity==9.2.1\ntiktoken==0.14.0\ntruststore==0.10.5\ntyping-inspection==0.4.4\ntyping_extensions==4.16.0\nurllib3==2.8.0\nuuid_utils==0.19.0\nuvicorn==0.54.0\nwebsockets==17.3\nxxhash==4.0.2\nyarl==1.25.1\nzstandard==0.25.0\n",
+    "system": "axa_final",
+    "sources": [
+      "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\PREVENT\\paper\\paper.txt"
+    ],
+    "code_root": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files"
+  },
+  "artifact_status": "complete_draft_available",
+  "pipeline_success": true,
+  "complete": true,
+  "stop_reason": "complete",
+  "critic_status": "scored",
+  "critic_loop_status": "manual_review",
+  "revision_error": "",
+  "regeneration_error": "",
+  "critic_error": "",
+  "manual_review_required": true,
+  "quality_approved": false,
+  "scoring_protocol": "manual-review-one-pass-v1",
+  "elapsed_seconds": 195.6980434000725
+}

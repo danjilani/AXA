@@ -1,0 +1,70 @@
+{
+  "exceptions": [
+    {
+      "type": "DraftValidationError",
+      "message": "Generated thread cites chunk IDs that were not retrieved.",
+      "correction": {
+        "issues": [
+          {
+            "field": "posts.6.chunk_ids",
+            "problem": "Cited chunk IDs were not retrieved.",
+            "invalid_ids": [
+              ""
+            ]
+          }
+        ],
+        "previous_output": {
+          "posts": [
+            {
+              "text": "The study aimed to assess the impact of a new treatment on in-hospital mortality in ICU patients. The primary outcome was in-hospital all-cause mortality within 90 days of ICU admission. Chunk_ids: [M49, M50]",
+              "chunk_ids": [
+                "M49",
+                "M50"
+              ]
+            },
+            {
+              "text": "Statistical analysis was planned before the database was locked and detailed in Supplement 1. The study had 80% power to detect a 2.4% reduction in in-hospital mortality. Chunk_ids: [M51]",
+              "chunk_ids": [
+                "M51"
+              ]
+            },
+            {
+              "text": "The analysis used individual patient data and generalized estimating equations, adjusting for randomization batch and order of treatment. Chunk_ids: [M52]",
+              "chunk_ids": [
+                "M52"
+              ]
+            },
+            {
+              "text": "Secondary outcomes included upper GI bleeding, C. difficile infection, ICU and hospital lengths of stay, and ventilator use. Data were collected from registries and trial-specific sources. Chunk_ids: [M50]",
+              "chunk_ids": [
+                "M50"
+              ]
+            },
+            {
+              "text": "All analyses were conducted using Stata, with a 2-sided P-value of 0.05. Findings for secondary outcomes should be interpreted cautiously due to multiple comparisons. Chunk_ids: [M56]",
+              "chunk_ids": [
+                "M56"
+              ]
+            },
+            {
+              "text": "The study had limitations, including potential type I error from multiple comparisons and the need for cautious interpretation of secondary outcomes. Chunk_ids: [M56]",
+              "chunk_ids": [
+                "M56"
+              ]
+            },
+            {
+              "text": "Patient characteristics and results will be detailed in subsequent posts. Complete: false, Reason: Need patient characteristics and results details.",
+              "chunk_ids": [
+                ""
+              ]
+            }
+          ],
+          "complete": false,
+          "reason": "Need patient characteristics and results details."
+        }
+      },
+      "rejected_output": null
+    }
+  ],
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\comparison_worker.py\", line 99, in main\n    result = asyncio.run(axa.run_axa(state, **options))\n  File \"C:\\Users\\Daniel\\miniconda3\\Lib\\asyncio\\runners.py\", line 195, in run\n    return runner.run(main)\n           ~~~~~~~~~~^^^^^^\n  File \"C:\\Users\\Daniel\\miniconda3\\Lib\\asyncio\\runners.py\", line 118, in run\n    return self._loop.run_until_complete(task)\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^\n  File \"C:\\Users\\Daniel\\miniconda3\\Lib\\asyncio\\base_events.py\", line 725, in run_until_complete\n    return future.result()\n           ~~~~~~~~~~~~~^^\n  File \"C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\evaluation_results\\comparison-full-manual-review\\v1_snapshot\\files\\AXA.py\", line 348, in run_axa\n    return await axa.ainvoke(initial_state, context=context, config={\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<3 lines>...\n    })\n    ^^\n  File \"C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\.venv\\Lib\\site-packages\\langgraph\\pregel\\main.py\", line 4178, in ainvoke\n    async for chunk in self.astream(\n    ...<30 lines>...\n            chunks.append(chunk)\n  File \"C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\.venv\\Lib\\site-packages\\langgraph\\pregel\\main.py\", line 3529, in astream\n    async for _ in runner.atick(\n    ...<16 lines>...\n            yield o\n  File \"C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\.venv\\Lib\\site-packages\\langgraph\\pregel\\_runner.py\", line 395, in atick\n    await arun_with_retry(\n    ...<15 lines>...\n    )\n  File \"C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\.venv\\Lib\\site-packages\\langgraph\\pregel\\_retry.py\", line 737, in arun_with_retry\n    return await task.proc.ainvoke(task.input, config)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\.venv\\Lib\\site-packages\\langgraph\\_internal\\_runnable.py\", line 756, in ainvoke\n    input = await asyncio.create_task(\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^\n        step.ainvoke(input, config, **kwargs), context=context\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\.venv\\Lib\\site-packages\\langgraph\\_internal\\_runnable.py\", line 522, in ainvoke\n    ret = await self.afunc(*args, **kwargs)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\evaluation_results\\comparison-full-manual-review\\v1_snapshot\\files\\AXA.py\", line 288, in gen_thread\n    return await generate_draft(state, runtime.context.llm)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\evaluation_results\\comparison-full-manual-review\\v1_snapshot\\files\\AXA.py\", line 323, in generate_draft\n    raise DraftValidationError('Generated thread cites chunk IDs that were not retrieved.',\n                               issues=issues, previous_output=draft.model_dump())\nAXA.DraftValidationError: Generated thread cites chunk IDs that were not retrieved.\nDuring task with name 'gen_thread' and id 'e3ac86d0-b9f3-7ebb-2fc8-e69a869f0cb9'\n"
+}

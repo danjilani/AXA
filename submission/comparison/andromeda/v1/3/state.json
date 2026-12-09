@@ -1,0 +1,994 @@
+{
+  "fps": [
+    "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt"
+  ],
+  "chunks": [
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M0",
+      "chunk_text": "JAMA\n. 2025 Oct 29;334(22):1988–1999. doi: 10.1001/jama.2025.20402\nSearch in PMC\nSearch in PubMed\nView in NLM Catalog\nAdd to search\nPersonalized Hemodynamic Resuscitation Targeting Capillary Refill Time in Early Septic Shock\nThe ANDROMEDA-SHOCK-2 Randomized Clinical Trial\nThe ANDROMEDA-SHOCK-2 Investigators for the ANDROMEDA Research Network, Spanish Society of Anesthesiology, Reanimation and Pain Therapy (SEDAR), and Latin American Intensive Care Network (LIVEN), Glenn Hernandez\nGlenn Hernandez, MD, PhD\n1Departamento de Medicina Intensiva, Facultad de Medicina, Pontificia Universidad Católica de Chile, Santiago, Chile\n2Red de Salud UC Christus, Santiago, Chile\nFind articles by Glenn Hernandez\n1,2,✉, Gustavo A Ospina-Tascón\nGustavo A Ospina-Tascón, MD, PhD\n3Department of Intensive Care Medicine, Fundación Valle del Lili, Cali, Colombia\n4Translational Research Laboratory in Critical Care Medicine (TransLab CCM), Universidad Icesi, Cali, Colombia\nFind articles by Gustavo A Ospina-Tascón"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M1",
+      "chunk_text": "4Translational Research Laboratory in Critical Care Medicine (TransLab CCM), Universidad Icesi, Cali, Colombia\nFind articles by Gustavo A Ospina-Tascón\n3,4, Eduardo Kattan\nEduardo Kattan, MD, PhD\n1Departamento de Medicina Intensiva, Facultad de Medicina, Pontificia Universidad Católica de Chile, Santiago, Chile\n2Red de Salud UC Christus, Santiago, Chile\nFind articles by Eduardo Kattan\n1,2, Miguel Ibarra-Estrada\nMiguel Ibarra-Estrada, MD\n5Unidad de Terapia Intensiva, Hospital Civil Fray Antonio Alcalde, Universidad de Guadalajara, Guadalajara, Jalisco, México\nFind articles by Miguel Ibarra-Estrada\n5, Fernando Ramasco\nFernando Ramasco, MD, PhD\n6Department of Anaesthesiology and Surgical Intensive Care, Hospital Universitario de La Princesa, Madrid, Spain\nFind articles by Fernando Ramasco\n6, Nicolás Orozco\nNicolás Orozco, MD, MSc\n3Department of Intensive Care Medicine, Fundación Valle del Lili, Cali, Colombia\nFind articles by Nicolás Orozco\n3, Karla Ramos\nKarla Ramos, RN, MSc"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M2",
+      "chunk_text": "6, Nicolás Orozco\nNicolás Orozco, MD, MSc\n3Department of Intensive Care Medicine, Fundación Valle del Lili, Cali, Colombia\nFind articles by Nicolás Orozco\n3, Karla Ramos\nKarla Ramos, RN, MSc\n1Departamento de Medicina Intensiva, Facultad de Medicina, Pontificia Universidad Católica de Chile, Santiago, Chile\nFind articles by Karla Ramos\n1, Jose Luis Aldana\nJose Luis Aldana, MD, MSc\n3Department of Intensive Care Medicine, Fundación Valle del Lili, Cali, Colombia\nFind articles by Jose Luis Aldana\n3, Giorgio Ferri\nGiorgio Ferri, MD, MSc\n7Unidad de Cuidados Intensivos, Hospital Barros Luco Trudeau, Santiago, Chile\nFind articles by Giorgio Ferri\n7, Olfa Hamzaoui\nOlfa Hamzaoui, MD, PhD\n8Service de Médecine Intensive-Réanimation polyvalente, Hôpital Robert-Debré, CHU de Reims, Reims, France\nFind articles by Olfa Hamzaoui\n8, Daniel De Backer\nDaniel De Backer, MD, PhD\n9Department of Intensive Care Medicine, CHIREC Hospitals, Université Libre de Bruxelles, Brussels, Belgium"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M3",
+      "chunk_text": "Find articles by Olfa Hamzaoui\n8, Daniel De Backer\nDaniel De Backer, MD, PhD\n9Department of Intensive Care Medicine, CHIREC Hospitals, Université Libre de Bruxelles, Brussels, Belgium\nFind articles by Daniel De Backer\n9, Jean-Louis Teboul\nJean-Louis Teboul, MD, PhD\n10Faculté de Médecine Paris-Saclay, Université Paris-Saclay, Le Kremlin-Bicêtre, Paris, France\nFind articles by Jean-Louis Teboul\n10, Antoine Vieillard-Baron\nAntoine Vieillard-Baron, MD, PhD\n11Medical and Surgical Intensive Care Unit, GHU Paris-Saclay, Assistance Publique Hôpitaux de Paris, University Hospital Ambroise Paré, Boulogne-Billancourt, France\nFind articles by Antoine Vieillard-Baron\n11, Lucas Petri Damiani\nLucas Petri Damiani, PhD\n12Hcor Research Institute, São Paulo, Brazil\nFind articles by Lucas Petri Damiani\n12, Gustavo A García-Gallardo\nGustavo A García-Gallardo, MD\n3Department of Intensive Care Medicine, Fundación Valle del Lili, Cali, Colombia\nFind articles by Gustavo A García-Gallardo\n3, Sebastian Morales"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M4",
+      "chunk_text": "Gustavo A García-Gallardo, MD\n3Department of Intensive Care Medicine, Fundación Valle del Lili, Cali, Colombia\nFind articles by Gustavo A García-Gallardo\n3, Sebastian Morales\nSebastian Morales, MD\n1Departamento de Medicina Intensiva, Facultad de Medicina, Pontificia Universidad Católica de Chile, Santiago, Chile\nFind articles by Sebastian Morales\n1, Paula Carmona Garcia\nPaula Carmona Garcia, MD, PhD\n13Department of Anesthesiology and Critical Care, Hospital Universitari i Politècnic La Fe, Valencia, Spain\nFind articles by Paula Carmona Garcia\n13, Rosa Mendez\nRosa Mendez, MD\n6Department of Anaesthesiology and Surgical Intensive Care, Hospital Universitario de La Princesa, Madrid, Spain\nFind articles by Rosa Mendez\n6, Thierry Hernandez-Gilsoul\nThierry Hernandez-Gilsoul, MD, MPH\n14Emergency Department, National Institute of Medical Sciences and Nutrition Salvador Zubiran, Mexico City, México\nFind articles by Thierry Hernandez-Gilsoul\n14, Orlando R Pérez-Nieto\nOrlando R Pérez-Nieto, MD"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M5",
+      "chunk_text": "Find articles by Thierry Hernandez-Gilsoul\n14, Orlando R Pérez-Nieto\nOrlando R Pérez-Nieto, MD\n15Intensive Care Unit, Hospital General San Juan del Río, Querétaro, México\nFind articles by Orlando R Pérez-Nieto\n15, Claudia Olea Vielba\nClaudia Olea Vielba, MD\n16Department of Anesthesia and Intensive Care, Hospital Universitario 12 de Octubre, Madrid, Spain\nFind articles by Claudia Olea Vielba\n16, Silvia Ramos\nSilvia Ramos, MD, PhD\n17Department of Anesthesiology and Resuscitation, Gregorio Marañón University Hospital, Madrid, Spain\nFind articles by Silvia Ramos\n17, David Dominguez\nDavid Dominguez, MD, PhD\n18Department of Anesthesiology, Hospital Universitario N.S. de Candelaria, Santa Cruz de Tenerife, Spain\nFind articles by David Dominguez\n18, Mario Bruna\nMario Bruna, MD\n19Unidad de Cuidados Intensivos, Hospital de Quilpué, Quilpué, Chile\nFind articles by Mario Bruna\n19, Sascha David\nSascha David, MD\n20Institute of Intensive Care Medicine, University Hospital Zurich, Zurich, Switzerland"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M6",
+      "chunk_text": "Find articles by Mario Bruna\n19, Sascha David\nSascha David, MD\n20Institute of Intensive Care Medicine, University Hospital Zurich, Zurich, Switzerland\nFind articles by Sascha David\n20, Pedro D Wendel-Garcia\nPedro D Wendel-Garcia, MD, MSc\n20Institute of Intensive Care Medicine, University Hospital Zurich, Zurich, Switzerland\n21Division of Cardiothoracic and Vascular Anaesthesia and Intensive Care Medicine, Department of Anaesthesia, General Intensive Care and Pain Management, Medical University of Vienna, Vienna, Austria\nFind articles by Pedro D Wendel-Garcia\n20,21, María Galiana-Ivars\nMaría Galiana-Ivars, MD, MSc\n22Anaesthesiology and Reanimation Service, Hospital General Universitario Dr. Balmis, Alicante, Spain\nFind articles by María Galiana-Ivars\n22, Sheila Nainan Myatra\nSheila Nainan Myatra, MD\n23Department of Anaesthesiology, Critical Care and Pain, Tata Memorial Hospital, Homi Bhabha National Institute, Mumbai, India\nFind articles by Sheila Nainan Myatra\n23, Antonio Messina"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M7",
+      "chunk_text": "23Department of Anaesthesiology, Critical Care and Pain, Tata Memorial Hospital, Homi Bhabha National Institute, Mumbai, India\nFind articles by Sheila Nainan Myatra\n23, Antonio Messina\nAntonio Messina, MD, PhD\n24IRCCS Humanitas Research Hospital, Rozzano, Milan, Italy\nFind articles by Antonio Messina\n24, Maurizio Cecconi\nMaurizio Cecconi, MD, PhD\n24IRCCS Humanitas Research Hospital, Rozzano, Milan, Italy\nFind articles by Maurizio Cecconi\n24, Mario Pozo\nMario Pozo, MD\n25Servicio de Terapia Intensiva, Hospital Británico de Buenos Aires, Buenos Aires, Argentina\nFind articles by Mario Pozo\n25, Macarena Amthauer\nMacarena Amthauer, RN, MSc\n1Departamento de Medicina Intensiva, Facultad de Medicina, Pontificia Universidad Católica de Chile, Santiago, Chile\nFind articles by Macarena Amthauer\n1, Eva Higuera\nEva Higuera, MD\n26Anaesthesiology and Reanimation Service, Complejo Asistencial Universitario de León, León, Spain\nFind articles by Eva Higuera\n26, Zainab Al Duhalib"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M8",
+      "chunk_text": "1, Eva Higuera\nEva Higuera, MD\n26Anaesthesiology and Reanimation Service, Complejo Asistencial Universitario de León, León, Spain\nFind articles by Eva Higuera\n26, Zainab Al Duhalib\nZainab Al Duhalib, MD, MSc\n27Critical Care Medicine Department, King Faisal Specialist Hospital & Research Centre, Riyadh, Saudi Arabia\nFind articles by Zainab Al Duhalib\n27, Jesús Rico-Feijoo\nJesús Rico-Feijoo, MD, PhD\n28Department of Anesthesia, Río Hortega University Hospital, Valladolid, Spain\nFind articles by Jesús Rico-Feijoo\n28, Carolina Ferrer-Gómez\nCarolina Ferrer-Gómez, MD, PhD\n29Department of Anesthesia, Critical Care and Pain Unit, University General Hospital, Valencia, Spain\nFind articles by Carolina Ferrer-Gómez\n29, Ana Pérez-Carbonell\nAna Pérez-Carbonell, MD, PhD\n30Anesthesiology and Critical Care, Hospital General Universitario de Elche, Alicante, Spain\nFind articles by Ana Pérez-Carbonell\n30, Sara Martinez-Castro\nSara Martinez-Castro, MD, PhD"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M9",
+      "chunk_text": "30Anesthesiology and Critical Care, Hospital General Universitario de Elche, Alicante, Spain\nFind articles by Ana Pérez-Carbonell\n30, Sara Martinez-Castro\nSara Martinez-Castro, MD, PhD\n31Anesthesia and Critical Care Department, Hospital Clínico Universitario de Valencia, Valencia, Spain\nFind articles by Sara Martinez-Castro\n31, Francisco Javier Redondo Calvo\nFrancisco Javier Redondo Calvo, MD, PhD\n32Department of Anesthesiology and Critical Care Medicine, University General Hospital, Ciudad Real, Spain\nFind articles by Francisco Javier Redondo Calvo\n32, Marc Vives\nMarc Vives, MD, PhD\n33Department of Anesthesia & Critical Care, Clinica Universidad de Navarra, Pamplona, Spain\nFind articles by Marc Vives\n33, Hector Fabio Sanchez\nHector Fabio Sanchez, MD, MSc\n34Hospital Universitario Departamental de Nariño, Nariño, Colombia\nFind articles by Hector Fabio Sanchez\n34, Iñaki Bilbao\nIñaki Bilbao, MD\n35Servicio de Anestesia y Reanimación del Hospital Universitario de Cruces, Barakaldo, Spain"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M10",
+      "chunk_text": "Find articles by Hector Fabio Sanchez\n34, Iñaki Bilbao\nIñaki Bilbao, MD\n35Servicio de Anestesia y Reanimación del Hospital Universitario de Cruces, Barakaldo, Spain\nFind articles by Iñaki Bilbao\n35, Paula Fernandez\nPaula Fernandez, MD\n36Departamento Medicina Interna, Facultad de Medicina, Universidad de Concepción, Concepción, Chile\nFind articles by Paula Fernandez\n36, Abdulrahman Al-Fares\nAbdulrahman Al-Fares, MD\n37Department of Anesthesia, Critical Care Medicine and Pain Medicine and Kuwait Extracorporeal Life Support Program, Al-Amiri Hospital, Ministry of Health, Kuwait City, Kuwait\nFind articles by Abdulrahman Al-Fares\n37, Adela Benitez-Cano\nAdela Benitez-Cano, MD, PhD\n38Anesthesiology and Intensive Care Department, Hospital del Mar, Barcelona, Spain\nFind articles by Adela Benitez-Cano\n38, Cecilia Gonzalez\nCecilia Gonzalez, MD\n39Sanatorio Parque, Rosario, Santa Fe, Argentina\nFind articles by Cecilia Gonzalez\n39, Luis Felipe Reyes\nLuis Felipe Reyes, MD, PhD"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M11",
+      "chunk_text": "38, Cecilia Gonzalez\nCecilia Gonzalez, MD\n39Sanatorio Parque, Rosario, Santa Fe, Argentina\nFind articles by Cecilia Gonzalez\n39, Luis Felipe Reyes\nLuis Felipe Reyes, MD, PhD\n40Unisabana Center for Translational Science, School of Medicine, Universidad de La Sabana, Chia, Colombia\nFind articles by Luis Felipe Reyes\n40, Job H Rodriguez-Guillen\nJob H Rodriguez-Guillen, MD\n41Critical Care Department, Hospital H+ Querétaro, Querétaro, México\nFind articles by Job H Rodriguez-Guillen\n41, Ana Vaz Cristino\nAna Vaz Cristino, MD\n42Serviço de Medicina Intensiva, Unidade Local de Saúde de Trás-os-Montes e Alto Douro, Vila Real, Portugal\nFind articles by Ana Vaz Cristino\n42, Juan Carlos Pendino\nJuan Carlos Pendino, MD\n43Unidad de Terapia Intensiva, Hospital Provincial del Centenario, Rosario, Santa Fe, Argentina\nFind articles by Juan Carlos Pendino\n43, Guillermo Ortiz\nGuillermo Ortiz, MD, PhD\n44Subred Centro Oriente, Bogota, Colombia\nFind articles by Guillermo Ortiz"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M12",
+      "chunk_text": "Find articles by Juan Carlos Pendino\n43, Guillermo Ortiz\nGuillermo Ortiz, MD, PhD\n44Subred Centro Oriente, Bogota, Colombia\nFind articles by Guillermo Ortiz\n44, Maria Concepción Alonso-Gonzalez\nMaria Concepción Alonso-Gonzalez, MD, MSc\n45Complejo Hospitalario Universitario de Ourense, Ourense, Spain\nFind articles by Maria Concepción Alonso-Gonzalez\n45, Gastón Murias\nGastón Murias, MD\n25Servicio de Terapia Intensiva, Hospital Británico de Buenos Aires, Buenos Aires, Argentina\nFind articles by Gastón Murias\n25, Guadalupe Aguirre-Ávalos\nGuadalupe Aguirre-Ávalos, MD, PhD\n5Unidad de Terapia Intensiva, Hospital Civil Fray Antonio Alcalde, Universidad de Guadalajara, Guadalajara, Jalisco, México\nFind articles by Guadalupe Aguirre-Ávalos\n5, Leonardo Hernández\nLeonardo Hernández, MD\n7Unidad de Cuidados Intensivos, Hospital Barros Luco Trudeau, Santiago, Chile\nFind articles by Leonardo Hernández\n7, Zulay Adriana Calderón Barajas\nZulay Adriana Calderón Barajas, MD, MSc"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M13",
+      "chunk_text": "7Unidad de Cuidados Intensivos, Hospital Barros Luco Trudeau, Santiago, Chile\nFind articles by Leonardo Hernández\n7, Zulay Adriana Calderón Barajas\nZulay Adriana Calderón Barajas, MD, MSc\n16Department of Anesthesia and Intensive Care, Hospital Universitario 12 de Octubre, Madrid, Spain\nFind articles by Zulay Adriana Calderón Barajas\n16, Iratxe Zarragoikoetxea\nIratxe Zarragoikoetxea, MD, PhD\n13Department of Anesthesiology and Critical Care, Hospital Universitari i Politècnic La Fe, Valencia, Spain\nFind articles by Iratxe Zarragoikoetxea\n13, Xavier Monnet\nXavier Monnet, MD, PhD\n46Service de Médecine Intensive-Réanimation, Hôpital de Bicêtre, Université Paris-Saclay, AP-HP, Le Kremlin-Bicêtre, Paris, France\nFind articles by Xavier Monnet\n46, Antoine Goury\nAntoine Goury, MD\n8Service de Médecine Intensive-Réanimation polyvalente, Hôpital Robert-Debré, CHU de Reims, Reims, France\nFind articles by Antoine Goury\n8, Tiago Mendonça dos Santos\nTiago Mendonça dos Santos, PhD"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M14",
+      "chunk_text": "8Service de Médecine Intensive-Réanimation polyvalente, Hôpital Robert-Debré, CHU de Reims, Reims, France\nFind articles by Antoine Goury\n8, Tiago Mendonça dos Santos\nTiago Mendonça dos Santos, PhD\n12Hcor Research Institute, São Paulo, Brazil\n47Insper Institute of Education and Research, São Paulo, Brazil\nFind articles by Tiago Mendonça dos Santos\n12,47, Liliana Vallecilla\nLiliana Vallecilla, MD, MSc\n3Department of Intensive Care Medicine, Fundación Valle del Lili, Cali, Colombia\nFind articles by Liliana Vallecilla\n3, Lucas Martins de Lima\nLucas Martins de Lima, BScIT\n12Hcor Research Institute, São Paulo, Brazil\nFind articles by Lucas Martins de Lima\n12, Erica Sady\nErica Sady, BScPT\n12Hcor Research Institute, São Paulo, Brazil\nFind articles by Erica Sady\n12, Leyla Alegria\nLeyla Alegria, RN, MSc\n1Departamento de Medicina Intensiva, Facultad de Medicina, Pontificia Universidad Católica de Chile, Santiago, Chile\nFind articles by Leyla Alegria\n1, Marlies Ostermann"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M15",
+      "chunk_text": "Leyla Alegria, RN, MSc\n1Departamento de Medicina Intensiva, Facultad de Medicina, Pontificia Universidad Católica de Chile, Santiago, Chile\nFind articles by Leyla Alegria\n1, Marlies Ostermann\nMarlies Ostermann, MD, PhD\n48Department of Critical Care, Guy’s and St Thomas’ NHS Foundation Trust, King’s College, London, United Kingdom\nFind articles by Marlies Ostermann\n48, Jan Bakker\nJan Bakker, MD, PhD\n1Departamento de Medicina Intensiva, Facultad de Medicina, Pontificia Universidad Católica de Chile, Santiago, Chile\n49Department of Intensive Care, Erasmus University Medical Center, Rotterdam, the Netherlands\nFind articles by Jan Bakker\n1,49, Alexandre Biasi Cavalcanti\nAlexandre Biasi Cavalcanti, MD, PhD\n12Hcor Research Institute, São Paulo, Brazil\n50Postgraduate Program of Anesthesiology, Surgical Sciences, and Perioperative Medicine, Faculty of Medicine, Universidade de São Paulo, São Paulo, Brazil\nFind articles by Alexandre Biasi Cavalcanti\n12,50\nAuthor information\nArticle notes"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M16",
+      "chunk_text": "Find articles by Alexandre Biasi Cavalcanti\n12,50\nAuthor information\nArticle notes\nCopyright and License information\n1Departamento de Medicina Intensiva, Facultad de Medicina, Pontificia Universidad Católica de Chile, Santiago, Chile\n2Red de Salud UC Christus, Santiago, Chile\n3Department of Intensive Care Medicine, Fundación Valle del Lili, Cali, Colombia\n4Translational Research Laboratory in Critical Care Medicine (TransLab CCM), Universidad Icesi, Cali, Colombia\n5Unidad de Terapia Intensiva, Hospital Civil Fray Antonio Alcalde, Universidad de Guadalajara, Guadalajara, Jalisco, México\n6Department of Anaesthesiology and Surgical Intensive Care, Hospital Universitario de La Princesa, Madrid, Spain\n7Unidad de Cuidados Intensivos, Hospital Barros Luco Trudeau, Santiago, Chile\n8Service de Médecine Intensive-Réanimation polyvalente, Hôpital Robert-Debré, CHU de Reims, Reims, France\n9Department of Intensive Care Medicine, CHIREC Hospitals, Université Libre de Bruxelles, Brussels, Belgium"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M17",
+      "chunk_text": "9Department of Intensive Care Medicine, CHIREC Hospitals, Université Libre de Bruxelles, Brussels, Belgium\n10Faculté de Médecine Paris-Saclay, Université Paris-Saclay, Le Kremlin-Bicêtre, Paris, France\n11Medical and Surgical Intensive Care Unit, GHU Paris-Saclay, Assistance Publique Hôpitaux de Paris, University Hospital Ambroise Paré, Boulogne-Billancourt, France\n12Hcor Research Institute, São Paulo, Brazil\n13Department of Anesthesiology and Critical Care, Hospital Universitari i Politècnic La Fe, Valencia, Spain\n14Emergency Department, National Institute of Medical Sciences and Nutrition Salvador Zubiran, Mexico City, México\n15Intensive Care Unit, Hospital General San Juan del Río, Querétaro, México\n16Department of Anesthesia and Intensive Care, Hospital Universitario 12 de Octubre, Madrid, Spain\n17Department of Anesthesiology and Resuscitation, Gregorio Marañón University Hospital, Madrid, Spain"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M18",
+      "chunk_text": "17Department of Anesthesiology and Resuscitation, Gregorio Marañón University Hospital, Madrid, Spain\n18Department of Anesthesiology, Hospital Universitario N.S. de Candelaria, Santa Cruz de Tenerife, Spain\n19Unidad de Cuidados Intensivos, Hospital de Quilpué, Quilpué, Chile\n20Institute of Intensive Care Medicine, University Hospital Zurich, Zurich, Switzerland\n21Division of Cardiothoracic and Vascular Anaesthesia and Intensive Care Medicine, Department of Anaesthesia, General Intensive Care and Pain Management, Medical University of Vienna, Vienna, Austria\n22Anaesthesiology and Reanimation Service, Hospital General Universitario Dr. Balmis, Alicante, Spain\n23Department of Anaesthesiology, Critical Care and Pain, Tata Memorial Hospital, Homi Bhabha National Institute, Mumbai, India\n24IRCCS Humanitas Research Hospital, Rozzano, Milan, Italy\n25Servicio de Terapia Intensiva, Hospital Británico de Buenos Aires, Buenos Aires, Argentina"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M19",
+      "chunk_text": "24IRCCS Humanitas Research Hospital, Rozzano, Milan, Italy\n25Servicio de Terapia Intensiva, Hospital Británico de Buenos Aires, Buenos Aires, Argentina\n26Anaesthesiology and Reanimation Service, Complejo Asistencial Universitario de León, León, Spain\n27Critical Care Medicine Department, King Faisal Specialist Hospital & Research Centre, Riyadh, Saudi Arabia\n28Department of Anesthesia, Río Hortega University Hospital, Valladolid, Spain\n29Department of Anesthesia, Critical Care and Pain Unit, University General Hospital, Valencia, Spain\n30Anesthesiology and Critical Care, Hospital General Universitario de Elche, Alicante, Spain\n31Anesthesia and Critical Care Department, Hospital Clínico Universitario de Valencia, Valencia, Spain\n32Department of Anesthesiology and Critical Care Medicine, University General Hospital, Ciudad Real, Spain\n33Department of Anesthesia & Critical Care, Clinica Universidad de Navarra, Pamplona, Spain"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M20",
+      "chunk_text": "32Department of Anesthesiology and Critical Care Medicine, University General Hospital, Ciudad Real, Spain\n33Department of Anesthesia & Critical Care, Clinica Universidad de Navarra, Pamplona, Spain\n34Hospital Universitario Departamental de Nariño, Nariño, Colombia\n35Servicio de Anestesia y Reanimación del Hospital Universitario de Cruces, Barakaldo, Spain\n36Departamento Medicina Interna, Facultad de Medicina, Universidad de Concepción, Concepción, Chile\n37Department of Anesthesia, Critical Care Medicine and Pain Medicine and Kuwait Extracorporeal Life Support Program, Al-Amiri Hospital, Ministry of Health, Kuwait City, Kuwait\n38Anesthesiology and Intensive Care Department, Hospital del Mar, Barcelona, Spain\n39Sanatorio Parque, Rosario, Santa Fe, Argentina\n40Unisabana Center for Translational Science, School of Medicine, Universidad de La Sabana, Chia, Colombia\n41Critical Care Department, Hospital H+ Querétaro, Querétaro, México"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M21",
+      "chunk_text": "40Unisabana Center for Translational Science, School of Medicine, Universidad de La Sabana, Chia, Colombia\n41Critical Care Department, Hospital H+ Querétaro, Querétaro, México\n42Serviço de Medicina Intensiva, Unidade Local de Saúde de Trás-os-Montes e Alto Douro, Vila Real, Portugal\n43Unidad de Terapia Intensiva, Hospital Provincial del Centenario, Rosario, Santa Fe, Argentina\n44Subred Centro Oriente, Bogota, Colombia\n45Complejo Hospitalario Universitario de Ourense, Ourense, Spain\n46Service de Médecine Intensive-Réanimation, Hôpital de Bicêtre, Université Paris-Saclay, AP-HP, Le Kremlin-Bicêtre, Paris, France\n47Insper Institute of Education and Research, São Paulo, Brazil\n48Department of Critical Care, Guy’s and St Thomas’ NHS Foundation Trust, King’s College, London, United Kingdom\n49Department of Intensive Care, Erasmus University Medical Center, Rotterdam, the Netherlands"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M22",
+      "chunk_text": "49Department of Intensive Care, Erasmus University Medical Center, Rotterdam, the Netherlands\n50Postgraduate Program of Anesthesiology, Surgical Sciences, and Perioperative Medicine, Faculty of Medicine, Universidade de São Paulo, São Paulo, Brazil\nGroup Information: The ANDROMEDA-SHOCK-2 Investigators appear at the end of the article. Members of the ANDROMEDA Research Network, Spanish Society of Anesthesiology, Reanimation and Pain Therapy (SEDAR), and Latin American Intensive Care Network (LIVEN) appear in Supplement 3.\nAccepted for Publication: October 6, 2025.\nPublished Online: October 29, 2025. doi:10.1001/jama.2025.20402\n✉Corresponding Author: Glenn Hernandez, MD, PhD, Departamento de Medicina Intensiva, Facultad de Medicina, Pontificia Universidad Católica de Chile, Avenida Diagonal Paraguay 362, 6510260, Santiago, Chile (glennguru@gmail.com)."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M23",
+      "chunk_text": "Authors/ANDROMEDA-SHOCK-2 Investigators: Glenn Hernandez, MD, PhD; Gustavo A. Ospina-Tascón, MD, PhD; Eduardo Kattan, MD, PhD; Miguel Ibarra-Estrada, MD; Fernando Ramasco, MD, PhD; Nicolás Orozco, MD, MSc; Karla Ramos, RN, MSc; Jose Luis Aldana, MD, MSc; Giorgio Ferri, MD, MSc; Olfa Hamzaoui, MD, PhD; Daniel De Backer, MD, PhD; Jean-Louis Teboul, MD, PhD; Antoine Vieillard-Baron, MD, PhD; Lucas Petri Damiani, PhD; Gustavo A. García-Gallardo, MD; Sebastian Morales, MD; Paula Carmona Garcia, MD, PhD; Rosa Mendez, MD; Thierry Hernandez-Gilsoul, MD, MPH; Orlando R. Pérez-Nieto, MD; Claudia Olea Vielba, MD; Silvia Ramos, MD, PhD; David Dominguez, MD, PhD; Mario Bruna, MD; Sascha David, MD; Pedro D. Wendel-Garcia, MD, MSc; María Galiana-Ivars, MD, MSc; Sheila Nainan Myatra, MD; Antonio Messina, MD, PhD; Maurizio Cecconi, MD, PhD; Mario Pozo, MD; Macarena Amthauer, RN, MSc; Eva Higuera, MD; Zainab Al Duhalib, MD, MSc; Jesús Rico-Feijoo, MD, PhD; Carolina Ferrer-Gómez, MD, PhD; Ana"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M24",
+      "chunk_text": "Messina, MD, PhD; Maurizio Cecconi, MD, PhD; Mario Pozo, MD; Macarena Amthauer, RN, MSc; Eva Higuera, MD; Zainab Al Duhalib, MD, MSc; Jesús Rico-Feijoo, MD, PhD; Carolina Ferrer-Gómez, MD, PhD; Ana Pérez-Carbonell, MD, PhD; Sara Martinez-Castro, MD, PhD; Francisco Javier Redondo Calvo, MD, PhD; Marc Vives, MD, PhD; Hector Fabio Sanchez, MD, MSc; Iñaki Bilbao, MD; Paula Fernandez, MD; Abdulrahman Al-Fares, MD; Adela Benitez-Cano, MD, PhD; Cecilia Gonzalez, MD; Luis Felipe Reyes, MD, PhD; Job H. Rodriguez-Guillen, MD; Ana Vaz Cristino, MD; Juan Carlos Pendino, MD; Guillermo Ortiz, MD, PhD; Maria Concepción Alonso-Gonzalez, MD, MSc; Gastón Murias, MD; Guadalupe Aguirre-Ávalos, MD, PhD; Leonardo Hernández, MD; Zulay Adriana Calderón Barajas, MD, MSc; Iratxe Zarragoikoetxea, MD, PhD; Xavier Monnet, MD, PhD; Antoine Goury, MD; Tiago Mendonça dos Santos, PhD; Liliana Vallecilla, MD, MSc; Lucas Martins de Lima, BScIT; Erica Sady, BScPT; Leyla Alegria, RN, MSc; Marlies Ostermann, MD, PhD; Jan"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M25",
+      "chunk_text": "MD, PhD; Antoine Goury, MD; Tiago Mendonça dos Santos, PhD; Liliana Vallecilla, MD, MSc; Lucas Martins de Lima, BScIT; Erica Sady, BScPT; Leyla Alegria, RN, MSc; Marlies Ostermann, MD, PhD; Jan Bakker, MD, PhD; Alexandre Biasi Cavalcanti, MD, PhD."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M26",
+      "chunk_text": "Affiliations of Authors/ANDROMEDA-SHOCK-2 Investigators: Departamento de Medicina Intensiva, Facultad de Medicina, Pontificia Universidad Católica de Chile, Santiago, Chile (Hernandez, Kattan, K. Ramos, Morales, Amthauer, Alegria, Bakker); Red de Salud UC Christus, Santiago, Chile (Hernandez, Kattan); Department of Intensive Care Medicine, Fundación Valle del Lili, Cali, Colombia (Ospina-Tascón, Orozco, Aldana, García-Gallardo, Vallecilla); Translational Research Laboratory in Critical Care Medicine (TransLab CCM), Universidad Icesi, Cali, Colombia (Ospina-Tascón); Unidad de Terapia Intensiva, Hospital Civil Fray Antonio Alcalde, Universidad de Guadalajara, Guadalajara, Jalisco, México (Ibarra-Estrada, Aguirre-Ávalos); Department of Anaesthesiology and Surgical Intensive Care, Hospital Universitario de La Princesa, Madrid, Spain (Ramasco, Mendez); Unidad de Cuidados Intensivos, Hospital Barros Luco Trudeau, Santiago, Chile (Ferri, Hernández); Service de Médecine Intensive-Réanimation"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M27",
+      "chunk_text": "de La Princesa, Madrid, Spain (Ramasco, Mendez); Unidad de Cuidados Intensivos, Hospital Barros Luco Trudeau, Santiago, Chile (Ferri, Hernández); Service de Médecine Intensive-Réanimation polyvalente, Hôpital Robert-Debré, CHU de Reims, Reims, France (Hamzaoui, Goury); Department of Intensive Care Medicine, CHIREC Hospitals, Université Libre de Bruxelles, Brussels, Belgium (De Backer); Faculté de Médecine Paris-Saclay, Université Paris-Saclay, Le Kremlin-Bicêtre, Paris, France (Teboul); Medical and Surgical Intensive Care Unit, GHU Paris-Saclay, Assistance Publique Hôpitaux de Paris, University Hospital Ambroise Paré, Boulogne-Billancourt, France (Vieillard-Baron); Hcor Research Institute, São Paulo, Brazil (Petri Damiani, Mendonça dos Santos, Martins de Lima, Sady, Biasi Cavalcanti); Department of Anesthesiology and Critical Care, Hospital Universitari i Politècnic La Fe, Valencia, Spain (Carmona Garcia, Zarragoikoetxea); Emergency Department, National Institute of Medical Sciences"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M28",
+      "chunk_text": "of Anesthesiology and Critical Care, Hospital Universitari i Politècnic La Fe, Valencia, Spain (Carmona Garcia, Zarragoikoetxea); Emergency Department, National Institute of Medical Sciences and Nutrition Salvador Zubiran, Mexico City, México (Hernandez-Gilsoul); Intensive Care Unit, Hospital General San Juan del Río, Querétaro, México (Pérez-Nieto); Department of Anesthesia and Intensive Care, Hospital Universitario 12 de Octubre, Madrid, Spain (Olea Vielba, Calderón Barajas); Department of Anesthesiology and Resuscitation, Gregorio Marañón University Hospital, Madrid, Spain (S. Ramos); Department of Anesthesiology, Hospital Universitario N.S. de Candelaria, Santa Cruz de Tenerife, Spain (Dominguez); Unidad de Cuidados Intensivos, Hospital de Quilpué, Quilpué, Chile (Bruna); Institute of Intensive Care Medicine, University Hospital Zurich, Zurich, Switzerland (David, Wendel-Garcia); Division of Cardiothoracic and Vascular Anaesthesia and Intensive Care Medicine, Department of"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M29",
+      "chunk_text": "of Intensive Care Medicine, University Hospital Zurich, Zurich, Switzerland (David, Wendel-Garcia); Division of Cardiothoracic and Vascular Anaesthesia and Intensive Care Medicine, Department of Anaesthesia, General Intensive Care and Pain Management, Medical University of Vienna, Vienna, Austria (Wendel-Garcia); Anaesthesiology and Reanimation Service, Hospital General Universitario Dr. Balmis, Alicante, Spain (Galiana-Ivars); Department of Anaesthesiology, Critical Care and Pain, Tata Memorial Hospital, Homi Bhabha National Institute, Mumbai, India (Myatra); IRCCS Humanitas Research Hospital, Rozzano, Milan, Italy (Messina, Cecconi); Servicio de Terapia Intensiva, Hospital Británico de Buenos Aires, Buenos Aires, Argentina (Pozo, Murias); Anaesthesiology and Reanimation Service, Complejo Asistencial Universitario de León, León, Spain (Higuera); Critical Care Medicine Department, King Faisal Specialist Hospital & Research Centre, Riyadh, Saudi Arabia (Al Duhalib); Department of"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M30",
+      "chunk_text": "Asistencial Universitario de León, León, Spain (Higuera); Critical Care Medicine Department, King Faisal Specialist Hospital & Research Centre, Riyadh, Saudi Arabia (Al Duhalib); Department of Anesthesia, Río Hortega University Hospital, Valladolid, Spain (Rico-Feijoo); Department of Anesthesia, Critical Care and Pain Unit, University General Hospital, Valencia, Spain (Ferrer-Gómez); Anesthesiology and Critical Care, Hospital General Universitario de Elche, Alicante, Spain (Pérez-Carbonell); Anesthesia and Critical Care Department, Hospital Clínico Universitario de Valencia, Valencia, Spain (Martinez-Castro); Department of Anesthesiology and Critical Care Medicine, University General Hospital, Ciudad Real, Spain (Redondo Calvo); Department of Anesthesia & Critical Care, Clinica Universidad de Navarra, Pamplona, Spain (Vives); Hospital Universitario Departamental de Nariño, Nariño, Colombia (Sanchez); Servicio de Anestesia y Reanimación del Hospital Universitario de Cruces, Barakaldo,"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M31",
+      "chunk_text": "de Navarra, Pamplona, Spain (Vives); Hospital Universitario Departamental de Nariño, Nariño, Colombia (Sanchez); Servicio de Anestesia y Reanimación del Hospital Universitario de Cruces, Barakaldo, Spain (Bilbao); Departamento Medicina Interna, Facultad de Medicina, Universidad de Concepción, Concepción, Chile (Fernandez); Department of Anesthesia, Critical Care Medicine and Pain Medicine and Kuwait Extracorporeal Life Support Program, Al-Amiri Hospital, Ministry of Health, Kuwait City, Kuwait (Al-Fares); Anesthesiology and Intensive Care Department, Hospital del Mar, Barcelona, Spain (Benitez-Cano); Sanatorio Parque, Rosario, Santa Fe, Argentina (Gonzalez); Unisabana Center for Translational Science, School of Medicine, Universidad de La Sabana, Chia, Colombia (Reyes); Critical Care Department, Hospital H+ Querétaro, Querétaro, México (Rodriguez-Guillen); Serviço de Medicina Intensiva, Unidade Local de Saúde de Trás-os-Montes e Alto Douro, Vila Real, Portugal (Cristino); Unidad de"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M32",
+      "chunk_text": "Hospital H+ Querétaro, Querétaro, México (Rodriguez-Guillen); Serviço de Medicina Intensiva, Unidade Local de Saúde de Trás-os-Montes e Alto Douro, Vila Real, Portugal (Cristino); Unidad de Terapia Intensiva, Hospital Provincial del Centenario, Rosario, Santa Fe, Argentina (Pendino); Subred Centro Oriente, Bogota, Colombia (Ortiz); Complejo Hospitalario Universitario de Ourense, Ourense, Spain (Alonso-Gonzalez); Service de Médecine Intensive-Réanimation, Hôpital de Bicêtre, Université Paris-Saclay, AP-HP, Le Kremlin-Bicêtre, Paris, France (Monnet); Insper Institute of Education and Research, São Paulo, Brazil (Mendonça dos Santos); Department of Critical Care, Guy’s and St Thomas’ NHS Foundation Trust, King’s College, London, United Kingdom (Ostermann); Department of Intensive Care, Erasmus University Medical Center, Rotterdam, the Netherlands (Bakker); Postgraduate Program of Anesthesiology, Surgical Sciences, and Perioperative Medicine, Faculty of Medicine, Universidade de São"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M33",
+      "chunk_text": "Erasmus University Medical Center, Rotterdam, the Netherlands (Bakker); Postgraduate Program of Anesthesiology, Surgical Sciences, and Perioperative Medicine, Faculty of Medicine, Universidade de São Paulo, São Paulo, Brazil (Biasi Cavalcanti)."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M34",
+      "chunk_text": "Author Contributions: Drs Ospina-Tascón and Biasi Cavalcanti had full access to all of the data in the study and take responsibility for the integrity of the data and the accuracy of the data analysis. Drs Hernandez, Ospina-Tascón, and Kattan contributed equally.\nConcept and design: G. Hernandez, Ospina-Tascón, Kattan, Ramasco, De Backer, Teboul, Vieillard-Baron, Damiani, Morales, David, Cecconi, Ferrer-Gómez, Monnet, Mendonca dos Santos, Bakker, Biasi Cavalcanti."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M35",
+      "chunk_text": "Acquisition, analysis, or interpretation of data: G. Hernandez, Ospina-Tascón, Kattan, Ibarra-Estrada, Ramasco, Orozco, K. Ramos, Aldana Diaz, Ferri, Hamzaoui, De Backer, Teboul, Vieillard-Baron, Damiani, García-Gallardo, Morales, Carmona-Garcia, Méndez Hernández, Hernandez-Gilsoul, Pérez-Nieto, Olea Vielba, S. Ramos, Domínguez García, Bruna, David, Wendel Garcia, Galiana-Ivars, Myatra, Messina, Cecconi, Pozo, Amthauer, Higuera, Al Duhailib, Rico-Feijoo, Pérez-Carbonell, Martinez-Castro, Redondo Calvo, Vives, Sanchez, Bilbao, Fernandez, Al-Fares, Benítez-Cano, Gonzalez, Reyes, Rodriguez-Guillen, Cristino, Pendino, Ortiz Ruiz, Alonso González, Murias, Aguirre-Avalos, L. Hernandez, Calderon Barajas, Zarragoikoetxea, Goury, Mendonca dos Santos, Vallecilla, Martins de Lima, Sady, Alegría, Ostermann, Bakker, Biasi Cavalcanti."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M36",
+      "chunk_text": "Drafting of the manuscript: G. Hernandez, Ospina-Tascón, Kattan, Ramasco, Orozco, K. Ramos, Teboul, García-Gallardo, Morales, Olea Vielba, Cecconi, Martinez-Castro, Gonzalez, Pendino, Aguirre-Avalos, Vallecilla, Martins de Lima, Alegría, Ostermann, Bakker, Biasi Cavalcanti."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M37",
+      "chunk_text": "Critical review of the manuscript for important intellectual content: G. Hernandez, Ospina-Tascón, Kattan, Ibarra-Estrada, Ramasco, Aldana Diaz, Ferri, Hamzaoui, De Backer, Teboul, Vieillard-Baron, Damiani, García-Gallardo, Morales, Carmona-Garcia, Méndez Hernández, Hernandez-Gilsoul, Pérez-Nieto, S. Ramos, Domínguez García, Bruna, David, Wendel Garcia, Galiana-Ivars, Myatra, Messina, Cecconi, Pozo, Amthauer, Higuera, Al Duhailib, Rico-Feijoo, Ferrer-Gómez, Pérez-Carbonell, Martinez-Castro, Redondo Calvo, Vives, Sanchez, Bilbao, Fernandez, Al-Fares, Benítez-Cano, Gonzalez, Reyes, Rodriguez-Guillen, Cristino, Ortiz Ruiz, Alonso González, Murias, L. Hernandez, Calderon Barajas, Zarragoikoetxea, Monnet, Goury, Mendonca dos Santos, Sady, Ostermann, Bakker, Biasi Cavalcanti.\nStatistical analysis: Ospina-Tascón, Kattan, Orozco, Damiani, García-Gallardo, Morales, Mendonca dos Santos, Martins de Lima, Ostermann, Biasi Cavalcanti."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M38",
+      "chunk_text": "Statistical analysis: Ospina-Tascón, Kattan, Orozco, Damiani, García-Gallardo, Morales, Mendonca dos Santos, Martins de Lima, Ostermann, Biasi Cavalcanti.\nObtained funding: Ospina-Tascón, Ramasco, Hamzaoui, Reyes, Bakker.\nAdministrative, technical, or material support: Ospina-Tascón, Kattan, Ramasco, Orozco, K. Ramos, Aldana Diaz, García-Gallardo, Morales, Carmona-Garcia, Olea Vielba, S. Ramos, Domínguez García, David, Wendel Garcia, Myatra, Amthauer, Al Duhailib, Martinez-Castro, Vives, Bilbao, Fernandez, Al-Fares, Benítez-Cano, Reyes, Rodriguez-Guillen, Murias, L. Hernandez, Calderon Barajas, Vallecilla, Martins de Lima, Alegría, Ostermann, Bakker, Biasi Cavalcanti."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M39",
+      "chunk_text": "Supervision: G. Hernandez, Ospina-Tascón, Kattan, Ibarra-Estrada, Ramasco, K. Ramos, Aldana Diaz, Ferri, De Backer, Vieillard-Baron, Morales, Carmona-Garcia, Hernandez-Gilsoul, Pérez-Nieto, Olea Vielba, Myatra, Messina, Cecconi, Amthauer, Ferrer-Gómez, Pérez-Carbonell, Martinez-Castro, Redondo Calvo, Vives, Sanchez, Bilbao, Reyes, Rodriguez-Guillen, Zarragoikoetxea, Ostermann, Bakker."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M40",
+      "chunk_text": "Conflict of Interest Disclosures: Dr Hamzaoui reported receiving grants from French Health Ministry during the conduct of the study and personal fees from AOP Health and Viatris outside the submitted work. Dr De Backer reported receiving personal fees from Viatris and AOP Health and nonfinancial support from Pharmazz outside the submitted work. Dr Teboul reported receiving consulting fees from Edwards Lifesciences and BD-APM outside the submitted work. Dr Messina reported receiving personal fees from Vygon and Edwards Lifesciences outside the submitted work. Dr Monnet reported receiving personal fees from Getinge, Baxter, BD, AOP Health, and Masimo outside the submitted work. Dr Bakker reported receiving grants to his institution from Nihon Kohden; personal fees from Pharmazz, Bayer, Abbott, Radiometer, and Photonics outside the submitted work; and having a patent pending with Delft University of Technology. No other disclosures were reported."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M41",
+      "chunk_text": "Funding/Support: The study received logistical support from the Pontificia Universidad Católica de Chile, Fundación Valle del Lili, Erasmus University Medical Center Rotterdam, and HCor Research Institute. This study was supported by the Plataforma Instituto de Salud Carlos III (ISCIII) de Soporte para la Investigación Clínica SCReN (Spanish Clinical Research Network), funded by ISCIII through project PT23/00060 and cofunded by the European Union. The French sites were funded by a grant from Programme Hospitalier de Recherche Clinique National–PHRC-N 2021 (Ministère de la Santé, No. AOM 21020). In the United Kingdom, this study was approved and registered as a National Institute for Health and Care Research portfolio study (NIHR ID 62499)."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M42",
+      "chunk_text": "Role of the Funder/Sponsor: The funders had no role in the design and conduct of the study; collection, management, analysis, and interpretation of the data; preparation, review, or approval of the manuscript; and decision to submit the manuscript for publication.\nGroup Information: The ANDROMEDA-SHOCK-2 Investigators for the ANDROMEDA Research Network, Spanish Society of Anesthesiology, Reanimation and Pain Therapy (SEDAR), and Latin American Intensive Care Network (LIVEN) are listed in Supplement 3.\nData Sharing Statement: See Supplement 4."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M43",
+      "chunk_text": "Data Sharing Statement: See Supplement 4.\nAdditional Contributions: We thank the patients and their families as well as the intensive care unit teams and dedicated colleagues for making this study happen. We also thank the data and safety monitoring board: M. Elizabeth Wilcox, MD (University of Toronto), Wim J. R. Rietdijk, PhD (Erasmus Medical Center), Michelle Ng Gong, MD, MS (Montefiore Medical Center), Phil Dellinger, MD (Cooper Medical School of Rowan University), and Jean Louis Vincent, MD, PhD (Université libre de Bruxelles), for their significant contribution to this work; none of these individuals received compensation for their role in the study.\n✉Corresponding author.\nReceived 2025 Jul 14; Accepted 2025 Oct 6; Issue date 2025 Dec 9.\nCopyright 2025 American Medical Association. All rights reserved, including those for text and data mining, AI training, and similar technologies.\nPMC Copyright notice\nPMCID: PMC12573117 PMID: 41159835"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M44",
+      "chunk_text": "PMC Copyright notice\nPMCID: PMC12573117 PMID: 41159835\nSee commentary \"Capillary Refill Time in Sepsis-Searching for the Holy Grail.\" with doi: 10.1001/jama.2025.20518.\nSee \"Point-of-Care Ultrasound in Sepsis and Septic Shock.\" with doi: 10.1001/jama.2025.1983.\nSee \"International Consensus Criteria for Pediatric Sepsis and Septic Shock\" in volume 331 on page 665.\nSee \"Optimal Vasopressin Initiation in Septic Shock\" in volume 333 on page 1688.\nSee \"Personalized Hemodynamic Resuscitation Targeting Capillary Refill Time in Early Septic Shock: Research Summary.\" on page e2520962.\nKey Points\nQuestion\nDoes a personalized hemodynamic resuscitation strategy targeting capillary refill time normalization improve outcomes in early septic shock compared with usual care?\nFindings"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M45",
+      "chunk_text": "Key Points\nQuestion\nDoes a personalized hemodynamic resuscitation strategy targeting capillary refill time normalization improve outcomes in early septic shock compared with usual care?\nFindings\nIn this randomized clinical trial including 1467 patients with septic shock treated in 86 intensive care units, a personalized hemodynamic resuscitation strategy had a significant beneficial effect on the composite hierarchical outcome comprising mortality, duration of vital support, and length of stay through 28 days after randomization, compared with usual care (win ratio, 1.16).\nMeaning\nA personalized hemodynamic resuscitation strategy targeting capillary refill time normalization improves patient-centered outcomes in early septic shock.\nAbstract\nImportance\nThe optimal strategy for hemodynamic resuscitation in early septic shock remains uncertain.\nObjective"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M46",
+      "chunk_text": "Abstract\nImportance\nThe optimal strategy for hemodynamic resuscitation in early septic shock remains uncertain.\nObjective\nTo determine the effect of a personalized hemodynamic resuscitation protocol targeting capillary refill time (CRT-PHR) on a hierarchical composite outcome of mortality, duration of vital support, and length of hospital stay.\nDesign, Setting, and Participants\nThis randomized clinical trial was conducted in 86 centers in 19 countries. Patients within the first 4 hours of septic shock were included between March 2022 and April 2025, with last follow-up in July 2025.\nInterventions\nPatients were randomized to undergo CRT-PHR (n = 720), including assessment of pulse pressure, diastolic arterial pressure, fluid responsiveness, and bedside echocardiography, to tailor fluids, vasopressors, and inotropes, vs usual care (n = 747).\nMain Outcomes and Measures"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M47",
+      "chunk_text": "Main Outcomes and Measures\nThe primary outcome was a hierarchical composite of mortality, duration of vital support (vasoactives, mechanical ventilation, and kidney replacement therapy), and length of hospital stay assessed at 28 days. A win ratio was calculated for the primary outcome by comparing all possible patient pairs, starting with the first event in the hierarchy and stratified by median APACHE (Acute Physiology and Chronic Health Evaluation) II score at admission. Secondary outcomes were mortality, vital support–free days, and length of hospital stay at 28 days.\nResults"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M48",
+      "chunk_text": "Results\nFrom 1501 randomized patients, 1467 were included in the primary analysis (mean age, 66 [17] years; 43.3% female). There were 131 131 wins (48.9%) in the CRT-PHR group vs 112 787 (42.1%) in the usual care group for the hierarchical composite primary outcome, with a win ratio of 1.16 (95% CI, 1.02-1.33; P = .04). Individual wins for death were 19.1% vs 17.8%; duration of vital support, 26.4% vs 21.1%; and length of hospital stay, 3.4% vs 3.2% in the intervention vs usual care groups, respectively.\nConclusions and Relevance\nAmong patients with early septic shock, a personalized hemodynamic resuscitation protocol targeting capillary refill time was superior to usual care for the primary composite outcome, primarily due to a lower duration of vital support.\nTrial Registration\nClinicalTrials.gov Identifier: NCT05057611"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M49",
+      "chunk_text": "Trial Registration\nClinicalTrials.gov Identifier: NCT05057611\nThis randomized clinical trial examines whether a personalized hemodynamic resuscitation protocol targeting capillary refill time was more effective than usual care in patients with early septic shock.\nIntroduction"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M50",
+      "chunk_text": "Introduction\nResearch in septic shock has been focused on determining the best resuscitation strategy to reduce mortality and improve patient-centered outcomes. Unfortunately, the optimal management of fluids and vasoactive agents remains uncertain.1 One possible explanation lies in the substantial heterogeneity of patients with septic shock, which may limit the effectiveness of nonpersonalized resuscitation strategies.2 Indeed, recent trials comparing liberal vs restrictive fluid administration3 or high vs low mean arterial pressure (MAP) targets4 have failed to improve patient-centered outcomes. Accordingly, how to personalize hemodynamic resuscitation in septic shock is a research priority raised by experts and recent guidelines.5,6,7"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M51",
+      "chunk_text": "Septic shock resuscitation relies on the assumption that hemodynamic optimization will improve tissue perfusion and revert cell metabolic derangements.6 Assessment of capillary refill time (CRT) may identify tissue hypoperfusion,8,9 while its evolution could reflect the progress of resuscitation.10 In the ANDROMEDA-SHOCK trial, CRT-targeted resuscitation was associated with faster recovery of organ dysfunction, less fluid administration,11 and higher likelihood of survival12 compared with lactate-targeted resuscitation."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M52",
+      "chunk_text": "Diverse pathogenic mechanisms, such as hypovolemia, vasoplegia, and cardiac dysfunction, are involved and overlap in septic shock.2 Identifying the predominant hemodynamic pattern is challenging, especially when advanced monitoring is not available and initial resuscitative decisions have to be taken immediately after intensive care admission. Analysis of simple clinical physiological signals at the bedside may be helpful. For instance, a low diastolic arterial pressure (DAP) reflects decreased vascular tone, while a narrow pulse pressure may be associated with a low stroke volume.13,14 However, the impact of integrating personalized hemodynamic interventions with CRT as a resuscitation target during early stages of septic shock has not been previously studied."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M53",
+      "chunk_text": "Building on this, the ANDROMEDA-SHOCK-2 trial designed and assessed the efficacy of a personalized hemodynamic resuscitation (PHR) protocol incorporating sequential multilayered assessments of diverse physiological signals to tailor fluids, vasopressors, and inotropes, targeting CRT normalization. The study aimed to compare the effect of this strategy vs usual care on a hierarchical composite outcome of mortality, duration of vital support, and length of hospital stay in patients with early septic shock.\nMethods\nTrial Design, Setting, and Oversight"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M54",
+      "chunk_text": "ANDROMEDA-SHOCK-2 was an investigator-generated, multicenter, randomized clinical trial comparing a personalized hemodynamic resuscitation protocol targeting capillary refill time (CRT-PHR) vs usual care in patients with early septic shock. The trial was conducted in 86 intensive care units across 19 countries from the Americas, Europe, and Asia between March 2022 and April 2025, with last follow-up in July 2025. The trial protocol15 and statistical analysis plan16 are available in Supplement 1. The trial was overseen by an independent data and safety monitoring board, with 2 interim analyses performed after 200 and 1125 patients were enrolled.16 The trial was approved by the institutional review board at each participating site. Written informed consent was obtained from patients or their legal authorized representatives according to local regulations. The trial is reported in accordance with the 2025 Consolidated Standards of Reporting Trials (CONSORT) reporting guidelines.17"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M55",
+      "chunk_text": "Patients and Eligibility Criteria\nConsecutive adult patients (aged ≥18 years) with septic shock were considered eligible. Septic shock was defined as suspected or confirmed infection, plus hyperlactatemia (≥2.0 mmol/L), and requirement of norepinephrine to maintain a MAP of at least 65 mm Hg after an intravenous fluid load of at least 1000 mL.18 Patients could be identified within the intensive care unit, emergency department, operating theater, or hospital wards. Patients were recruited up to 4 hours after inclusion criteria were met. Exclusion criteria and full definitions are available in Supplement 1.\nRandomization\nParticipants were randomized in a 1:1 ratio to the CRT-PHR or usual care group (Figure 1), with stratification by center and using permuted blocks of variable size, using a web-based system (Castor EDC). Allocation concealment was ensured through central randomization. The trial was unblinded to patients and clinicians."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M56",
+      "chunk_text": "Figure 1. Flow of Participants in the ANDROMEDA-SHOCK-2 Trial.\nOpen in a new tab\nARDS indicates acute respiratory distress syndrome; CRT, capillary refill time; CRT-PHR, capillary refill time personalized hemodynamic resuscitation.\naAssessed by the treating clinician.\nbDue to peripheral vascular disease, hypothermia, darker skin tone, or rheumatological diseases, such as Raynaud syndrome.\nc Reasons included not meeting inclusion criteria (n = 1), liver cirrhosis (n = 2), imminent surgery or acute dialytic procedure within 6-hour period (n = 1), active bleeding at randomization (n = 1), severe ARDS at randomization (n = 1), randomized beyond 4-hour window following septic shock diagnosis (n = 3), and refractory shock at randomization (n = 1).\ndReasons included not meeting inclusion criteria (n = 1), liver cirrhosis (n = 1), imminent surgery or acute dialytic procedure within 6-hour period (n = 1), and refractory shock at randomization (n = 1).\nTrial Procedures"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M57",
+      "chunk_text": "Trial Procedures\nThe steering committee developed the CRT-PHR algorithm through a consensus process based on physiological and clinical data regarding peripheral perfusion as a resuscitation target,11 interpretation of macrohemodynamic patterns,2,19,20 individual response to fluids,21 and selective use of critical care echocardiography.22\nThe CRT-PHR algorithm was based on 4 fundamental pillars: (1) CRT normalization as the target of hemodynamic resuscitation; (2) baseline identification of individual hemodynamic patterns of cardiovascular dysfunction (persistent hypovolemia, vasoplegia, and cardiac dysfunction) by simple clinical tools (pulse pressure and DAP) and basic bedside echocardiography, followed by specific interventions; (3) systematic fluid-responsiveness assessment before any fluid resuscitation; and (4) 2 acute (1-hour) hemodynamic tests: a trial of a higher MAP target and a trial of a fixed low-dose dobutamine.\nCRT Assessment"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M58",
+      "chunk_text": "CRT Assessment\nCRT was assessed by applying firm pressure to the ventral surface of the distal phalanx of a finger, using a glass microscope slide. The pressure was increased until the skin was blank, maintained for 10 seconds, and then released. The time required to return to the normal skin color was measured with a chronometer and a refill time longer than 3 seconds was defined as abnormal.\nCRT-PHR Overview\nPatients randomized to the CRT-PHR group underwent a sequential multilayered personalized resuscitation during a 6-hour study period aimed at normalizing CRT (Figure 2). Patients with a normal CRT at baseline did not receive further resuscitative interventions unless CRT became abnormal during subsequent hourly assessments within the 6-hour time frame. Patients with abnormal CRT received CRT-PHR implemented in 2 progressive tiers.\nFigure 2. Capillary Refill Time Personalized Hemodynamic Resuscitation (CRT-PHR) Algorithm.\nOpen in a new tab\nCRT indicates capillary refill time."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M59",
+      "chunk_text": "Figure 2. Capillary Refill Time Personalized Hemodynamic Resuscitation (CRT-PHR) Algorithm.\nOpen in a new tab\nCRT indicates capillary refill time.\naPerform successive fluid challenges until CRT normalizes, fluid responsiveness becomes negative, or safety limits are met.\nbIf patient already received dobutamine due to cardiac dysfunction treatment, skip this step."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M60",
+      "chunk_text": "bIf patient already received dobutamine due to cardiac dysfunction treatment, skip this step.\nTier 1 started with the evaluation of pulse pressure. In those patients with a pulse pressure less than 40 mm Hg, fluid responsiveness was assessed, and in those patients identified as fluid responsive, a 500-mL fluid bolus (of crystalloid or colloid) was administered in 30 minutes and CRT reassessed. If still abnormal, a second fluid bolus was administered in fluid-responsive patients. Meanwhile, in those with a pulse pressure of 40 mm Hg or higher and a simultaneous DAP less than 50 mm Hg, norepinephrine was titrated to reach a DAP of 50 mm Hg or higher (DAP adjustment). If these tier 1 interventions failed to normalize CRT, the patient moved to tier 2."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M61",
+      "chunk_text": "Tier 2 started with basic echocardiography to rule out cardiac dysfunction. In patients with right or left ventricular dysfunction, general treatment recommendations were provided and interventions recorded (right/left ventricular optimization), although no mandatory therapy was part of the CRT-PHR algorithm (Supplement 1). If this intervention failed to normalize CRT or cardiac dysfunction was ruled out, fluid responsiveness was reassessed and further fluid boluses were administered in fluid-responsive patients until normalizing CRT, reaching safety limits, or the patient became unresponsive, whichever came first. If the CRT goal was not achieved, a MAP test was performed only in patients who were chronic hypertensive, by transiently increasing norepinephrine to attain a MAP of 80 to 85 mm Hg for 1 hour. If the CRT goal was met, this MAP level was maintained throughout the 6-hour study period. Otherwise, norepinephrine was decreased to the previous dose and the patient moved to a"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M62",
+      "chunk_text": "85 mm Hg for 1 hour. If the CRT goal was met, this MAP level was maintained throughout the 6-hour study period. Otherwise, norepinephrine was decreased to the previous dose and the patient moved to a dobutamine test with a fixed low dose (5 µg/kg/min) for 1 hour. Dobutamine was maintained only in those with normalized CRT."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M63",
+      "chunk_text": "In all CRT-PHR stages, normalization of CRT prompted hourly reassessments until protocol completion, without additional resuscitative interventions, while standard goals of care were maintained in accordance with recent guideline recommendations.12 The clinical team could override the CRT-PHR if deemed in the patient’s best interest.\nThe usual care group was treated according to local protocols and/or international guidelines.23 Fluid-responsiveness assessment and echocardiography were allowed but not mandated. CRT measurements were only requested at baseline and at 6 hours.\nProtocol Training and Adherence"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M64",
+      "chunk_text": "Protocol Training and Adherence\nBefore recruitment began, all participating clinicians at each site (medical operators) completed mandatory training on trial procedures and protocol implementation. Training included instructional videos and manuals, case-based exercises with fictitious patients, and virtual sessions with the study coordinating center. If a patient was randomized to the CRT-PHR group, trained medical operators executed the protocol. Meanwhile, patients allocated to the usual care group were resuscitated by attending intensivists, who oversaw all care-related decisions. After the 6-hour study period, clinical management of both groups was at the discretion of the attending physicians."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M65",
+      "chunk_text": "Protocol adherence was audited by a dedicated team from the Fundación Valle del Lili, who identified protocol deviations and nonadherence (protocol violations) by weekly case-by-case analysis of recruited patients in the CRT-PHR group, according to predefined critical nodes of the algorithm (Supplement 1). In all these cases, participant centers received early feedback from the team.\nOutcomes\nThe primary outcome was a hierarchical composite outcome: (1) all-cause mortality within 28 days, (2) duration of vital support (vasoactives, mechanical ventilation, and kidney replacement therapy) truncated at day 28, and (3) length of hospital stay truncated at day 28. Duration of vital support was defined as the time between randomization and the cessation of all vital support. For patients who resumed vital support, the time of final support cessation was the end of the last period."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M66",
+      "chunk_text": "Secondary outcomes tested in hierarchical order were (1) all-cause mortality, (2) vital support–free days within 28 days (defined as the number of days between randomization and 28 days after randomization, in which the patient is alive and not requiring cardiovascular, respiratory, and/or kidney support), and (3) length of hospital stay (defined as the number of days between randomization and the day of hospital discharge or death, truncated at day 28). Tertiary outcomes are described at length in Supplement 1. Patients were followed up until day 90 since randomization or death.\nStatistical Analysis"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M67",
+      "chunk_text": "Statistical Analysis\nFor the usual care group, we assumed a 28-day mortality of 39%, mean (SD) number of days needing life support truncated at 28 days among survivors of 5.6 (6.7) and a length of hospital stay truncated at 28 days among survivors of 15.6 (10.1) days, based on the ANDROMEDA-SHOCK trial.11 We considered that the intervention group would reduce mortality to 33%, shorten mean (SD) days using life support among survivors to 4.3 (6.2), and shorten length of hospital stay among survivors to 14 (9.9) days. Using the win ratio method with these 3 components and with 1500 patients enrolled, the trial had a power of 88% to show superiority in the hierarchical composite outcome for a 2-sided α of .05. Because substantial loss to follow-up was not expected in this setting, no adjustment was made to the sample size for potential attrition."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M68",
+      "chunk_text": "Analysis of treatment effect considered an intention-to-treat population, defined as all participants who adhered to inclusion and exclusion criteria, were randomized, and consented to participate. The primary outcome was analyzed using the stratified win ratio method, using treatment as a fixed effect, with median Acute Physiology and Chronic Health Evaluation (APACHE) II score as a stratifying variable.24 The stratified win ratio could be expressed as the proportion of pairwise comparisons for which the intervention won over the control, divided by the proportion of pairwise comparisons for which the control won, considering the hierarchical ordering of the outcomes. We considered death within 28 days as a binary event, and if both patients in a pair died, it was classified as an early tie and no further primary hierarchical outcomes were considered. The bootstrap resampling method was used to calculate the 95% CI for the win ratio and P value for the hypothesis test."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M69",
+      "chunk_text": "Secondary outcomes were analyzed with a gatekeeping procedure to preserve overall type I error at .05. Thus, the assessment of statistical significance of secondary outcomes was performed only if the preceding outcome in the hierarchy met the threshold for statistical significance and is further detailed in the statistical analysis plan (Supplement 1). No adjustment for multiple comparisons was applied for analyses of tertiary outcomes and subgroups. Thus, these results should be interpreted as exploratory. All analyses were performed using R version 4.2.3 software (R Foundation).\nResults\nPatient Characteristics"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M70",
+      "chunk_text": "Results\nPatient Characteristics\nWe enrolled 1501 patients (eFigure 1 and eTable 1 in Supplement 2). Geographical distribution of recruited patients included the Americas (n = 816), Europe (n = 609), and Asia (n = 76). A total of 744 patients were randomized to the CRT-PHR group and 757 to the usual care group. Twenty patients withdrew consent, while 14 were incorrectly randomized, leaving a final cohort of 1467 patients for the analysis: 720 in the CRT-PHR group and 747 in the usual care group (Figure 1). Patients had similar clinical-demographic characteristics at baseline (Table 1) (eTable 2 in Supplement 2).\nTable 1. Patient Characteristics at Baseline.\nCharacteristic\nNo./total No. (%)\nCRT-PHR group (n = 720)\nUsual care group (n = 747)\nAge, median (IQR), y\n66.0 (52.0-74.0)\n65.0 (51.0-76.0)\nSex, No. (%)\nFemale\n302 (41.9)\n334 (44.7)\nMale\n418 (58.1)\n413 (55.3)\nWeight, median (IQR) [total No.], kg\n70.0 (60.0-80.0) [n = 717]\n70.0 (60.4-80.0) [n = 747]\nSeverity scores, median (IQR)"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M71",
+      "chunk_text": "Sex, No. (%)\nFemale\n302 (41.9)\n334 (44.7)\nMale\n418 (58.1)\n413 (55.3)\nWeight, median (IQR) [total No.], kg\n70.0 (60.0-80.0) [n = 717]\n70.0 (60.4-80.0) [n = 747]\nSeverity scores, median (IQR)\nAPACHE IIa\n19.0 (14.0-24.0)\n18.0 (13.0-23.0)\nSOFA [total No.]b\n8.0 (7.0-11.0) [n = 719]\n8.0 (7.0-10.0) [n = 745]\nCharlson Comorbidity Indexc\n4.0 (2.0-5.0)\n3.0 (2.0-5.0)\nComorbidities\nChronic hypertension\n162/705 (23.0)\n179/730 (24.5)\nDiabetes\n167/706 (23.7)\n161/731 (22.0)\nChronic pulmonary disease\n81/703 (11.5)\n65/730 (8.9)\nDiabetes with chronic complications\n58/701 (8.3)\n47/726 (6.5)\nNonhematological cancer\n46/702 (6.6)\n30/727 (4.1)\nHematological cancer\n12/700 (1.7)\n21/726 (2.9)\nSource of infection\nAbdominal\n350/717 (48.8)\n343/745 (46.0)\nRespiratory\n126/717 (17.6)\n156/745 (20.9)\nUrinary\n151/717 (21.1)\n131/745 (17.6)\nCutaneous and soft tissue\n42/717 (5.9)\n55/745 (7.4)\nBloodstream\n27/717 (3.8)\n39/745 (5.2)\nBone and joint\n5/717 (0.7)\n7/745 (0.9)\nCentral nervous system\n6/717 (0.8)\n5/745 (0.7)"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M72",
+      "chunk_text": "131/745 (17.6)\nCutaneous and soft tissue\n42/717 (5.9)\n55/745 (7.4)\nBloodstream\n27/717 (3.8)\n39/745 (5.2)\nBone and joint\n5/717 (0.7)\n7/745 (0.9)\nCentral nervous system\n6/717 (0.8)\n5/745 (0.7)\nMediastinitis\n6/717 (0.8)\n4/745 (0.5)\nOtherd\n4/717 (0.6)\n5/745 (0.7)\nMicrobiologically confirmed infectione\n454/707 (64.2)\n470/741 (63.4)\nTime from meeting septic shock criteria to randomization, median (IQR), h\n2 (1-3)\n2 (1-3)\nOrgan support at baseline\nRespiratory\nNone\n82/719 (11.4)\n93/741 (12.6)\nLow-flow oxygen\n221/719 (30.7)\n213/741 (28.7)\nHigh-flow nasal cannula\n56/719 (7.8)\n52/741 (7.0)\nNoninvasive mechanical ventilation\n23/719 (3.2)\n18/741 (2.4)\nInvasive mechanical ventilation\n337/719 (46.9)\n365/741 (49.3)\nCardiovascular\nNorepinephrine\n720/720 (100.0)\n747/747 (100.0)\nVasopressin\n166/701 (23.7)\n149/726 (20.5)\nEpinephrine\n8/700 (1.1)\n13/726 (1.8)\nDobutamine\n8/701 (1.1)\n5/726 (0.7)\nOtherf\n1/701 (0.1)\n2/726 (0.3)\nHemodynamic- and perfusion-related variables"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M73",
+      "chunk_text": "Vasopressin\n166/701 (23.7)\n149/726 (20.5)\nEpinephrine\n8/700 (1.1)\n13/726 (1.8)\nDobutamine\n8/701 (1.1)\n5/726 (0.7)\nOtherf\n1/701 (0.1)\n2/726 (0.3)\nHemodynamic- and perfusion-related variables\nIntravenous fluid loading, median (IQR), mLg\n1500 (1000-2000)\n1500 (1000-2000)\nIntravenous fluid loading per weight, median (IQR), mL/kg\n22.1 (14.3-30.8)\n21.4 (14.7-30.4)\nMean arterial pressure, median (IQR), mm Hg\n69 (64-76)\n69 (65-76)\nHeart rate, median (IQR), beats/min\n102 (89-116)\n105 (89-117)\nNorepinephrine dose, median (IQR), µg/kg/min\n0.23 (0.12-0.40)\n0.21 (0.10-0.39)\nSerum lactate, median (IQR), mmol/L\n3.7 (2.7-5.5)\n3.6 (2.7-5.3)\nSerum lactate >4.0 mmol/L, No. (%)\n315 (43.8)\n314 (42.0)\nCapillary refill time, median (IQR) [total No.], s\n4.0 (2.4-5.7) [n = 719]\n4.0 (3.0-6.0) [n = 742]\nCapillary refill time >3 s, No. (%)\n419/719 (58.3)\n459/742 (61.9)\nVenous-to-arterial carbon dioxide difference, median (IQR) [total No.], mm Hg\n6.8 (4.4-9.0) [n = 620]\n6.3 (4.1-9.0) [n = 616]"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M74",
+      "chunk_text": "Capillary refill time >3 s, No. (%)\n419/719 (58.3)\n459/742 (61.9)\nVenous-to-arterial carbon dioxide difference, median (IQR) [total No.], mm Hg\n6.8 (4.4-9.0) [n = 620]\n6.3 (4.1-9.0) [n = 616]\nVenous-to-arterial carbon dioxide difference >6 mm Hg\n324/620 (52.3)\n314/628 (51.0)\nCentral venous oxygen saturation, median (IQR) [total No.], %\n74 (67-81) [n = 626]\n73 (66-79) [n = 630]\nCentral venous oxygen saturation <75%\n330/626 (52.7)\n362/630 (57.5)\nOpen in a new tab\nAbbreviations: APACHE, Acute Physiology and Chronic Health Evaluation; CRT-PHR, capillary refill time personalized hemodynamic resuscitation; SOFA, Sequential Organ Failure Assessment.\na\nScores range from 0 to 33, with higher scores indicating a greater burden of disease.\nb\nScores range from 0 to 24, with higher scores indicating a greater severity of organ dysfunction in critically ill patients and risk of in-hospital death (eg, a score of 10 predicts an in-hospital mortality rate of 50%).\nc"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M75",
+      "chunk_text": "c\nScores range from 0 to 71, with higher scores indicating greater severity of illness and risk of in-hospital death (eg, a score of 22 in a patient with sepsis predicts an in-hospital mortality rate of 45%).\nd\nUnknown source (n = 6), endocarditis (n = 1), gynecologic (n = 1), and myocarditis (n = 1).\ne\nDefined as any positive culture or diagnostic test confirming infection.\nf\nPhenylephrine (n = 2), milrinone (n = 1), and methylene blue (n = 1).\ng\nIntravenous fluid loading and intravenous fluid loading per weight included fluid received during the interval between presentation to the emergency department and randomization.\nProtocol Interventions"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M76",
+      "chunk_text": "Protocol Interventions\nDuring the 6-hour study period, a higher percentage of patients normalized CRT in the CRT-PHR group compared with usual care (85.9% vs 61.7%). For those patients who normalized CRT in the CRT-PHR group, this was achieved in 65% and 35% of patients during tiers 1 and 2, respectively. Personalized hemodynamic interventions performed and the number of patients normalizing CRT after each intervention are shown in eFigure 2 and eTable 3 in Supplement 2. In the CRT-PHR group, a total of 262 patients (36.4%) started and remained with a normal CRT throughout the study period, whereby they did not receive further hemodynamic interventions. In the usual care group, 62% of patients had fluid responsiveness assessed at any time point, while 68% had basic echocardiography assessments."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M77",
+      "chunk_text": "Overall, patients randomized to the CRT-PHR group received less resuscitation fluids (595 mL vs 847 mL; mean difference, −251 mL [95% CI, −316 to −187]), received more dobutamine (84/684 [12.3%] vs 37/694 [5.3%]; difference, 7.0% [95% CI, 4.0%-9.9%]), had lower central venous pressure (9.1 mm Hg vs 9.8 mm Hg; mean difference, −0.6 mm Hg [95% CI, −1.1 to −0.1]), and had lower lactate levels (3.2 mmol/L vs 3.5 mmol/L; mean difference, −0.3 mmol/L [95% CI, −0.5 to −0.1]) by the end of the 6-hour study period compared with usual care (Table 2) (eTables 4 and 5 in Supplement 2).\nTable 2. Hemodynamic Therapies and Resuscitation-Related Variables at Hour 6.\nCRT-PHR group\nUsual care group\nAbsolute difference (95% CI)\nTherapy\nNorepinephrine, No./total No. (%)\n648/684 (94.7)\n634/694 (91.4)\n3.4 (0.7 to 6.1)\nNorepinephrine dose, mean (SD), μgr/kg/min\n0.28 (0.34) [n = 655]\n0.27 (0.41) [n = 634]\n−0.01 (−0.05 to 0.03)\nVasopressin, No./total No. (%)\n251/684 (36.7)\n229/694 (33.0)\n3.7 (−1.3 to 8.7)"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M78",
+      "chunk_text": "Norepinephrine dose, mean (SD), μgr/kg/min\n0.28 (0.34) [n = 655]\n0.27 (0.41) [n = 634]\n−0.01 (−0.05 to 0.03)\nVasopressin, No./total No. (%)\n251/684 (36.7)\n229/694 (33.0)\n3.7 (−1.3 to 8.7)\nDobutamine, No./total No. (%)\n84/684 (12.3)\n37/694 (5.3)\n7.0 (4.0 to 9.9)\nVolume of resuscitation fluids, mean (SD), mL\n595 (679) [n = 672]\n847 (832) [n = 676]\n−251 (−316 to −187)\nNet fluid balance, mean (SD), mL\n990 (1016) [n = 629]\n1227 (1225) [n = 622]\n−242 (−385 to −99)\nHemodynamic and perfusion-related variable\nCentral venous pressure, mean (SD), mm Hg\n9.1 (4.1) [n = 541]\n9.8 (4.8) [n = 544]\n−0.6 (−1.1 to −0.1)\nMean arterial pressure, mean (SD), mm Hg\n74.1 (9.4) [n = 682]\n73.6 (9.0) [n = 690]\n0.6 (−0.5 to 1.7)\nCapillary refill time, mean (SD), s\n2.8 (1.4) [n = 679]\n3.4 (1.9) [n = 684]\n−0.6 (−0.7 to −0.4)\nLactate level, mean (SD), mmol/L\n3.2 (2.4) [n = 659]\n3.5 (3.0) [n = 664]\n−0.3 (−0.5 to −0.1)\nCentral venous oxygen saturation, mean (SD), %\n74.4 (8.9) [n = 588]\n72.4 (9.9) [n = 596]"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M79",
+      "chunk_text": "Lactate level, mean (SD), mmol/L\n3.2 (2.4) [n = 659]\n3.5 (3.0) [n = 664]\n−0.3 (−0.5 to −0.1)\nCentral venous oxygen saturation, mean (SD), %\n74.4 (8.9) [n = 588]\n72.4 (9.9) [n = 596]\n1.9 (0.8 to 3.0)\nOpen in a new tab\nAbbreviation: CRT-PHR, capillary refill time personalized hemodynamic resuscitation."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M80",
+      "chunk_text": "1.9 (0.8 to 3.0)\nOpen in a new tab\nAbbreviation: CRT-PHR, capillary refill time personalized hemodynamic resuscitation.\nPatients with normal CRT at baseline who were randomized to the CRT-PHR group had less fluid-responsiveness assessments (71/286 [24.8%] vs 155/269 [57.6%]; difference, −32.8% [95% CI, −40.5% to −25.1%]) and received less resuscitation fluids (210 mL vs 441 mL; mean difference, −231 mL [95% CI, −312 to −150]) compared with the usual care group (eTable 6 in Supplement 2). Conversely, among patients with abnormal CRT at baseline randomized to the CRT-PHR group, fluid-responsiveness assessment (390/408 [95.6%] vs 327/430 [76.1%]; difference, 19.5% [95% CI, 15.0% to 24.0%]) and inotropes administration (72/399 [18.0%] vs 26/427 [6.1%]; difference, 12.0% [95% CI, 7.6%-16.4%]) were more frequent compared with usual care (eTable 6 in Supplement 2). Evolution of hemodynamics and tissue perfusion variables up to day 3 is shown in eTables 4 and 5 in Supplement 2."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M81",
+      "chunk_text": "In the CRT-PHR group, protocol deviations and violations were observed in 111 of 720 (15%) and 44 of 720 patients (6%), respectively (eFigure 3 and eTable 7 in Supplement 2). DAP augmentation, MAP tests, and dobutamine tests were not conducted due to preemptive safety considerations in 6, 13, and 19 patients, respectively. One dobutamine test had to be stopped because of hypotension, which was reversed after drug discontinuation.\nOutcomes"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M82",
+      "chunk_text": "Outcomes\nAt 28 days after randomization, we observed 131 131 wins (48.9%) for the CRT-PHR group over 112 787 (42.1%) in the usual care group, yielding a stratified win ratio of 1.16 (95% CI, 1.02-1.33; P = .04) (Table 3 and Figure 3). The total number of ties was 24 151 (9.0%). Of the 3 components of the win ratio, duration of vital support yielded the highest number of wins to losses (eTable 8 in Supplement 2); individual wins for death were 19.1% vs 17.8%; duration of vital support, 26.4% vs 21.1%; and length of hospital stay, 3.4% vs 3.2% in the intervention vs usual care groups, respectively.\nTable 3. Primary and Secondary Outcomes.\nOutcome\nCRT-PHR group (n = 720)\nUsual care group (n = 747)\nEffect estimate (95% CI)\nP value\nPrimary outcome through 28 d, total No. of wins (%)\nHierarchical composite of death, duration of vital support, and length of hospital staya\n131 131 (48.9)\n112 787 (42.1)\nSWR, 1.16 (1.02 to 1.33)\n.04\nSecondary outcomes\nAll-cause mortality within 28 d, No. (%)b"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M83",
+      "chunk_text": "131 131 (48.9)\n112 787 (42.1)\nSWR, 1.16 (1.02 to 1.33)\n.04\nSecondary outcomes\nAll-cause mortality within 28 d, No. (%)b\n191 (26.5)\n199 (26.6)\nHR, 0.99 (0.81 to 1.21)\n.91\nVital support–free days within 28 dc\nMean (SD)\n16.5 (11.3)\n15.4 (11.4)\npOR, 1.28 (1.06 to 1.54)\nNA\nMedian (IQR)\n23.0 (0 to 25.0)\n22.0 (0 to 25.0)\nLength of hospital stay up to day 28, dd\nMean (SD)\n15.3 (9.0)\n16.2 (9.4)\nMD, −0.85 (−1.80 to 0.10)\nNA\nMedian (IQR)\n13.0 (8.0 to 25.0)\n15.0 (8.0 to 28.0)\nOpen in a new tab\nAbbreviations: APACHE, Acute Physiology and Chronic Health Evaluation; CRT-PHR, capillary refill time personalized hemodynamic resuscitation; HR, hazard ratio; MD, mean difference; NA, not applicable; pOR, proportional odds ratio; SWR, stratified win ratio.\na"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M84",
+      "chunk_text": "The stratified win ratio was calculated using treatment as a fixed effect stratified by the median APACHE II score. Patients in the CRT-PHR group were compared with those in the usual care group within each APACHE II stratum, following a hierarchical order of the primary outcome assessed within 28 days: death, duration of vital support, and length of hospital stay. If 1 patient survived and the other did not, the survivor’s group was assigned the win. If both patients died, the comparison was considered an early tie. If both survived, the comparison proceeded to duration of vital support and, if tied (same duration in days), to length of hospital stay. The stratified win ratio reflects the number of wins in the CRT-PHR group vs the usual care group, accounting for outcome hierarchy and stratification. Duration of vital support was defined as the time between randomization and cessation of all vital support. For patients who resumed vital support, the time of final support cessation"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M85",
+      "chunk_text": "stratification. Duration of vital support was defined as the time between randomization and cessation of all vital support. For patients who resumed vital support, the time of final support cessation was the end of the last period."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M86",
+      "chunk_text": "b\nHR was calculated with Cox proportional hazards, with adjustments for baseline APACHE II score.\nc\nVital support–free days were defined as the number of days between the date of randomization and the maximum end date of vasopressor use, mechanical ventilation, or kidney replacement therapy, within the first 28 days. Any death occurring within 28 days was assigned a value of 0 support-free days. The pOR was calculated with cumulative logistic regression adjusted for baseline APACHE II score.\nd\nMD was calculated with a generalized linear model with generalized additive model for location, scale and shape, adjusted for baseline APACHE II score.\nFigure 3. Primary Outcome Analysis.\nOpen in a new tab"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M87",
+      "chunk_text": "Figure 3. Primary Outcome Analysis.\nOpen in a new tab\nDistribution of wins, ties, and losses for the CRT-PHR group among both APACHE II strata at each level of the hierarchical primary composite outcome. Every possible pair of participants between groups was compared in a hierarchical fashion with a win, loss, or tie determined by the outcome evaluated at each level of the hierarchy. Percentages are calculated for each level of the hierarchy.\nAPACHE indicates Acute Physiology and Chronic Health Evaluation; CRT-PHR, capillary refill time personalized hemodynamic resuscitation.\naEarly ties were determined when both participants in the pair died before 28 days following randomization. No further pairwise outcome comparisons were made for early ties.\nbTies were determined when both participants survived 28 days or more following randomization."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M88",
+      "chunk_text": "Among secondary outcomes, there was no significant difference in 28-day mortality between the CRT-PHR and usual care groups (26.5% vs 26.6%; hazard ratio, 0.99 [95% CI, 0.81-1.21]; P = .91). Patients in the CRT-PHR group had a higher number of mean (SD) organ support–free days within 28 days (16.5 [11.3] vs 15.4 [11.4]; proportional odds ratio, 1.28 [95% CI, 1.06-1.54]) and faster decrease in SOFA (Sequential Organ Failure Assessment) score within 7 days compared with the usual care group (eTables 9 and 10 in Supplement 2). Tertiary outcomes are presented in eTable 11 in Supplement 2. Vital support requirements throughout the study period are shown in eTable 12 in Supplement 2. There was no effect modification for the subgroups assessed (eFigure 4 and eTables 13 and 14 in Supplement 2). Use of adjunctive therapies and antimicrobial and surgical source control is shown in eTables 15 and 16 in Supplement 2. A post hoc analysis of treatment effect by participating centers is shown in"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M89",
+      "chunk_text": "Use of adjunctive therapies and antimicrobial and surgical source control is shown in eTables 15 and 16 in Supplement 2. A post hoc analysis of treatment effect by participating centers is shown in eFigure 5 in Supplement 2. Five cases of suspected unexpected serious adverse reactions were reported by centers, without differences between groups, but none was considered as likely related to the study protocol."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M90",
+      "chunk_text": "Discussion\nIn this trial including patients with early septic shock, a CRT-PHR strategy was superior to usual care on a hierarchical composite outcome of mortality, duration of vital support, and length of hospital stay at day 28. These results were mainly driven by a shorter duration of vital support.\nThe development of personalized hemodynamic resuscitative strategies is considered a top priority on the septic shock research agenda.5,6 However, there has been limited progress in this direction, explained partly by the extreme complexity of designing and conducting trials in which the intervention process is probably a research objective by itself. When comparing a personalized resuscitation strategy with usual care, there are additional challenges, such as training, monitoring, and data analysis, particularly to assess gradients of interventions between groups. The present trial used a comprehensive approach to address these challenges, opening new perspectives for future studies."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M91",
+      "chunk_text": "The ANDROMEDA-SHOCK trial established CRT as a valid target for hemodynamic resuscitation in septic shock11,25,26 by using a standardized sequential algorithm, including fluid responsiveness assessment, and MAP and/or dobutamine tests to achieve perfusion goals.21 Although the ANDROMEDA-SHOCK-2 trial might appear to have certain similarities at first glance, the novel CRT-PHR protocol introduced key refinements aimed at personalizing resuscitation.27 This protocol incorporated simple bedside hemodynamic tools, such as pulse pressure, DAP, and basic echocardiography assessments, to identify distinct hemodynamic patterns and tailor resuscitative interventions.28 The CRT-PHR algorithm had a hierarchical structure of increasing complexity, reserving more labor-intensive assessments (eg, echocardiography) for patients with persistent CRT abnormalities after simpler tier 1 interventions. Indeed, only 35% of patients transitioned to tier 2. Additionally, the ANDROMEDA-SHOCK-2 algorithm was"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M92",
+      "chunk_text": "for patients with persistent CRT abnormalities after simpler tier 1 interventions. Indeed, only 35% of patients transitioned to tier 2. Additionally, the ANDROMEDA-SHOCK-2 algorithm was operationalized around key actionable nodes that were trainable and auditable by data quality monitoring to further enhance its effectiveness and facilitate transition to clinical practice."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M93",
+      "chunk_text": "The effectiveness of the CRT-PHR algorithm cannot be attributed to a single intervention (ie, administered resuscitation fluids) but to the dynamic interaction between the individual components, which converged into a higher rate of CRT normalization. Patients in the CRT-PHR group with normal baseline CRT underwent fewer tests and received less fluids and inotropes, suggesting a more efficient resuscitation. Moreover, normalization of CRT after hemodynamic interventions may signal effective tissue reperfusion, allowing clinicians to stop resuscitation.10 Taken together, this may decrease the odds of overresuscitation, organ dysfunction, and organ support requirements, a relevant patient-centered outcome.26 Indeed, the results of ANDROMEDA-SHOCK-2 support these findings (Table 2)."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M94",
+      "chunk_text": "An important element of acute hemodynamic tests is that they are reversible, which can be continued or not according to response, representing real-time personalization of hemodynamic interventions.29 Both the MAP and dobutamine tests presented success rates (CRT normalization) of approximately 50%. Additionally, a novel DAP adjustment was integrated, with the aim of eventually improving coronary perfusion and consequently systemic blood flow to restore abnormal CRT.19,20 Even though CRT normalization rates were lower than with the aforementioned tests, overall CRT values decreased considerably even in patients who did not normalize (eTable 3 in Supplement 2). Further research should explore this in more detail."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M95",
+      "chunk_text": "To comprehensively assess treatment efficacy in critical care trials, composite end points have been increasingly used.30,31,32 These measures are particularly valuable because binary outcomes, such as mortality, often fail to capture the full spectrum of morbidity, including prolonged organ dysfunction and the need for sustained vital support among survivors. Indeed, the latter is relevant because it directly influences patients’ recovery trajectories, prolongs the emotional burden for families, and carries major implications for health care system capacity and resource allocation. Thus, composite end points provide a granular and useful view of clinical progression, reflecting both patient-centered outcomes and health care resource utilization.33,34,35,36,37,38 The use of the win ratio method as primary outcome analysis in ANDROMEDA-SHOCK-2 had the advantage to assess treatment effect on a composite outcome, but with hierarchical prioritization.24 In fact, higher weights are placed"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M96",
+      "chunk_text": "method as primary outcome analysis in ANDROMEDA-SHOCK-2 had the advantage to assess treatment effect on a composite outcome, but with hierarchical prioritization.24 In fact, higher weights are placed on outcomes at the top of the hierarchy. Thus, it increased statistical power compared with assessing mortality alone."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M97",
+      "chunk_text": "Strengths of this study include its generalizability because it was conducted in a diverse range of hospitals across high- and middle-income countries, enhancing external validity. The protocol proved feasible, evidenced by high adherence rates and a low frequency of protocol violations (nonadherence).\nLimitations"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M98",
+      "chunk_text": "This study has limitations. First, it was unblinded. However, multiple independent signals favored the CRT-PHR group, highlighting consistency of the observed effects. Second, decisions regarding discontinuation of vasopressors, extubation, and initiation of kidney replacement therapy were made by attending intensivists according to local practice and were not adjudicated. Nonetheless, while variability in clinical decision-making may increase random error, there is no reason to anticipate systematic differences between study groups. Third, the protocol relied on specific measurements, such as CRT testing, that may have been affected by interrater variability; however, this can be mitigated with proper training and standardization. Fluid responsiveness assessment could be challenging in specific scenarios. The study proposed dichotomic thresholds for pulse pressure and DAP that, although physiologically sound, lack prospective clinical validation. Fourth, the protocol may be perceived"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M99",
+      "chunk_text": "scenarios. The study proposed dichotomic thresholds for pulse pressure and DAP that, although physiologically sound, lack prospective clinical validation. Fourth, the protocol may be perceived as labor intensive and impractical in certain clinical contexts. Nonetheless, most patients achieved CRT normalization with tier 1 interventions, and the protocol proved feasible across a broad range of organizational cultures. Fifth, the possibility that more frequent patient assessments in the CRT-PHR group contributed to the observed effect cannot be excluded. However, the reduction in fluid administration, greater use of vasopressors and inotropes at 6 hours, and higher rates of CRT normalization in the CRT-PHR group all point to protocol-specific mechanistic effects as the primary drivers of benefit. Sixth, one could argue that the usual care group may have been unintentionally undertreated. However, this group underwent substantial fluid responsiveness and echocardiographic assessments,"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M100",
+      "chunk_text": "benefit. Sixth, one could argue that the usual care group may have been unintentionally undertreated. However, this group underwent substantial fluid responsiveness and echocardiographic assessments, received larger volumes of fluids and a similar proportion of adjuvant therapies, and achieved a lower-than-anticipated 28-day mortality, all of which suggest that undertreatment was unlikely. Seventh, even though the low mortality rate observed in both groups could raise concerns about limited power for the primary outcome analysis, the use of the win ratio approach mitigates this risk. Lower mortality rate in both groups decreases the number of ties and, in turn, increases the number of comparisons based on subsequent hierarchical outcomes. Eighth, mandatory training may have led to inadvertent contamination of the usual care group. However, if that was the case, the results may have underestimated the treatment effect. Ninth, variability in standard care practices across centers and"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M101",
+      "chunk_text": "contamination of the usual care group. However, if that was the case, the results may have underestimated the treatment effect. Ninth, variability in standard care practices across centers and countries may have influenced outcomes; however, such heterogeneity reflects real-world conditions and enhances external validity of the results."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M102",
+      "chunk_text": "Conclusions\nAmong patients with early septic shock, a personalized hemodynamic resuscitation protocol targeting CRT was superior to usual care for the primary composite outcome of mortality, duration of vital support, and length of hospital stay at day 28, primarily due to a shorter duration of organ support.\nSupplement 1.Trial Protocol\njama-e2520402-s001.pdf (3.8MB, pdf)\nSupplement 2.eFigure 1. Total cumulative screening and recruitment\neTable 1. Recruitment by participating centers\neTable 2. Other characteristics of the patients at baseline\neTable 3. Impact of interventions on CRT according to the protocol algorithm in the CRT-PHR group\neFigure 2. Patient trajectories through the CRT-PHR algorithm\neTable 4. Changes in capillary refill time and lactate levels in CRT-PHR resuscitation and usual care groups\neTable 5. Changes in resuscitation fluids, net fluid accumulation, macrohemodynamics and other perfusion parameters in CRT-PHR and usual care groups"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M103",
+      "chunk_text": "eTable 5. Changes in resuscitation fluids, net fluid accumulation, macrohemodynamics and other perfusion parameters in CRT-PHR and usual care groups\neTable 6. Intravenous fluids, vital support, hemodynamics and perfusion-related variable at baseline and 6 hours by treatment group and baseline capillary refill time\neFigure 3. CRT-PHR protocol algorithm: Predefined critical nodes\neTable 7. CRT-PHR algorithm: violations and deviations\neTable 8. Win ratio calculation for CRT-PHR and usual care groups, stratified by APACHE II score\neTable 9. Sequential Organ Failure Assessment scores during the first seven days after randomization for CRT-PHR and usual care groups\neTable 10. Sequential Organ Failure Assessment score components during the first seven days after randomization for CRT-PHR versus usual care groups\neTable 11. Tertiary outcomes for CRT-PHR and usual care groups"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M104",
+      "chunk_text": "eTable 11. Tertiary outcomes for CRT-PHR and usual care groups\neTable 12. Use of vasopressors, invasive mechanical ventilation and renal replacement therapy at baseline, 6 hours, 24 hours or at any time during the trial\neTable 13. Subgroup analysis for the primary outcome\neFigure 4. Primary outcome in the prespecified subgroup analyses\neTable 14. Risk modelling assessment of heterogeneity of treatment effects on the primary outcome\neTable 15. Vasoactive drugs and adjunctive / rescue therapies in CRT-PHR and usual care groups during the first six hours after randomization\neTable 16. Microbiology and antimicrobial therapy for CRT-PHR and usual care group\neFigure 5. Post-hoc analysis of treatment effect on the primary outcome by site\njama-e2520402-s002.pdf (1.4MB, pdf)\nSupplement 3.Nonauthor Collaborators\njama-e2520402-s003.pdf (392KB, pdf)\nSupplement 4.Data Sharing Statement\njama-e2520402-s004.pdf (16KB, pdf)\nReferences"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M105",
+      "chunk_text": "jama-e2520402-s002.pdf (1.4MB, pdf)\nSupplement 3.Nonauthor Collaborators\njama-e2520402-s003.pdf (392KB, pdf)\nSupplement 4.Data Sharing Statement\njama-e2520402-s004.pdf (16KB, pdf)\nReferences\n1.Bakker J, Kattan E, Annane D, et al. Current practice and evolving concepts in septic shock resuscitation. Intensive Care Med. 2022;48(2):148-163. doi: 10.1007/s00134-021-06595-9\n[DOI] [PubMed] [Google Scholar]\n2.Geri G, Vignon P, Aubry A, et al. Cardiovascular clusters in septic shock combining clinical and echocardiographic parameters: a post hoc analysis. Intensive Care Med. 2019;45(5):657-667. doi: 10.1007/s00134-019-05596-z\n[DOI] [PubMed] [Google Scholar]\n3.Meyhoff TS, Hjortrup PB, Wetterslev J, et al. ; CLASSIC Trial Group . Restriction of intravenous fluid in ICU patients with septic shock. N Engl J Med. 2022;386(26):2459-2470. doi: 10.1056/NEJMoa2202707\n[DOI] [PubMed] [Google Scholar]"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M106",
+      "chunk_text": "[DOI] [PubMed] [Google Scholar]\n4.Asfar P, Meziani F, Hamel JF, et al. ; SEPSISPAM Investigators . High versus low blood-pressure target in patients with septic shock. N Engl J Med. 2014;370(17):1583-1593. doi: 10.1056/NEJMoa1312173\n[DOI] [PubMed] [Google Scholar]\n5.De Backer D, Deutschman CS, Hellman J, et al. ; Surviving Sepsis Campaign Research Committee . Surviving Sepsis Campaign research priorities 2023. Crit Care Med. 2024;52(2):268-296. doi: 10.1097/CCM.0000000000006135\n[DOI] [PubMed] [Google Scholar]\n6.Mekontso Dessap A, AlShamsi F, Belletti A, et al. ; European Society of Intensive Care Medicine . European Society of Intensive Care Medicine (ESICM) 2025 clinical practice guideline on fluid therapy in adult critically ill patients: part 2—the volume of resuscitation fluids. Intensive Care Med. 2025;51(3):461-477. doi: 10.1007/s00134-025-07840-1\n[DOI] [PubMed] [Google Scholar]"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M107",
+      "chunk_text": "[DOI] [PubMed] [Google Scholar]\n7.De Backer D, Cecconi M, Chew MS, et al. A plea for personalization of the hemodynamic management of septic shock. Crit Care. 2022;26(1):372. doi: 10.1186/s13054-022-04255-y\n[DOI] [PMC free article] [PubMed] [Google Scholar]\n8.Huang W, Xiang H, Hu C, et al. Association of sublingual microcirculation parameters and capillary refill time in the early phase of ICU admission. Crit Care Med. 2023;51(7):913-923. doi: 10.1097/CCM.0000000000005851\n[DOI] [PMC free article] [PubMed] [Google Scholar]\n9.Brunauer A, Koköfer A, Bataar O, et al. Changes in peripheral perfusion relate to visceral organ perfusion in early septic shock: a pilot study. J Crit Care. 2016;35:105-109. doi: 10.1016/j.jcrc.2016.05.007\n[DOI] [PubMed] [Google Scholar]\n10.Hernandez G, Luengo C, Bruhn A, et al. When to stop septic shock resuscitation: clues from a dynamic perfusion monitoring. Ann Intensive Care. 2014;4:30. doi: 10.1186/s13613-014-0030-z"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M108",
+      "chunk_text": "10.Hernandez G, Luengo C, Bruhn A, et al. When to stop septic shock resuscitation: clues from a dynamic perfusion monitoring. Ann Intensive Care. 2014;4:30. doi: 10.1186/s13613-014-0030-z\n[DOI] [PMC free article] [PubMed] [Google Scholar]\n11.Hernández G, Ospina-Tascón GA, Damiani LP, et al. ; The ANDROMEDA SHOCK Investigators and the Latin America Intensive Care Network (LIVEN) . Effect of a resuscitation strategy targeting peripheral perfusion status vs serum lactate levels on 28-day mortality among patients with septic shock: the ANDROMEDA-SHOCK randomized clinical trial. JAMA. 2019;321(7):654-664. doi: 10.1001/jama.2019.0071\n[DOI] [PMC free article] [PubMed] [Google Scholar]"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M109",
+      "chunk_text": "[DOI] [PMC free article] [PubMed] [Google Scholar]\n12.Zampieri FG, Damiani LP, Bakker J, et al. Effect of a resuscitation strategy targeting peripheral perfusion status vs serum lactate levels on 28-day mortality among patients with septic shock: a bayesian reanalysis of the ANDROMEDA-SHOCK trial. Am J Respir Crit Care Med. 2020;201(4):423-429. doi: 10.1164/rccm.201905-0968OC\n[DOI] [PubMed] [Google Scholar]\n13.Hernandez G, Messina A, Kattan E. Invasive arterial pressure monitoring: much more than mean arterial pressure!\nIntensive Care Med. 2022;48(10):1495-1497. doi: 10.1007/s00134-022-06798-8\n[DOI] [PubMed] [Google Scholar]\n14.Putowski Z, Teboul JL, Castro R, et al. Can we reliably use pulse pressure as a surrogate for stroke volume? physiological background and potential clinical implications for shock resuscitation. Crit Care. 2025;29(1):249. doi: 10.1186/s13054-025-05490-9\n[DOI] [PMC free article] [PubMed] [Google Scholar]"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M110",
+      "chunk_text": "[DOI] [PMC free article] [PubMed] [Google Scholar]\n15.Kattan E, Bakker J, Estenssoro E, et al. Hemodynamic phenotype-based, capillary refill time-targeted resuscitation in early septic shock: the ANDROMEDA-SHOCK-2 randomized clinical trial study protocol. Rev Bras Ter Intensiva. 2022;34(1):96-106. doi: 10.5935/0103-507X.20220004-en\n[DOI] [PMC free article] [PubMed] [Google Scholar]\n16.Orozco N, García-Gallardo G, Cavalcanti AB, et al. Statistical analysis plan for hemodynamic phenotype-based, capillary refill time-targeted resuscitation in early septic shock: the ANDROMEDA-SHOCK-2 randomized clinical trial. Crit Care Sci. 2025;37:e20250140. doi: 10.62675/2965-2774.20250140\n[DOI] [PMC free article] [PubMed] [Google Scholar]\n17.Hopewell S, Chan AW, Collins GS, et al. CONSORT 2025 statement: updated guideline for reporting randomized trials. JAMA. 2025;333(22):1998-2005. doi: 10.1001/jama.2025.4347\n[DOI] [PubMed] [Google Scholar]"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M111",
+      "chunk_text": "[DOI] [PubMed] [Google Scholar]\n18.Singer M, Deutschman CS, Seymour CW, et al. The third international consensus definitions for sepsis and septic shock (Sepsis-3). JAMA. 2016;315(8):801-810. doi: 10.1001/jama.2016.0287\n[DOI] [PMC free article] [PubMed] [Google Scholar]\n19.Hamzaoui O, Teboul JL. Importance of diastolic arterial pressure in septic shock: PRO. J Crit Care. 2019;51:238-240. doi: 10.1016/j.jcrc.2018.10.032\n[DOI] [PubMed] [Google Scholar]\n20.Ospina-Tascón GA, Teboul JL, Hernandez G, et al. Diastolic shock index and clinical outcomes in patients with septic shock. Ann Intensive Care. 2020;10(1):41. doi: 10.1186/s13613-020-00658-8\n[DOI] [PMC free article] [PubMed] [Google Scholar]\n21.Kattan E, Ospina-Tascón GA, Teboul JL, et al. ; ANDROMEDA-SHOCK Investigators . Systematic assessment of fluid responsiveness during early septic shock resuscitation: secondary analysis of the ANDROMEDA-SHOCK trial. Crit Care. 2020;24(1):23. doi: 10.1186/s13054-020-2732-y"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M112",
+      "chunk_text": "[DOI] [PMC free article] [PubMed] [Google Scholar]\n22.Vieillard-Baron A, Millington SJ, Sanfilippo F, et al. A decade of progress in critical care echocardiography: a narrative review. Intensive Care Med. 2019;45(6):770-788. doi: 10.1007/s00134-019-05604-2\n[DOI] [PubMed] [Google Scholar]\n23.Evans L, Rhodes A, Alhazzani W, et al. Surviving sepsis campaign: international guidelines for management of sepsis and septic shock 2021. Intensive Care Med. 2021;47(11):1181-1247. doi: 10.1007/s00134-021-06506-y\n[DOI] [PMC free article] [PubMed] [Google Scholar]\n24.Dong G, Qiu J, Wang D, Vandemeulebroecke M. The stratified win ratio. J Biopharm Stat. 2018;28(4):778-796. doi: 10.1080/10543406.2017.1397007\n[DOI] [PubMed] [Google Scholar]"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M113",
+      "chunk_text": "24.Dong G, Qiu J, Wang D, Vandemeulebroecke M. The stratified win ratio. J Biopharm Stat. 2018;28(4):778-796. doi: 10.1080/10543406.2017.1397007\n[DOI] [PubMed] [Google Scholar]\n25.Hernández G, Kattan E, Ospina-Tascón G, Bakker J, Castro R; ANDROMEDA-SHOCK Study Investigators and the Latin America Intensive Care Network (LIVEN) . Capillary refill time status could identify different clinical phenotypes among septic shock patients fulfilling Sepsis-3 criteria: a post hoc analysis of ANDROMEDA-SHOCK trial. Intensive Care Med. 2020;46(4):816-818. doi: 10.1007/s00134-020-05960-4\n[DOI] [PubMed] [Google Scholar]"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M114",
+      "chunk_text": "[DOI] [PubMed] [Google Scholar]\n26.Kattan E, Hernández G, Ospina-Tascón G, Valenzuela ED, Bakker J, Castro R; ANDROMEDA-SHOCK Study Investigators and the Latin America Intensive Care Network (LIVEN) . A lactate-targeted resuscitation strategy may be associated with higher mortality in patients with septic shock and normal capillary refill time: a post hoc analysis of the ANDROMEDA-SHOCK study. Ann Intensive Care. 2020;10(1):114. doi: 10.1186/s13613-020-00732-1\n[DOI] [PMC free article] [PubMed] [Google Scholar]\n27.Ramasco F, Aguilar G, Aldecoa C, et al. ; ANDROMEDA-SHOCK-2, Spanish Investigators, Sociedad Española de Anestesiología, Reanimación y Terapéutica del Dolor (SEDAR) . Towards the personalization of septic shock resuscitation: the fundamentals of ANDROMEDA-SHOCK-2 trial. Rev Esp Anestesiol Reanim (Engl Ed). 2024;71(2):112-124. doi: 10.1016/j.redar.2023.07.006\n[DOI] [PubMed] [Google Scholar]"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M115",
+      "chunk_text": "[DOI] [PubMed] [Google Scholar]\n28.Malbrain MLNG, Van Regenmortel N, Saugel B, et al. Principles of fluid management and stewardship in septic shock: it is time to consider the four D’s and the four phases of fluid therapy. Ann Intensive Care. 2018;8(1):66. doi: 10.1186/s13613-018-0402-x\n[DOI] [PMC free article] [PubMed] [Google Scholar]\n29.Demiselle J, Ferrer R, Besen B. Hemodynamic targets in the initial resuscitation of older patients with sepsis: time for a reappraisal?\nIntensive Care Med. 2025;51(8):1518-1521. doi: 10.1007/s00134-025-08010-z\n[DOI] [PubMed] [Google Scholar]\n30.Zampieri FG, Bagshaw SM, Njimi H, Vincent JL, DeBacker D; SOAP II Investigators . Exploration of different statistical approaches in the comparison of dopamine and norepinephrine in the treatment of shock: SOAP II. Crit Care. 2024;28(1):299. doi: 10.1186/s13054-024-05016-9\n[DOI] [PMC free article] [PubMed] [Google Scholar]"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M116",
+      "chunk_text": "[DOI] [PMC free article] [PubMed] [Google Scholar]\n31.Jabaudon M, Quenot JP, Badie J, et al. ; SESAR Trial Investigators . Inhaled sedation in acute respiratory distress syndrome: the SESAR randomized clinical trial. JAMA. 2025;333(18):1608-1617. doi: 10.1001/jama.2025.3169\n[DOI] [PMC free article] [PubMed] [Google Scholar]\n32.Maia IS, Kawano-Dourado L, Tramujas L, et al. ; RENOVATE Investigators and the BRICNet Authors . High-flow nasal oxygen vs noninvasive ventilation in patients with acute respiratory failure: the RENOVATE randomized clinical trial. JAMA. 2025;333(10):875-890. doi: 10.1001/jama.2024.26244\n[DOI] [PMC free article] [PubMed] [Google Scholar]\n33.Bruhn A, Kattan E, Cavalcanti AB. Challenges and limitations of using ventilator-free days as an outcome in critical care trials. Crit Care Sci. 2024;36. doi: 10.62675/2965-2774.20240088-en\n[DOI] [PMC free article] [PubMed] [Google Scholar]"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M117",
+      "chunk_text": "[DOI] [PMC free article] [PubMed] [Google Scholar]\n34.Yehya N, Harhay MO, Curley MAQ, Schoenfeld DA, Reeder RW. Reappraisal of ventilator-free days in critical care research. Am J Respir Crit Care Med. 2019;200(7):828-836. doi: 10.1164/rccm.201810-2050CP\n[DOI] [PMC free article] [PubMed] [Google Scholar]\n35.Herridge MS, Chu LM, Matte A, et al. ; RECOVER Program Investigators (Phase 1: towards RECOVER); Canadian Critical Care Trials Group . The RECOVER program: disability risk groups and 1-year outcome after 7 or more days of mechanical ventilation. Am J Respir Crit Care Med. 2016;194(7):831-844. doi: 10.1164/rccm.201512-2343OC\n[DOI] [PubMed] [Google Scholar]\n36.Hill AD, Fowler RA, Burns KEA, Rose L, Pinto RL, Scales DC. Long-term outcomes and health care utilization after prolonged mechanical ventilation. Ann Am Thorac Soc. 2017;14(3):355-362. doi: 10.1513/AnnalsATS.201610-792OC\n[DOI] [PubMed] [Google Scholar]"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M118",
+      "chunk_text": "[DOI] [PubMed] [Google Scholar]\n37.De Corte W, Dhondt A, Vanholder R, et al. Long-term outcome in ICU patients with acute kidney injury treated with renal replacement therapy: a prospective cohort study. Crit Care. 2016;20(1):256. doi: 10.1186/s13054-016-1409-z\n[DOI] [PMC free article] [PubMed] [Google Scholar]\n38.Vaara ST, Bhatraju PK, Stanski NL, et al. Subphenotypes in acute kidney injury: a narrative review. Crit Care. 2022;26(1):251. doi: 10.1186/s13054-022-04121-x\n[DOI] [PMC free article] [PubMed] [Google Scholar]\nAssociated Data\nThis section collects any data citations, data availability statements, or supplementary materials included in this article.\nSupplementary Materials\nSupplement 1.Trial Protocol\njama-e2520402-s001.pdf (3.8MB, pdf)\nSupplement 2.eFigure 1. Total cumulative screening and recruitment\neTable 1. Recruitment by participating centers\neTable 2. Other characteristics of the patients at baseline"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M119",
+      "chunk_text": "Supplement 2.eFigure 1. Total cumulative screening and recruitment\neTable 1. Recruitment by participating centers\neTable 2. Other characteristics of the patients at baseline\neTable 3. Impact of interventions on CRT according to the protocol algorithm in the CRT-PHR group\neFigure 2. Patient trajectories through the CRT-PHR algorithm\neTable 4. Changes in capillary refill time and lactate levels in CRT-PHR resuscitation and usual care groups\neTable 5. Changes in resuscitation fluids, net fluid accumulation, macrohemodynamics and other perfusion parameters in CRT-PHR and usual care groups\neTable 6. Intravenous fluids, vital support, hemodynamics and perfusion-related variable at baseline and 6 hours by treatment group and baseline capillary refill time\neFigure 3. CRT-PHR protocol algorithm: Predefined critical nodes\neTable 7. CRT-PHR algorithm: violations and deviations\neTable 8. Win ratio calculation for CRT-PHR and usual care groups, stratified by APACHE II score"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M120",
+      "chunk_text": "eTable 7. CRT-PHR algorithm: violations and deviations\neTable 8. Win ratio calculation for CRT-PHR and usual care groups, stratified by APACHE II score\neTable 9. Sequential Organ Failure Assessment scores during the first seven days after randomization for CRT-PHR and usual care groups\neTable 10. Sequential Organ Failure Assessment score components during the first seven days after randomization for CRT-PHR versus usual care groups\neTable 11. Tertiary outcomes for CRT-PHR and usual care groups\neTable 12. Use of vasopressors, invasive mechanical ventilation and renal replacement therapy at baseline, 6 hours, 24 hours or at any time during the trial\neTable 13. Subgroup analysis for the primary outcome\neFigure 4. Primary outcome in the prespecified subgroup analyses\neTable 14. Risk modelling assessment of heterogeneity of treatment effects on the primary outcome"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M121",
+      "chunk_text": "eFigure 4. Primary outcome in the prespecified subgroup analyses\neTable 14. Risk modelling assessment of heterogeneity of treatment effects on the primary outcome\neTable 15. Vasoactive drugs and adjunctive / rescue therapies in CRT-PHR and usual care groups during the first six hours after randomization\neTable 16. Microbiology and antimicrobial therapy for CRT-PHR and usual care group\neFigure 5. Post-hoc analysis of treatment effect on the primary outcome by site\njama-e2520402-s002.pdf (1.4MB, pdf)\nSupplement 3.Nonauthor Collaborators\njama-e2520402-s003.pdf (392KB, pdf)\nSupplement 4.Data Sharing Statement\njama-e2520402-s004.pdf (16KB, pdf)\nArticles from JAMA are provided here courtesy of American Medical Association"
+    }
+  ],
+  "retrieved_chunks": [
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M121",
+      "chunk_text": "eFigure 4. Primary outcome in the prespecified subgroup analyses\neTable 14. Risk modelling assessment of heterogeneity of treatment effects on the primary outcome\neTable 15. Vasoactive drugs and adjunctive / rescue therapies in CRT-PHR and usual care groups during the first six hours after randomization\neTable 16. Microbiology and antimicrobial therapy for CRT-PHR and usual care group\neFigure 5. Post-hoc analysis of treatment effect on the primary outcome by site\njama-e2520402-s002.pdf (1.4MB, pdf)\nSupplement 3.Nonauthor Collaborators\njama-e2520402-s003.pdf (392KB, pdf)\nSupplement 4.Data Sharing Statement\njama-e2520402-s004.pdf (16KB, pdf)\nArticles from JAMA are provided here courtesy of American Medical Association"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M69",
+      "chunk_text": "Secondary outcomes were analyzed with a gatekeeping procedure to preserve overall type I error at .05. Thus, the assessment of statistical significance of secondary outcomes was performed only if the preceding outcome in the hierarchy met the threshold for statistical significance and is further detailed in the statistical analysis plan (Supplement 1). No adjustment for multiple comparisons was applied for analyses of tertiary outcomes and subgroups. Thus, these results should be interpreted as exploratory. All analyses were performed using R version 4.2.3 software (R Foundation).\nResults\nPatient Characteristics"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M86",
+      "chunk_text": "b\nHR was calculated with Cox proportional hazards, with adjustments for baseline APACHE II score.\nc\nVital support–free days were defined as the number of days between the date of randomization and the maximum end date of vasopressor use, mechanical ventilation, or kidney replacement therapy, within the first 28 days. Any death occurring within 28 days was assigned a value of 0 support-free days. The pOR was calculated with cumulative logistic regression adjusted for baseline APACHE II score.\nd\nMD was calculated with a generalized linear model with generalized additive model for location, scale and shape, adjusted for baseline APACHE II score.\nFigure 3. Primary Outcome Analysis.\nOpen in a new tab"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M104",
+      "chunk_text": "eTable 11. Tertiary outcomes for CRT-PHR and usual care groups\neTable 12. Use of vasopressors, invasive mechanical ventilation and renal replacement therapy at baseline, 6 hours, 24 hours or at any time during the trial\neTable 13. Subgroup analysis for the primary outcome\neFigure 4. Primary outcome in the prespecified subgroup analyses\neTable 14. Risk modelling assessment of heterogeneity of treatment effects on the primary outcome\neTable 15. Vasoactive drugs and adjunctive / rescue therapies in CRT-PHR and usual care groups during the first six hours after randomization\neTable 16. Microbiology and antimicrobial therapy for CRT-PHR and usual care group\neFigure 5. Post-hoc analysis of treatment effect on the primary outcome by site\njama-e2520402-s002.pdf (1.4MB, pdf)\nSupplement 3.Nonauthor Collaborators\njama-e2520402-s003.pdf (392KB, pdf)\nSupplement 4.Data Sharing Statement\njama-e2520402-s004.pdf (16KB, pdf)\nReferences"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M66",
+      "chunk_text": "Secondary outcomes tested in hierarchical order were (1) all-cause mortality, (2) vital support–free days within 28 days (defined as the number of days between randomization and 28 days after randomization, in which the patient is alive and not requiring cardiovascular, respiratory, and/or kidney support), and (3) length of hospital stay (defined as the number of days between randomization and the day of hospital discharge or death, truncated at day 28). Tertiary outcomes are described at length in Supplement 1. Patients were followed up until day 90 since randomization or death.\nStatistical Analysis"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M96",
+      "chunk_text": "method as primary outcome analysis in ANDROMEDA-SHOCK-2 had the advantage to assess treatment effect on a composite outcome, but with hierarchical prioritization.24 In fact, higher weights are placed on outcomes at the top of the hierarchy. Thus, it increased statistical power compared with assessing mortality alone."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M101",
+      "chunk_text": "contamination of the usual care group. However, if that was the case, the results may have underestimated the treatment effect. Ninth, variability in standard care practices across centers and countries may have influenced outcomes; however, such heterogeneity reflects real-world conditions and enhances external validity of the results."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M92",
+      "chunk_text": "for patients with persistent CRT abnormalities after simpler tier 1 interventions. Indeed, only 35% of patients transitioned to tier 2. Additionally, the ANDROMEDA-SHOCK-2 algorithm was operationalized around key actionable nodes that were trainable and auditable by data quality monitoring to further enhance its effectiveness and facilitate transition to clinical practice."
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M53",
+      "chunk_text": "Building on this, the ANDROMEDA-SHOCK-2 trial designed and assessed the efficacy of a personalized hemodynamic resuscitation (PHR) protocol incorporating sequential multilayered assessments of diverse physiological signals to tailor fluids, vasopressors, and inotropes, targeting CRT normalization. The study aimed to compare the effect of this strategy vs usual care on a hierarchical composite outcome of mortality, duration of vital support, and length of hospital stay in patients with early septic shock.\nMethods\nTrial Design, Setting, and Oversight"
+    },
+    {
+      "fp": "C:\\Users\\Daniel\\Desktop\\Classes\\EE599-F26\\agentic_project_V1\\files\\documents\\ADROMEDA-SHOCK-2\\paper\\paper.txt",
+      "document_name": "paper",
+      "source_relevance": "Main",
+      "chunk_id": "M47",
+      "chunk_text": "Main Outcomes and Measures\nThe primary outcome was a hierarchical composite of mortality, duration of vital support (vasoactives, mechanical ventilation, and kidney replacement therapy), and length of hospital stay assessed at 28 days. A win ratio was calculated for the primary outcome by comparing all possible patient pairs, starting with the first event in the hierarchy and stratified by median APACHE (Acute Physiology and Chronic Health Evaluation) II score at admission. Secondary outcomes were mortality, vital support–free days, and length of hospital stay at 28 days.\nResults"
+    }
+  ],
+  "chunk_size": 1000,
+  "overlap": 200,
+  "startidx": {
+    "main_idx": 122,
+    "supp_idx": 0,
+    "misc_idx": 0
+  },
+  "task_prompt": "Write an accurate, accessible X thread explaining this paper to scientifically literate readers. Cover its question, methods, key results, uncertainty, and limitations. Support factual claims with evidence from the paper or supplements.",
+  "current_thread": "The study aimed to evaluate the primary outcome of 28-day all-cause mortality in patients with septic shock, using a hierarchical composite outcome. Secondary outcomes included vital support-free days and hospital length of stay. #ADROMEDA-SHOCK-2\n\nStatistical analysis used a gatekeeping procedure to control type I error for secondary outcomes. #ADROMEDA-SHOCK-2\n\nThe primary outcome analysis is shown in Figure 3, which used Cox proportional hazards with adjustments for baseline APACHE II score. #ADROMEDA-SHOCK-2\n\nResults will be discussed in the next post. #ADROMEDA-SHOCK-2\n\nImportant limitations include potential contamination of the usual care group, variability in standard care practices, and heterogeneity across centers and countries. #ADROMEDA-SHOCK-2",
+  "search_text": "Primary outcome analysis results and uncertainty in the ANDROMEDA-SHOCK-2 study",
+  "query_reason": "To provide the specific results and uncertainty of the primary outcome analysis, which is crucial for understanding the key findings of the study.",
+  "draft_reason": "Missing primary outcome result and uncertainty, detailed methods, and subgroup analysis.",
+  "query_history": [
+    "prespecified primary outcome of the study",
+    "prespecified primary outcome effect size and uncertainty",
+    "Primary outcome analysis results and uncertainty in the ANDROMEDA-SHOCK-2 study"
+  ],
+  "thread_posts": [
+    {
+      "text": "The study aimed to evaluate the primary outcome of 28-day all-cause mortality in patients with septic shock, using a hierarchical composite outcome. Secondary outcomes included vital support-free days and hospital length of stay. #ADROMEDA-SHOCK-2",
+      "chunk_ids": [
+        "M53",
+        "M47"
+      ]
+    },
+    {
+      "text": "Statistical analysis used a gatekeeping procedure to control type I error for secondary outcomes. #ADROMEDA-SHOCK-2",
+      "chunk_ids": [
+        "M69"
+      ]
+    },
+    {
+      "text": "The primary outcome analysis is shown in Figure 3, which used Cox proportional hazards with adjustments for baseline APACHE II score. #ADROMEDA-SHOCK-2",
+      "chunk_ids": [
+        "M86"
+      ]
+    },
+    {
+      "text": "Results will be discussed in the next post. #ADROMEDA-SHOCK-2",
+      "chunk_ids": [
+        "M104"
+      ]
+    },
+    {
+      "text": "Important limitations include potential contamination of the usual care group, variability in standard care practices, and heterogeneity across centers and countries. #ADROMEDA-SHOCK-2",
+      "chunk_ids": [
+        "M101"
+      ]
+    }
+  ],
+  "iteration": 3,
+  "max_iterations": 3,
+  "complete": false,
+  "stop_reason": "iteration_limit",
+  "human_feedback": null,
+  "human_approved": null,
+  "review_decision": "skip",
+  "revision_count": 0,
+  "max_revisions": 0,
+  "revision_error": "",
+  "revision_tool_attempts": 0
+}

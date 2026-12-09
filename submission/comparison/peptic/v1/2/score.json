@@ -1,0 +1,263 @@
+{
+  "key": "e63c82770b1e761e4739d81329b0e5c8e297b48546e95051960ecddb3ea06b65",
+  "status": "scored",
+  "score": {
+    "results_relevance": {
+      "score": 5,
+      "reason": "The thread discusses the primary and secondary outcomes of the study, but the actual primary findings are not explicitly stated. The thread also mentions the methodology and limitations, but lacks detailed results and their relevance. The thread defers to manual review for factual verification, which is a workflow limitation, not a confirmed factual error.",
+      "chunk_ids": [
+        "P6",
+        "P14",
+        "P15"
+      ]
+    },
+    "paper_methodology": {
+      "score": 5,
+      "reason": "The thread provides a general description of the study design, randomization, and outcome measures, but lacks specific details on the randomization process, comparison groups, and the handling of missing data. The thread defers to manual review for factual verification, which is a workflow limitation, not a confirmed factual error.",
+      "chunk_ids": [
+        "P8",
+        "P10",
+        "P11"
+      ]
+    },
+    "thread_organization": {
+      "score": 7,
+      "reason": "The thread progresses coherently from the context and methods to the results and limitations, with a clear structure. However, it could benefit from a more detailed explanation of the results and their implications. The thread avoids repetition and abrupt sentence splits, but the opening post is generic and lacks a clear hook or stakes.",
+      "chunk_ids": [
+        "P6",
+        "P14",
+        "P15"
+      ]
+    },
+    "clarity": {
+      "score": 6,
+      "reason": "The text is generally readable and precise, with clear group and outcome labels. However, some sentences are incomplete, and the thread could benefit from more detailed explanations of the statistical methods and results. The thread defers to manual review for factual verification, which is a workflow limitation, not a confirmed factual error.",
+      "chunk_ids": [
+        "P6",
+        "P14",
+        "P15"
+      ]
+    },
+    "engagement": {
+      "score": 6,
+      "reason": "The thread offers a clear summary of the study and its limitations, which could encourage further reading. However, it lacks a compelling hook or clear stakes, and the opening post is generic. The thread avoids clickbait and exaggerated effects, but it could benefit from more detailed discussion of the results and their implications. The thread defers to manual review for factual verification, which is a workflow limitation, not a confirmed factual error.",
+      "chunk_ids": [
+        "P6",
+        "P14",
+        "P15"
+      ]
+    },
+    "evidence_limitations": "The thread defers to manual review for factual verification, which is a workflow limitation, not a confirmed factual error. The actual primary findings and detailed results are not explicitly stated, and the thread lacks specific details on the randomization process, comparison groups, and the handling of missing data.",
+    "uncapped_scores": {
+      "results_relevance": {
+        "score": 5,
+        "reason": "The thread discusses the primary and secondary outcomes of the study, but the actual primary findings are not explicitly stated. The thread also mentions the methodology and limitations, but lacks detailed results and their relevance. The thread defers to manual review for factual verification, which is a workflow limitation, not a confirmed factual error.",
+        "chunk_ids": [
+          "P6",
+          "P14",
+          "P15"
+        ]
+      },
+      "paper_methodology": {
+        "score": 5,
+        "reason": "The thread provides a general description of the study design, randomization, and outcome measures, but lacks specific details on the randomization process, comparison groups, and the handling of missing data. The thread defers to manual review for factual verification, which is a workflow limitation, not a confirmed factual error.",
+        "chunk_ids": [
+          "P8",
+          "P10",
+          "P11"
+        ]
+      },
+      "thread_organization": {
+        "score": 7,
+        "reason": "The thread progresses coherently from the context and methods to the results and limitations, with a clear structure. However, it could benefit from a more detailed explanation of the results and their implications. The thread avoids repetition and abrupt sentence splits, but the opening post is generic and lacks a clear hook or stakes.",
+        "chunk_ids": [
+          "P6",
+          "P14",
+          "P15"
+        ]
+      },
+      "clarity": {
+        "score": 6,
+        "reason": "The text is generally readable and precise, with clear group and outcome labels. However, some sentences are incomplete, and the thread could benefit from more detailed explanations of the statistical methods and results. The thread defers to manual review for factual verification, which is a workflow limitation, not a confirmed factual error.",
+        "chunk_ids": [
+          "P6",
+          "P14",
+          "P15"
+        ]
+      },
+      "engagement": {
+        "score": 6,
+        "reason": "The thread offers a clear summary of the study and its limitations, which could encourage further reading. However, it lacks a compelling hook or clear stakes, and the opening post is generic. The thread avoids clickbait and exaggerated effects, but it could benefit from more detailed discussion of the results and their implications. The thread defers to manual review for factual verification, which is a workflow limitation, not a confirmed factual error.",
+        "chunk_ids": [
+          "P6",
+          "P14",
+          "P15"
+        ]
+      },
+      "evidence_limitations": "The thread defers to manual review for factual verification, which is a workflow limitation, not a confirmed factual error. The actual primary findings and detailed results are not explicitly stated, and the thread lacks specific details on the randomization process, comparison groups, and the handling of missing data."
+    },
+    "factuality_audit": {
+      "posts": [
+        {
+          "post_number": 1,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "The study aimed to reduce in-hospital mortality by 2.4% through a statistical power calculation, targeting a 15% baseline mortality rate. The analysis used generalized estimating equations with robust standard errors, adjusting for randomization batch and order effects.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            },
+            {
+              "claim": "The study aimed to reduce in-hospital mortality by 2.4% through a statistical power calculation, targeting a 15% baseline mortality rate. The analysis used generalized estimating equations with robust standard errors, adjusting for randomization batch and order effects.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "paper_methodology",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 2,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "The primary outcome was in-hospital all-cause mortality up to 90 days from ICU admission, replacing a composite measure in March 2017. Secondary outcomes included upper GI bleeding, C. difficile infection, ICU and hospital lengths of stay.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 3,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Statistical analysis was conducted using Stata version 15, with a 2-sided test at the 0.05 significance level. Secondary outcomes were considered exploratory due to multiple comparisons.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 4,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "The study had 80% power to detect a 2.4% reduction in in-hospital mortality, assuming a cluster period size of 310 patients with a coefficient of variation of 0.50.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 5,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Patient data were analyzed according to randomization group, with some opting out of data use. The analysis adjusted for randomization batch, order of administration, and batch × order interaction.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 6,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "The study faced limitations, including potential type I error from multiple comparisons and the use of existing adverse event reporting methods.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 7,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Further details on methods and outcomes are available in Supplement 1 and 2.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 8,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Complete: True",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        }
+      ],
+      "major_contradictions": 0,
+      "unsupported_claims": 9,
+      "verification_version": "manual-review-deferred-v1",
+      "verification_deferred": true
+    },
+    "score_caps": [],
+    "review_metadata": {
+      "status": "provisional",
+      "manual_review_required": true,
+      "verification_policy": "manual-review-one-pass-v1"
+    }
+  },
+  "average": 5.8,
+  "elapsed_seconds": 248.79589200008195
+}

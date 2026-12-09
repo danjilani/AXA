@@ -1,0 +1,33 @@
+{
+  "author": "Codex assistant in this conversation",
+  "model": null,
+  "mode": "fixed_authored",
+  "paper": "PREVENT",
+  "source": "documents\\PREVENT\\paper\\paper.txt",
+  "paper_hash": "4dc2d3d0ad2acb9d2f22c52593899ad75b52bfd0e53e8c32861122ba496ba70b",
+  "state_hash": "9ff56d255212570cf8676dfa4ddea786d3496f20f21d08f77f9c4e30133bf38a",
+  "prior_conversation_exposure": true,
+  "blind_independent_trial": false,
+  "reference_opened_during_authoring": false,
+  "main_paper_read_in_full": true,
+  "supplements_read": false,
+  "rag": false,
+  "automated_critic": false,
+  "human_review": false,
+  "authoring_started_at_utc": "2026-11-28T01:34:18.489412+00:00",
+  "authoring_completed_at_utc": "2026-11-28T01:36:02.367233+00:00",
+  "wall_clock_seconds": 103.877821,
+  "input_tokens": null,
+  "output_tokens": null,
+  "timing_scope": "Reading/drafting wall-clock including reasoning and tools; not inference-only",
+  "numbered_character_counts": [
+    242,
+    228,
+    243,
+    251,
+    252,
+    233,
+    247,
+    271
+  ]
+}

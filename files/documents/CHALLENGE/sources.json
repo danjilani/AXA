@@ -1,0 +1,198 @@
+{
+  "paper": "challenge",
+  "title": "Structured Exercise after Adjuvant Chemotherapy for Colon Cancer",
+  "paper_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2502760",
+  "version": "Published NEJM article (2025); public clinical-education mirror",
+  "selection_note": "Clinical replacement for Google Maps Geometry; oncology adds a different clinical setting. Complete thread discusses trial design, survival, harms and impact.",
+  "retrieved_at_utc": "2026-11-26T20:24:24.456289+00:00",
+  "paper_info": {
+    "pages": 13,
+    "text_characters": 55871,
+    "extraction_note": "Text extracted from paper.pdf."
+  },
+  "thread": {
+    "author": "Nick Mark",
+    "handle": "nickmmark",
+    "original_url": "https://x.com/nickmmark/status/1929273606472597610",
+    "archive_url": "https://threadreaderapp.com/thread/1929273606472597610.html",
+    "expected_posts": 16,
+    "posts_downloaded": 16,
+    "coverage_status": "complete_archived_thread"
+  },
+  "missing": [
+    {
+      "component": "landing page",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2502760",
+      "reason": "403 Client Error: Forbidden for url: https://www.nejm.org/doi/full/10.1056/NEJMoa2502760"
+    },
+    {
+      "component": "supplement",
+      "url": "https://www.nejm.org/doi/suppl/10.1056/NEJMoa2502760/suppl_file/nejmoa2502760_appendix.pdf",
+      "reason": "403 Client Error: Forbidden for url: https://www.nejm.org/doi/suppl/10.1056/NEJMoa2502760/suppl_file/nejmoa2502760_appendix.pdf"
+    }
+  ],
+  "files": [
+    {
+      "file": "CHALLENGE/paper/paper.pdf",
+      "source_url": "https://ccevent.site/wp-content/uploads/2026/02/36-1-Exercise-after-colon-cancer-NEJM-2025.pdf",
+      "bytes": 633595,
+      "sha256": "639ecc900a982cd5bb985701dc701ea9a1a76454e33f45cda89589965b58935a"
+    },
+    {
+      "file": "CHALLENGE/paper/paper.txt",
+      "source_url": "https://ccevent.site/wp-content/uploads/2026/02/36-1-Exercise-after-colon-cancer-NEJM-2025.pdf",
+      "bytes": 57526,
+      "sha256": "86677844b1d1ba76467348785518272b21df70548241cbda2d158f41c7caf83c"
+    },
+    {
+      "file": "CHALLENGE/tweets/thread.html",
+      "source_url": "https://threadreaderapp.com/thread/1929273606472597610.html",
+      "bytes": 63660,
+      "sha256": "28e5c5ef127543720e98b8bcfbbd1c164d6f85b2afb61c983fd419af485f1a99"
+    },
+    {
+      "file": "CHALLENGE/tweets/media/01.jpg",
+      "source_url": "https://pbs.twimg.com/media/GsYoHqdaAAAvSYd.jpg",
+      "bytes": 113583,
+      "sha256": "cea03a9578e167736b1f9806d157af93c0e2925159f80a899b86b0401bc5faa6"
+    },
+    {
+      "file": "CHALLENGE/tweets/media/02.jpg",
+      "source_url": "https://pbs.twimg.com/media/GshggiBakAAo_Yv.jpg",
+      "bytes": 200708,
+      "sha256": "81d416bb4595d39afd02cbcdaa067fc4b6ca1b8e18f308658558d7b753e3b6bb"
+    },
+    {
+      "file": "CHALLENGE/tweets/media/03.jpg",
+      "source_url": "https://pbs.twimg.com/media/Gshggh6asAEQMHR.jpg",
+      "bytes": 233583,
+      "sha256": "bc39d7f12a85595d101bc4b025a808ad1a733573a7e848e517b6a36e6097aba1"
+    },
+    {
+      "file": "CHALLENGE/tweets/media/04.jpg",
+      "source_url": "https://pbs.twimg.com/media/GshggiHasAAwucJ.jpg",
+      "bytes": 146847,
+      "sha256": "4f616f45f6d0d267cb088ec945754c15deeeac867176528e5faf00ca3a533975"
+    },
+    {
+      "file": "CHALLENGE/tweets/media/05.jpg",
+      "source_url": "https://pbs.twimg.com/media/Gshggh8asAU7Wl2.jpg",
+      "bytes": 147040,
+      "sha256": "2c563a495f07d00f4466477c8692ba00317232aa7771a01385447672ea86229c"
+    },
+    {
+      "file": "CHALLENGE/tweets/media/06.jpg",
+      "source_url": "https://pbs.twimg.com/media/Gshkgh8asAIXWHS.jpg",
+      "bytes": 102068,
+      "sha256": "866bf3b12b62fbd6fb0ef33c44f635564ffd175c86037db9810e4bda08a8ee85"
+    },
+    {
+      "file": "CHALLENGE/tweets/media/07.jpg",
+      "source_url": "https://pbs.twimg.com/media/GshkgiHasAMYQAW.jpg",
+      "bytes": 39786,
+      "sha256": "899a65e82a4057eef56657c46cf19c573cedb253f286fdbff5aa87382c5a7782"
+    },
+    {
+      "file": "CHALLENGE/tweets/media/08.jpg",
+      "source_url": "https://pbs.twimg.com/media/GshmAFrasAIw7Nd.jpg",
+      "bytes": 33785,
+      "sha256": "b2e6403e0d7f16025b2689f57d8d36f2b55580f713b5353681dcf680773debd2"
+    },
+    {
+      "file": "CHALLENGE/tweets/media/09.jpg",
+      "source_url": "https://pbs.twimg.com/media/GshmAFuasAQZfLG.jpg",
+      "bytes": 136363,
+      "sha256": "f06d5f0f8d4ebee8ab95f8e7b9ff412e469229dc7d1b0e07d1f5bb1c1878f75f"
+    },
+    {
+      "file": "CHALLENGE/tweets/media/10.jpg",
+      "source_url": "https://pbs.twimg.com/media/GshqhIsasAQLP_y.jpg",
+      "bytes": 148952,
+      "sha256": "949570647f0b1b5834fd49b3bd880bb023ec49e3f78ce439481406650cbbdd08"
+    },
+    {
+      "file": "CHALLENGE/tweets/media/11.jpg",
+      "source_url": "https://pbs.twimg.com/media/GshqhIxasAIFhfA.jpg",
+      "bytes": 36837,
+      "sha256": "6b562c6b91b512ef9280225f2e4b95f8bd9403f9cb14be11c2da0b0a47274d4f"
+    },
+    {
+      "file": "CHALLENGE/tweets/media/12.jpg",
+      "source_url": "https://pbs.twimg.com/media/Gsht2p9asAAcgIe.jpg",
+      "bytes": 39116,
+      "sha256": "0affe9e8d65c2ef25a039934988b17da09b08b5482de38930fe450510ebbe853"
+    },
+    {
+      "file": "CHALLENGE/tweets/media/13.jpg",
+      "source_url": "https://pbs.twimg.com/media/Gsht2qAasAAKZrw.jpg",
+      "bytes": 197639,
+      "sha256": "02833a9226c6e01ab31d0f4661c01b0ec6754c5f4a3b7037fca685bd2af67ada"
+    },
+    {
+      "file": "CHALLENGE/tweets/media/14.jpg",
+      "source_url": "https://pbs.twimg.com/media/Gsh0edtasAIaA9k.jpg",
+      "bytes": 49025,
+      "sha256": "8631057527eed6cc9aa29c3006c5e85361594ded34375bb40f52b67dc5305403"
+    },
+    {
+      "file": "CHALLENGE/tweets/media/15.jpg",
+      "source_url": "https://pbs.twimg.com/media/Gsh7NOTasAIvBC2.jpg",
+      "bytes": 48453,
+      "sha256": "8eb94fceea0fc9773939e8d9eeeddd932d934b8ff43a8dc949847a8b023187d4"
+    },
+    {
+      "file": "CHALLENGE/tweets/media/16.jpg",
+      "source_url": "https://pbs.twimg.com/media/Gsh7NObasAA7dQZ.jpg",
+      "bytes": 64543,
+      "sha256": "f67a658f735690b1facbbfe8104c1d21656a6d0b855475dba743286c7f7386eb"
+    },
+    {
+      "file": "CHALLENGE/tweets/media/17.jpg",
+      "source_url": "https://pbs.twimg.com/media/Gsh8L4hbQAAHq88.jpg",
+      "bytes": 109010,
+      "sha256": "4f52653c971e95f97fdc6ebecf46d6dae87e5785ee467dfa447e27d01e823778"
+    },
+    {
+      "file": "CHALLENGE/tweets/media/18.jpg",
+      "source_url": "https://pbs.twimg.com/media/Gsh-HauasAYKm6w.jpg",
+      "bytes": 64113,
+      "sha256": "0dc4a7b6cd9678ee4cf328e828369d003321a01e529d80015207bd2d4286aa32"
+    },
+    {
+      "file": "CHALLENGE/tweets/media/19.jpg",
+      "source_url": "https://pbs.twimg.com/media/GsiCNnAasAIUYpA.jpg",
+      "bytes": 153661,
+      "sha256": "b82580638fab75b77628a83e354f8aca3dbdc8825ec03390063a524f38419219"
+    },
+    {
+      "file": "CHALLENGE/tweets/media/20.jpg",
+      "source_url": "https://pbs.twimg.com/media/GsiEnmlasAEsyMP.jpg",
+      "bytes": 187427,
+      "sha256": "3358801a89d7676862c38792839e2c6f57c4d149e2e084ebf8391df17672b667"
+    },
+    {
+      "file": "CHALLENGE/README.md",
+      "source_url": null,
+      "bytes": 1162,
+      "sha256": "2c4b4bfcfcbac7f3f20b329da580702630510ee0dc301f3a54b4a4ab615742c0"
+    },
+    {
+      "file": "CHALLENGE/supplementary/README.md",
+      "source_url": null,
+      "bytes": 137,
+      "sha256": "361cbbdad74b7cbb47ca4ded3cb6e7095dc1e08ced95fa3909985fa054141656"
+    },
+    {
+      "file": "CHALLENGE/tweets/thread.md",
+      "source_url": null,
+      "bytes": 6443,
+      "sha256": "1b1bf01ebc8e8b521f64d3f0df8c8756a4288f5f7429dc90768fd240a0c97e48"
+    },
+    {
+      "file": "CHALLENGE/tweets/tweets.json",
+      "source_url": null,
+      "bytes": 11368,
+      "sha256": "f79b8bd6a047658dad0aa01ce95ca2be20b3dd7d35342c1b6b526591431b394c"
+    }
+  ]
+}

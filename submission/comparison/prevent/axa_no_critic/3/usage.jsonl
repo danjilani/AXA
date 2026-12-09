@@ -1,0 +1,2 @@
+{"usage": [{"input_tokens": 474, "output_tokens": 55, "total_tokens": 529, "input_token_details": {"cache_read": 473}, "output_token_details": {}}]}
+{"usage": [{"input_tokens": 4037, "output_tokens": 472, "total_tokens": 4509, "input_token_details": {"cache_read": 4036}, "output_token_details": {}}]}

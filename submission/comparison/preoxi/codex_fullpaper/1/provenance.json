@@ -1,0 +1,33 @@
+{
+  "author": "Codex assistant in this conversation",
+  "model": null,
+  "mode": "fixed_authored",
+  "paper": "PREOXI",
+  "source": "documents\\PREOXI\\paper\\paper.txt",
+  "paper_hash": "ca81a28c58183973f32ede983f663ae6d9c177ad4b927459393b2624ce921d99",
+  "state_hash": "a890a3ea71a1dc42a5936cc71738f537165abca87dec6c3aaf13c793acba387b",
+  "prior_conversation_exposure": true,
+  "blind_independent_trial": false,
+  "reference_opened_during_authoring": false,
+  "main_paper_read_in_full": true,
+  "supplements_read": false,
+  "rag": false,
+  "automated_critic": false,
+  "human_review": false,
+  "authoring_started_at_utc": "2026-11-28T01:33:46.625511+00:00",
+  "authoring_completed_at_utc": "2026-11-28T01:34:18.488978+00:00",
+  "wall_clock_seconds": 31.863467,
+  "input_tokens": null,
+  "output_tokens": null,
+  "timing_scope": "Reading/drafting wall-clock including reasoning and tools; not inference-only",
+  "numbered_character_counts": [
+    218,
+    250,
+    251,
+    219,
+    225,
+    247,
+    250,
+    253
+  ]
+}

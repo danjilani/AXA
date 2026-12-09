@@ -1,0 +1,246 @@
+{
+  "key": "fd63393ce80f23f1ce369fb5dc27e39789b6ecaa63ba467c6e49c3a71f70e9c1",
+  "status": "scored",
+  "score": {
+    "results_relevance": {
+      "score": 5,
+      "reason": "The thread discusses the primary and secondary outcomes of the study, but the actual primary findings are not fully verified against the source. The thread does not explicitly state the non-significant increase in mortality risk with PPIs for patients who had cardiac surgery, which is a critical finding. The thread also does not mention the lack of significant heterogeneity in subgroups, which is an important secondary result. The thread organization is coherent, but the clarity and engagement are hindered by the lack of explicit verification of key results.",
+      "chunk_ids": [
+        "P6",
+        "P12",
+        "P14"
+      ]
+    },
+    "paper_methodology": {
+      "score": 5,
+      "reason": "The thread provides a basic description of the study design, randomization, and outcome measures, but it does not delve into the complexities of the statistical methods used. The thread does not mention the cluster crossover design, which is a key aspect of the study methodology. The organization is clear, but the clarity and engagement are somewhat lacking due to the absence of detailed methodological information.",
+      "chunk_ids": [
+        "P6",
+        "P8",
+        "P10"
+      ]
+    },
+    "thread_organization": {
+      "score": 7,
+      "reason": "The thread progresses coherently from the introduction to the results and conclusions, but it lacks a clear conclusion. The organization is generally good, and the thread avoids repetition and abrupt sentence splits. However, the lack of a conclusion prevents an excellent score.",
+      "chunk_ids": [
+        "P1",
+        "P6",
+        "P14"
+      ]
+    },
+    "clarity": {
+      "score": 6,
+      "reason": "The text is generally readable and precise, but it could benefit from more detailed explanations of the statistical methods and outcomes. The thread uses clear group and outcome labels, but it could improve by providing more context and background information. The thread avoids clickbait and unsupported clinical advice, but it could offer more engaging and specific takeaways.",
+      "chunk_ids": [
+        "P1",
+        "P6",
+        "P14"
+      ]
+    },
+    "engagement": {
+      "score": 6,
+      "reason": "The thread offers a clear hook and stakes, but it could provide more specific and actionable takeaways to encourage further reading. The thread avoids exaggerated effects and unwarranted certainty, but it could benefit from more detailed explanations of the study's implications. The thread avoids unnecessary hashtags and unsupported clinical advice, but it could offer more concrete and relevant information to engage readers.",
+      "chunk_ids": [
+        "P1",
+        "P6",
+        "P14"
+      ]
+    },
+    "evidence_limitations": "The thread explicitly defers to manual review for key factual verifications, which is a workflow limitation rather than a confirmed factual error. The thread does not provide explicit verification of the primary results, which are critical for the thread's relevance. The thread also does not mention the lack of significant heterogeneity in subgroups, which is an important secondary result. The thread organization and clarity are hindered by the lack of detailed methodological information.",
+    "uncapped_scores": {
+      "results_relevance": {
+        "score": 5,
+        "reason": "The thread discusses the primary and secondary outcomes of the study, but the actual primary findings are not fully verified against the source. The thread does not explicitly state the non-significant increase in mortality risk with PPIs for patients who had cardiac surgery, which is a critical finding. The thread also does not mention the lack of significant heterogeneity in subgroups, which is an important secondary result. The thread organization is coherent, but the clarity and engagement are hindered by the lack of explicit verification of key results.",
+        "chunk_ids": [
+          "P6",
+          "P12",
+          "P14"
+        ]
+      },
+      "paper_methodology": {
+        "score": 5,
+        "reason": "The thread provides a basic description of the study design, randomization, and outcome measures, but it does not delve into the complexities of the statistical methods used. The thread does not mention the cluster crossover design, which is a key aspect of the study methodology. The organization is clear, but the clarity and engagement are somewhat lacking due to the absence of detailed methodological information.",
+        "chunk_ids": [
+          "P6",
+          "P8",
+          "P10"
+        ]
+      },
+      "thread_organization": {
+        "score": 7,
+        "reason": "The thread progresses coherently from the introduction to the results and conclusions, but it lacks a clear conclusion. The organization is generally good, and the thread avoids repetition and abrupt sentence splits. However, the lack of a conclusion prevents an excellent score.",
+        "chunk_ids": [
+          "P1",
+          "P6",
+          "P14"
+        ]
+      },
+      "clarity": {
+        "score": 6,
+        "reason": "The text is generally readable and precise, but it could benefit from more detailed explanations of the statistical methods and outcomes. The thread uses clear group and outcome labels, but it could improve by providing more context and background information. The thread avoids clickbait and unsupported clinical advice, but it could offer more engaging and specific takeaways.",
+        "chunk_ids": [
+          "P1",
+          "P6",
+          "P14"
+        ]
+      },
+      "engagement": {
+        "score": 6,
+        "reason": "The thread offers a clear hook and stakes, but it could provide more specific and actionable takeaways to encourage further reading. The thread avoids exaggerated effects and unwarranted certainty, but it could benefit from more detailed explanations of the study's implications. The thread avoids unnecessary hashtags and unsupported clinical advice, but it could offer more concrete and relevant information to engage readers.",
+        "chunk_ids": [
+          "P1",
+          "P6",
+          "P14"
+        ]
+      },
+      "evidence_limitations": "The thread explicitly defers to manual review for key factual verifications, which is a workflow limitation rather than a confirmed factual error. The thread does not provide explicit verification of the primary results, which are critical for the thread's relevance. The thread also does not mention the lack of significant heterogeneity in subgroups, which is an important secondary result. The thread organization and clarity are hindered by the lack of detailed methodological information."
+    },
+    "factuality_audit": {
+      "posts": [
+        {
+          "post_number": 1,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "This study aimed to compare proton pump inhibitors (PPIs) vs histamine-2 receptor blockers (H2RBs) for in-hospital mortality in ICU patients. Why does this matter? Let's dive in.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            },
+            {
+              "claim": "This study aimed to compare proton pump inhibitors (PPIs) vs histamine-2 receptor blockers (H2RBs) for in-hospital mortality in ICU patients. Why does this matter? Let's dive in.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "paper_methodology",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 2,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "The primary outcome was in-hospital all-cause mortality within 90 days of ICU admission. Secondary outcomes included upper GI bleeding, C. difficile infection, and mechanical ventilation duration. These were chosen because they are clinically important for ICU patients.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 3,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "The study used a randomized controlled trial design, with data from registries and trial-specific sources. Primary analysis used generalized estimating equations, adjusting for randomization batch and order of treatment.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 4,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Key results: The primary outcome showed a non-significant increase in mortality risk with PPIs (RR 1.27, 95% CI 1.04-1.57) for patients who had cardiac surgery. For other patients, the risk was slightly lower (RR 1.05, 95% CI 1.00-1.10).",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 5,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Secondary outcomes like upper GI bleeding and mechanical ventilation duration showed no significant differences between groups. However, the study had some limitations, like missing data handling and potential confounding factors.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 6,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Despite the non-significant results, the study provides valuable insights into the use of PPIs vs H2RBs in ICUs. The lack of significant heterogeneity in subgroups suggests these findings may be broadly applicable.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 7,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "In conclusion, while this study did not find a clear benefit of PPIs over H2RBs for in-hospital mortality, it highlights the need for further research to confirm these findings and explore other potential outcomes.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        }
+      ],
+      "major_contradictions": 0,
+      "unsupported_claims": 8,
+      "verification_version": "manual-review-deferred-v1",
+      "verification_deferred": true
+    },
+    "score_caps": [],
+    "review_metadata": {
+      "status": "provisional",
+      "manual_review_required": true,
+      "verification_policy": "manual-review-one-pass-v1"
+    }
+  },
+  "average": 5.8,
+  "elapsed_seconds": 260.3605945999734
+}

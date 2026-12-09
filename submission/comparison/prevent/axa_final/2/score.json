@@ -1,0 +1,324 @@
+{
+  "key": "bce2c3132f7d24247ab3bd361d7f16196a67fe343c4e7264b6a65e61c489d624",
+  "status": "scored",
+  "score": {
+    "results_relevance": {
+      "score": 5,
+      "reason": "Post 1 factuality cap 5: Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error. The thread covers the primary and secondary outcomes, but it does not explicitly state the primary result or the effect size. The thread also lacks a clear conclusion about the significance of the findings, which is a critical part of results relevance. The thread organization is coherent, but it could benefit from a more explicit discussion of the primary outcome and its implications.",
+      "chunk_ids": [
+        "P10",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16"
+      ]
+    },
+    "paper_methodology": {
+      "score": 5,
+      "reason": "Post 1 factuality cap 5: Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error. The thread accurately describes the study design, randomization, and outcomes, but it does not provide enough detail about the randomization process or the limitations of the study. The thread also does not mention the statistical analysis plan, which is a key component of the methodology.",
+      "chunk_ids": [
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8",
+        "P9"
+      ]
+    },
+    "thread_organization": {
+      "score": 7,
+      "reason": "The thread progresses coherently from the context and methods to the results and limitations. However, it could benefit from a more explicit introduction and a clearer conclusion. The thread avoids repetition and abrupt sentence splits, but it could be more structured.",
+      "chunk_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8",
+        "P9"
+      ]
+    },
+    "clarity": {
+      "score": 8,
+      "reason": "The text is generally readable and precise, with clear group and outcome labels. However, some sentences are somewhat fragmented, and the thread could benefit from more complete sentences and better sentence structure.",
+      "chunk_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8",
+        "P9"
+      ]
+    },
+    "engagement": {
+      "score": 6,
+      "reason": "The thread offers an accurate hook and clear stakes, but it lacks specific takeaways that would encourage further reading. The thread avoids clickbait and exaggerated effects, but it could benefit from more concrete conclusions and implications of the findings.",
+      "chunk_ids": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8",
+        "P9"
+      ]
+    },
+    "evidence_limitations": "The thread defers independent factual verification to manual review, which is a workflow limitation, not a confirmed factual error. The thread explicitly states that the scientific criteria will be capped at 5 pending manual verification.",
+    "uncapped_scores": {
+      "results_relevance": {
+        "score": 6,
+        "reason": "The thread covers the primary and secondary outcomes, but it does not explicitly state the primary result or the effect size. The thread also lacks a clear conclusion about the significance of the findings, which is a critical part of results relevance. The thread organization is coherent, but it could benefit from a more explicit discussion of the primary outcome and its implications.",
+        "chunk_ids": [
+          "P10",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16"
+        ]
+      },
+      "paper_methodology": {
+        "score": 6,
+        "reason": "The thread accurately describes the study design, randomization, and outcomes, but it does not provide enough detail about the randomization process or the limitations of the study. The thread also does not mention the statistical analysis plan, which is a key component of the methodology.",
+        "chunk_ids": [
+          "P3",
+          "P4",
+          "P5",
+          "P6",
+          "P7",
+          "P8",
+          "P9"
+        ]
+      },
+      "thread_organization": {
+        "score": 7,
+        "reason": "The thread progresses coherently from the context and methods to the results and limitations. However, it could benefit from a more explicit introduction and a clearer conclusion. The thread avoids repetition and abrupt sentence splits, but it could be more structured.",
+        "chunk_ids": [
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6",
+          "P7",
+          "P8",
+          "P9"
+        ]
+      },
+      "clarity": {
+        "score": 8,
+        "reason": "The text is generally readable and precise, with clear group and outcome labels. However, some sentences are somewhat fragmented, and the thread could benefit from more complete sentences and better sentence structure.",
+        "chunk_ids": [
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6",
+          "P7",
+          "P8",
+          "P9"
+        ]
+      },
+      "engagement": {
+        "score": 6,
+        "reason": "The thread offers an accurate hook and clear stakes, but it lacks specific takeaways that would encourage further reading. The thread avoids clickbait and exaggerated effects, but it could benefit from more concrete conclusions and implications of the findings.",
+        "chunk_ids": [
+          "P1",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6",
+          "P7",
+          "P8",
+          "P9"
+        ]
+      },
+      "evidence_limitations": "The thread defers independent factual verification to manual review, which is a workflow limitation, not a confirmed factual error. The thread explicitly states that the scientific criteria will be capped at 5 pending manual verification."
+    },
+    "factuality_audit": {
+      "posts": [
+        {
+          "post_number": 1,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "A new study in The New England Journal of Medicine aimed to prevent severe hypoxemia during tracheal intubation. What's the key intervention, and how many patients were involved?",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            },
+            {
+              "claim": "A new study in The New England Journal of Medicine aimed to prevent severe hypoxemia during tracheal intubation. What's the key intervention, and how many patients were involved?",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "paper_methodology",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 2,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "The trial compared two groups: one receiving bag-mask ventilation (BMV) before intubation, and the other not. 667 patients were screened, with 175 enrolled before an interim analysis.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 3,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "The primary outcome was the lowest oxygen saturation during the interval between induction and 2 minutes after intubation. The secondary outcome was the incidence of severe hypoxemia (oxygen saturation <80%).",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 4,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "The study found a significant difference in the lowest oxygen saturation between groups, but the confidence intervals for the secondary outcome were wide, indicating uncertainty.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 5,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Limitations include the interim analysis and the lack of adjustment for multiplicity in the confidence intervals. The sample size was increased to 400 based on the initial analysis.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 6,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Despite the primary outcome showing a significant difference, the wide confidence intervals for the secondary outcome suggest more research is needed to confirm the benefit of BMV.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 7,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "The study used Stata and R for data analysis, but the wide confidence intervals for the secondary outcome indicate caution is needed in interpreting the results.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 8,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "In summary, while the primary outcome showed a significant difference, the wide confidence intervals for the secondary outcome suggest more research is needed to confirm the benefit of BMV in preventing severe hypoxemia.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        }
+      ],
+      "major_contradictions": 0,
+      "unsupported_claims": 9,
+      "verification_version": "manual-review-deferred-v1",
+      "verification_deferred": true
+    },
+    "score_caps": [
+      {
+        "criterion": "results_relevance",
+        "cap": 5,
+        "post_number": 1
+      },
+      {
+        "criterion": "paper_methodology",
+        "cap": 5,
+        "post_number": 1
+      }
+    ],
+    "review_metadata": {
+      "status": "provisional",
+      "manual_review_required": true,
+      "verification_policy": "manual-review-one-pass-v1"
+    }
+  },
+  "average": 6.2,
+  "elapsed_seconds": 295.9042872999562
+}

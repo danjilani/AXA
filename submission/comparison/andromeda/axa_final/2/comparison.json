@@ -1,0 +1,13 @@
+{
+  "case": "andromeda",
+  "system": "axa_final",
+  "attempt": 2,
+  "generation_status": "finished",
+  "candidate_average": 5.8,
+  "available_draft_average": 5.8,
+  "artifact_status": "valid_final",
+  "reference_average": 6.2,
+  "status": "scored",
+  "win": false,
+  "delta": -0.4
+}

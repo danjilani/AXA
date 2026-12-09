@@ -131,6 +131,9 @@ class AXAContext:
     critic_enabled: bool = True
     memory_enabled: bool = True
     memory_path: Path | None = None
+    review_handler: Any = None
+    preference_handler: Any = None
+    mcp_environment: dict | None = None
 
 
 class ThreadPost(BaseModel):
@@ -357,7 +360,7 @@ async def retrieve_chunks(state: retrieval, runtime: Runtime[AXAContext]):
             args.append('--keyword-only')
         client = MultiServerMCPClient({'papers': {
             'command': sys.executable, 'args': args, 'transport': 'stdio',
-            'env': model_server_environment(),
+            'env': context.mcp_environment if context.mcp_environment is not None else model_server_environment(),
         }})
         ready = asyncio.get_running_loop().create_future()
         context.session_stop = asyncio.Event()
@@ -681,7 +684,7 @@ async def run_axa(initial_state, *, llm=None, model_name=None, keyword_only=Fals
                   mode=None, k=5, search_tool=None, review=False, callbacks=None,
                   thread_id=None, checkpoint_path=None, critic_llm=None,
                   critic_model_name=None, critic_enabled=True, memory_enabled=True, memory_path=None,
-                  critic_timeout=1200):
+                  critic_timeout=1200, review_handler=None, mcp_environment=None, preference_handler=None):
     """Start or resume a SQLite-backed thread with fresh live dependencies.
 
     Pass None and an existing thread_id to resume without reapplying input state.
@@ -730,7 +733,9 @@ async def run_axa(initial_state, *, llm=None, model_name=None, keyword_only=Fals
                              search_mode=mode, k=k, search_tool=search_tool, stack=stack,
                              review_enabled=review, critic_llm=critic_llm,
                              critic_model_name=critic_model_name, critic_enabled=critic_enabled,
-                             memory_enabled=memory_enabled, memory_path=Path(memory_path) if memory_path else None)
+                             memory_enabled=memory_enabled, memory_path=Path(memory_path) if memory_path else None,
+                             review_handler=review_handler, mcp_environment=mcp_environment,
+                             preference_handler=preference_handler)
         try:
             print(f'{"Resuming" if checkpoint is not None else "Starting new"} thread: {thread_id}')
             return await graph.ainvoke(None if checkpoint is not None else initial_state,
@@ -796,6 +801,22 @@ def human_revision(state: retrieval):
         if feedback:
             return {'human_feedback': feedback}
         print('Please enter feedback, or C to cancel.')
+
+
+async def dispatch_human_review(state: retrieval, runtime: Runtime[AXAContext]):
+    """Allow an asynchronous UI to review the same checkpointed graph."""
+    if runtime.context.review_enabled and runtime.context.review_handler is not None:
+        return await runtime.context.review_handler(state)
+    return human_review(state, runtime)
+
+
+def dispatch_human_revision(state: retrieval, runtime: Runtime[AXAContext]):
+    if runtime.context.review_handler is not None:
+        feedback = state.get('human_feedback', '')
+        if not isinstance(feedback, str) or not feedback.strip():
+            raise ValueError('The review interface must supply revision feedback.')
+        return {'human_feedback': feedback.strip()}
+    return human_revision(state)
 
 
 def make_revision_tool(state: retrieval, llm, *, automatic=False):
@@ -864,6 +885,17 @@ def approve_preference_memory(state: retrieval, runtime: Runtime[AXAContext]):
     except Exception as error:
         print(f'Could not save preference memory: {error}. Your thread is preserved.', file=sys.stderr)
         return {'preference_memory_status': 'error', 'preference_memory_error': str(error)}
+
+
+async def dispatch_preference_memory(state: retrieval, runtime: Runtime[AXAContext]):
+    """Use explicit async UI consent when supplied; retain terminal consent for CLI."""
+    if (runtime.context.memory_enabled and state.get('preference_proposals')
+            and runtime.context.preference_handler is not None):
+        try:
+            return await runtime.context.preference_handler(state)
+        except Exception as error:
+            return {'preference_memory_status': 'error', 'preference_memory_error': str(error)}
+    return approve_preference_memory(state, runtime)
 
 
 async def invoke_revision_tool(state, runtime, config, feedback, *, automatic=False, regenerate=False):
@@ -958,7 +990,7 @@ axa_graph.add_node("gen_thread", gen_thread)
 axa_graph.add_conditional_edges("retrieve_chunks", route_after_retrieval,
                                 {'generate': 'gen_thread', 'revise': 'auto_revise_thread',
                                  'regenerate': 'plan_regeneration'})
-axa_graph.add_node("human_review", human_review)
+axa_graph.add_node("human_review", dispatch_human_review)
 axa_graph.add_node("critique_thread", critique_thread)
 axa_graph.add_conditional_edges("gen_thread", route_after_thread,
                                 {"complete": "critique_thread", "incomplete": "gen_query"})
@@ -977,11 +1009,11 @@ axa_graph.add_conditional_edges('auto_regenerate_thread', route_after_auto_revis
 axa_graph.add_node('auto_revise_thread', auto_revise_thread)
 axa_graph.add_conditional_edges('auto_revise_thread', route_after_auto_revision,
                                 {'critic': 'critique_thread', 'review': 'human_review'})
-axa_graph.add_node("human_revision", human_revision)
+axa_graph.add_node("human_revision", dispatch_human_revision)
 axa_graph.add_conditional_edges("human_review", route_after_review,
                                 {"end": END, "revise": "human_revision", 'remember': 'propose_preference_memory'})
 axa_graph.add_node('propose_preference_memory', propose_preference_memory)
-axa_graph.add_node('approve_preference_memory', approve_preference_memory)
+axa_graph.add_node('approve_preference_memory', dispatch_preference_memory)
 axa_graph.add_edge('propose_preference_memory', 'approve_preference_memory')
 axa_graph.add_edge('approve_preference_memory', END)
 axa_graph.add_node("revise_thread", revise_thread_node)

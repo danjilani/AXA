@@ -1,0 +1,4 @@
+{"usage": [{"input_tokens": 474, "output_tokens": 55, "total_tokens": 529, "input_token_details": {"cache_read": 473}, "output_token_details": {}}]}
+{"usage": [{"input_tokens": 3791, "output_tokens": 481, "total_tokens": 4272, "input_token_details": {"cache_read": 3790}, "output_token_details": {}}]}
+{"usage": [{"input_tokens": 217, "output_tokens": 28, "total_tokens": 245, "input_token_details": {"cache_read": 148}, "output_token_details": {}}]}
+{"usage": [{"input_tokens": 8013, "output_tokens": 779, "total_tokens": 8792, "input_token_details": {"cache_read": 2504}, "output_token_details": {}}]}

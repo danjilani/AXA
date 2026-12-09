@@ -1,0 +1,682 @@
+{
+  "key": "73b8cd8cc2e5fec0a9f2ff83fb1120b090c4783b623368df5198eb4685977b50",
+  "status": "scored",
+  "score": {
+    "results_relevance": {
+      "score": 5,
+      "reason": "The thread discusses the VITAMINS trial results, which are relevant to the paper. However, it lacks detailed analysis of the primary findings and secondary results, and the discussion is somewhat superficial. The thread does not provide a comprehensive overview of the trial's outcomes and their implications, which are critical for understanding the paper's relevance.",
+      "chunk_ids": [
+        "P1",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8",
+        "P9"
+      ]
+    },
+    "paper_methodology": {
+      "score": 5,
+      "reason": "The thread mentions the trial's design, randomization, and outcomes, but it does not provide a detailed explanation of the methodology. The discussion is somewhat superficial and lacks the depth needed to fully communicate the trial's design and limitations.",
+      "chunk_ids": [
+        "P1",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8",
+        "P9"
+      ]
+    },
+    "thread_organization": {
+      "score": 6,
+      "reason": "The thread progresses coherently from the context of the trial to the results and limitations. However, it could benefit from a more structured format, such as clear headings or subheadings, to enhance readability and organization.",
+      "chunk_ids": [
+        "P1",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8",
+        "P9"
+      ]
+    },
+    "clarity": {
+      "score": 7,
+      "reason": "The text is generally clear and precise, with some technical terms explained. However, there are occasional abrupt sentence splits and some repetition, which could be improved for better readability.",
+      "chunk_ids": [
+        "P1",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8",
+        "P9"
+      ]
+    },
+    "engagement": {
+      "score": 6,
+      "reason": "The thread offers a clear hook and stakes, and it provides useful takeaways. However, it could benefit from more engaging language and a stronger conclusion to encourage further reading. The thread avoids clickbait and unsupported clinical advice, which is a positive aspect.",
+      "chunk_ids": [
+        "P1",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6",
+        "P7",
+        "P8",
+        "P9"
+      ]
+    },
+    "evidence_limitations": "The thread defers to manual review for independent factual verification, which is a workflow limitation. This does not indicate a confirmed factual error but rather a limitation in the current review process.",
+    "uncapped_scores": {
+      "results_relevance": {
+        "score": 5,
+        "reason": "The thread discusses the VITAMINS trial results, which are relevant to the paper. However, it lacks detailed analysis of the primary findings and secondary results, and the discussion is somewhat superficial. The thread does not provide a comprehensive overview of the trial's outcomes and their implications, which are critical for understanding the paper's relevance.",
+        "chunk_ids": [
+          "P1",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6",
+          "P7",
+          "P8",
+          "P9"
+        ]
+      },
+      "paper_methodology": {
+        "score": 5,
+        "reason": "The thread mentions the trial's design, randomization, and outcomes, but it does not provide a detailed explanation of the methodology. The discussion is somewhat superficial and lacks the depth needed to fully communicate the trial's design and limitations.",
+        "chunk_ids": [
+          "P1",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6",
+          "P7",
+          "P8",
+          "P9"
+        ]
+      },
+      "thread_organization": {
+        "score": 6,
+        "reason": "The thread progresses coherently from the context of the trial to the results and limitations. However, it could benefit from a more structured format, such as clear headings or subheadings, to enhance readability and organization.",
+        "chunk_ids": [
+          "P1",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6",
+          "P7",
+          "P8",
+          "P9"
+        ]
+      },
+      "clarity": {
+        "score": 7,
+        "reason": "The text is generally clear and precise, with some technical terms explained. However, there are occasional abrupt sentence splits and some repetition, which could be improved for better readability.",
+        "chunk_ids": [
+          "P1",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6",
+          "P7",
+          "P8",
+          "P9"
+        ]
+      },
+      "engagement": {
+        "score": 6,
+        "reason": "The thread offers a clear hook and stakes, and it provides useful takeaways. However, it could benefit from more engaging language and a stronger conclusion to encourage further reading. The thread avoids clickbait and unsupported clinical advice, which is a positive aspect.",
+        "chunk_ids": [
+          "P1",
+          "P10",
+          "P11",
+          "P12",
+          "P13",
+          "P14",
+          "P15",
+          "P16",
+          "P2",
+          "P3",
+          "P4",
+          "P5",
+          "P6",
+          "P7",
+          "P8",
+          "P9"
+        ]
+      },
+      "evidence_limitations": "The thread defers to manual review for independent factual verification, which is a workflow limitation. This does not indicate a confirmed factual error but rather a limitation in the current review process."
+    },
+    "factuality_audit": {
+      "posts": [
+        {
+          "post_number": 1,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Does Vitamin C, Thiamine, and Hydrocortisone cure sepsis?\nIs this \"cocktail\" the wonder drug that the media hype implied in 2017 based on ONE before-after retrospective study?\nAnswers from the 1st major international randomized control trial ARE HERE! @JAMA_current.\nTHREAD!",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            },
+            {
+              "claim": "Does Vitamin C, Thiamine, and Hydrocortisone cure sepsis?\nIs this \"cocktail\" the wonder drug that the media hype implied in 2017 based on ONE before-after retrospective study?\nAnswers from the 1st major international randomized control trial ARE HERE! @JAMA_current.\nTHREAD!",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "paper_methodology",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 2,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Let’s not bury the lede here.\n*This trial is PROFOUNDLY negative*\nThe authors (Fujii et al) found the vitamin C cocktail to have NO effect on the primary outcome: time alive and vasopressor free days.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 3,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "The authors also found no effect in 9 of 10 secondary outcomes including 28 day mortality, 90 day mortality, need for mechanical ventilation, renal replacement therapy (dialysis) and others (see below).",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 4,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "The only positive finding was a 1 point reduction in the SOFA score (sequential organ failure assessment). This is hardly game-changing and it is not a patient-centered outcome. It’s just some numbers.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 5,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "The famous 2017 retrospective Marik study that took the world by storm told an painted an almost implausibly prettier picture. In that study, 40% of the patients died in the ICU before they rolled out the Vitamin C protocol. After they rolled it out, only 8.5% died. Staggering.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 6,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "In today’s VITAMINS trial, that didn’t hold up. In fact, numerically but not statistically, more patients who received the vitamin C cocktail died at almost all time points than those in the control arm (who received hydrocortisone alone).\nThis is an unmitigated disaster.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 7,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Additionally, the vasopressor requirements of the patients who received the Vitamin C cocktail in the Marik study were reportedly much, much lower (left). In today’s JAMA study, no such finding was seen (right).",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 8,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "An accompanying editorial in JAMA practically calls for the 18 remaining Vitamin C cocktail trials to be halted for presumed futility. The author doesn’t go that far but he points out how much research funding is going towards this all, just based on the one Marik study from 2017",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 9,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "He points out that media hype and the overstating of the importance of data from low quality studies (like the before-and-after design of the now famous 2017 study) distracts researchers and funders from other promising leads. It also gives people false hope.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 10,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Here’s a summary of some of the research literature on the Vitamin C cocktail in sepsis, by the way, by my collaborator @LWestafer.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 11,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "A few points. This trial wasn’t a blinded. As @LWestafer & I discuss on a new episode of @FOAMpodcast, blinding is always preferred in randomized trials. (For our analysis, check out podcasts.apple.com/us/podcast/foa…)\nBut...if anything, open label designs should’ve HELPED the intervention",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 12,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "The patients in both arms were quite sick. These were patients with septic shock using the Sepsis-3 definitions. These are the hardest patients to save. These are the patients who really need a therapy that works as well as the 2017 Marik data suggested was possible.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 13,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "The patients in the intervention arm were sicker at baseline (worse APACHE III) while the patients in the control arm had somewhat higher lactates.\nBut the authors were able to look at whether these differences altered the unadulterated negativeness of this trial.\nIt didn’t.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 14,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "On the plus side, randomization was good, adherence to and execution of the protocol was good.\nAlso, and this is important, *ALL* of the outcomes (both primary and secondary) as well as the statistical plan and strategy were announced ahead of time.\nNO POSTGAME CHERRY PICKING.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 15,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Kudos to the international research collaborative that performed this trial. (@BellomoRinaldo @DogICUma etc). They started this project as a “passion project.” No funding (thus no blinding, which is something that takes time and money to accomplish).\nThey sought real answers.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 16,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "The answers are not pretty. They are not the good news that we so badly need for sepsis.\nIt bears repeating that sepsis is a life-threatening condition that occurs when the body’s maladaptive response to infection causes life-threatning organ damage...",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 17,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "What we know is that severe cases of sepsis are best treated by early recognition, antibiotics, SOURCE CONTROL (all the antibiotics and pressors on Earth won’t save the patient with an infected medication port or a perforated appendicitis).\nRigid protocols also don’t help.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 18,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "On the other hand, calling ALL infections sepsis (overtriage) is wrong and can really hurt both individuals and cause systemic harms as we misuse and squander our precious nonrenewable antibiotic resources.\nResistance is real and it’s only getting worse.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 19,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Finally, our current understanding of sepsis is probably wrong. Sepsis is one syndrome? Not likely, as @seymoc has shown. What we think of as sepsis is likely a few different conditions, each with its own potential targets for treatment.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 20,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "I predict someday, medical scientists will look back upon 2020 as a time when we had *no clue* as to what we were talking about when it came to sepsis. Truthfully, I actually hope that’s the case because the status quo is NOT cutting it.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 21,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "In summary, vitamin C-based cocktails are clearly not the game-changing answer that many hoped it might be--even skeptics like me and @LWestafer and @TheSGEM and @EM_Nerd and others were hoping it might help. We really do want to save more lives here.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 22,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "If any of the remaining forthcoming trials shows any benefits at all, they’re likely to be very small ones. (Even that would be welcome news but only if consistently validated and appropriately applied.)\nBut these findings out today all but clinch it. We can confidently say...",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 23,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Vitamin-C based cocktails (aka “metabolic resuscitation” or the “Marik protocol”) will not be the sepsis cure that you read about in the newspaper or heard about online or on the radio in 2017.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 24,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "The search for better answers goes on.\nWe must find more effective sepsis treatments.\nBut the time has come.\nWe must now move on.\nFor more check out foamcast.org and read these new studies @JAMA_current.\nThanks for reading!\nFIN.",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        },
+        {
+          "post_number": 25,
+          "no_factual_claims_reason": "",
+          "claims": [
+            {
+              "claim": "Resources: VITAMINS trial is out in @JAMA_current ! Check out our take on Vit C + Thiamine + hydrocortisone in septic shock\nfoamcast.libsyn.com/vitamins-trial…\nBlog: foamcast.org/2020/01/17/vit…\nListen:foamcast.libsyn.com/vitamins-trial…\nPodcast: podcasts.apple.com/us/podcast/foa…\n#FOAMed\nFIN for real :)",
+              "verdict": "insufficient_evidence",
+              "severity": "minor",
+              "affected_criterion": "results_relevance",
+              "chunk_ids": [],
+              "source_quote": "",
+              "source_quotes": [],
+              "sentence_ids": [],
+              "explanation": "Independent factual verification was explicitly deferred to manual review. This is a workflow limitation, not a confirmed factual error."
+            }
+          ]
+        }
+      ],
+      "major_contradictions": 0,
+      "unsupported_claims": 26,
+      "verification_version": "manual-review-deferred-v1",
+      "verification_deferred": true
+    },
+    "score_caps": [],
+    "review_metadata": {
+      "status": "provisional",
+      "manual_review_required": true,
+      "verification_policy": "manual-review-one-pass-v1"
+    }
+  },
+  "average": 5.8,
+  "elapsed_seconds": 334.95625310007017
+}
