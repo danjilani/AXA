@@ -121,7 +121,7 @@ overall trial cap still applies.
 
 ## Tests and real-model diagnostics
 
-See the [current repair test report](https://github.com/usc-agentic/ee599-designing-and-building-autonomous-ee599-agentic-applic-danjilani/blob/61cc8ef80656fa3c2649eacb1f167ac201afa2cd/ISOLATED_REPAIRS_TESTS.md) for regression and
+See the [current repair test report](https://github.com/danjilani/AXA/blob/61cc8ef80656fa3c2649eacb1f167ac201afa2cd/ISOLATED_REPAIRS_TESTS.md) for regression and
 live repair results, including the remaining local-model claim-extraction failure.
 
 From `files/`:

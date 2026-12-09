@@ -24,8 +24,7 @@ ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT
 QA = ROOT / 'files/results/final-report-build/rendered'
 WIDTH = 7.2 * inch
-REPOSITORY_BLOB = ('https://github.com/usc-agentic/'
-                   'ee599-designing-and-building-autonomous-ee599-agentic-applic-danjilani/blob/main/')
+REPOSITORY_BLOB = 'https://github.com/danjilani/AXA/blob/main/'
 INK = colors.HexColor('#20332d')
 GRAY = colors.HexColor('#65706b')
 SYMBOL_FONT = Path('C:/Windows/Fonts/seguisym.ttf')
